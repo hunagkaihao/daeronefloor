@@ -1,0 +1,54 @@
+{
+  "Log配置说明1": "LoggerClass表示日志的实现类，可填值为：Log4NetLogger或MySqlLogger，分别表示通过Log4Net和MySQL记录日志",
+  "Log配置说明2": "若选择Log4NetLogger，则需从log4net.config文件中进行进一步的配置，若选择MySqlLogger，则数据库连接为LogDbConnString",
+  "LogDbConnString": "Server=localhost;user id=root;password=123456;database=base_plclog_db;charset=utf8;port=3306;allow user variables=true",
+  "LoggerClass": "Log4NetLogger",
+
+  "RedisConnString": "127.0.0.1:6379",
+  "RedisDBNumForScannerSvr": 0,
+  "RedisDBNumForSimSvr": 2,
+
+
+  //下前左
+  "XQZScannerName": "XQZScannerSvr",
+  "XQZScannerIPAddr": "192.168.200.23",
+  "XQZScannerPort": 25,
+
+  "XQYScannerName": "XQYScannerSvr",
+  "XQYScannerIPAddr": "192.168.200.24", //不通
+  "XQYScannerPort": 25,
+
+  //下后左
+  "XHZScannerName": "XHZScannerSvr",
+  "XHZScannerIPAddr": "192.168.200.25",
+  "XHZScannerPort": 26,
+
+  "XHYScannerName": "XHYScannerSvr",
+  "XHYScannerIPAddr": "192.168.200.25",
+  "XHYScannerPort": 25,
+
+  //上
+  "SZScannerName": "SZScannerSvr",
+  "SZScannerIPAddr": "192.168.200.22",
+  "SZScannerPort": 25,
+
+  "SYScannerName": "SYScannerSvr",
+  "SYScannerIPAddr": "192.168.200.21", //不通
+  "SYScannerPort": 25,
+
+
+  //缓存左
+  "HCZScannerName": "HCZScannerSvr",
+  "HCZScannerIPAddr": "192.168.11.41",
+  "HCZScannerPort": 26,
+
+  "HCYScannerName": "HCYScannerSvr",
+  "HCYScannerIPAddr": "192.168.11.41",
+  "HCYScannerPort": 25
+
+
+
+
+
+
+}
