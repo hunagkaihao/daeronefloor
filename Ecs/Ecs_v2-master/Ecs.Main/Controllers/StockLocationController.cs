@@ -1,0 +1,137 @@
+using Ecs.Domain.DaerSsx.Models;
+using Ecs.EfCore.Repositories;
+using Ecs.Main.Dto;
+using Ecs.Main.Services;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using System.Text;
+
+namespace Ecs.Main.Controllers
+{
+    [Route("Ecs/StockLocation")]
+    [ApiController]
+    public class StockLocationController : ControllerBase
+    {
+        private readonly EcsDbContext _dbContext;
+        private readonly RcsService _rcsService;
+
+        public StockLocationController(EcsDbContext dbContext, RcsService rcsService)
+        {
+            _dbContext = dbContext;
+            _rcsService = rcsService;
+        }
+
+        /// <summary>
+        /// 获取点位信息（全部 StockLocations）
+        /// </summary>
+        [HttpGet("list")]
+        public async Task<ActionResult<List<StockLocation>>> GetLocationsAsync()
+        {
+            var list = await _dbContext.StockLocations
+                .AsNoTracking()
+                .OrderBy(l => l.LocationCode)
+                .ToListAsync();
+            return list;
+        }
+
+        /// <summary>
+        /// 点位复位：按 LocationCode 将 LocationStatus 置为 NoHave，RunStatus 置为 enable；
+        /// 成功后尝试调用 RCS bindCtnrAndBin 对该库位解绑（容器类型 3，IndBind=0）；
+        /// RCS 解绑失败不影响库位复位结果，仅在返回 message 中提示。
+        /// </summary>
+        [HttpPost("reset")]
+        public async Task<ResultDto> ResetLocationAsync([FromBody] ResetStockLocationDto request)
+        {
+            if (string.IsNullOrWhiteSpace(request.LocationCode))
+            {
+                return new ResultDto { success = false, message = "LocationCode 不能为空" };
+            }
+
+            var code = request.LocationCode.Trim();
+            var location = await _dbContext.StockLocations
+                .FirstOrDefaultAsync(l => l.LocationCode == code);
+
+            if (location == null)
+            {
+                return new ResultDto { success = false, message = $"未找到库位: {code}" };
+            }
+
+            location.LocationStatus = "NoHave";
+            location.RunStatus = "enable";
+            location.UpdatedAt = DateTime.UtcNow;
+            await _dbContext.SaveChangesAsync();
+
+            string reqCode = Guid.NewGuid().ToString("N");
+            var rcsResult = await _rcsService.BindCtnrAndBinAsync(reqCode, code, "3", null, null, "0");
+            if (rcsResult.Code != "0")
+            {
+                return new ResultDto
+                {
+                    success = true,
+                    message = $"复位成功；RCS解绑未成功: {rcsResult.Message}"
+                };
+            }
+
+            return new ResultDto { success = true, message = "复位成功" };
+        }
+
+        /// <summary>
+        /// 全部复位：所有库位 LocationStatus 置为 NoHave，RunStatus 置为 enable；
+        /// 再按库位依次尝试 RCS 解绑（容器类型 3，IndBind=0）。RCS 失败不影响复位结果。
+        /// </summary>
+        [HttpPost("resetAll")]
+        public async Task<ResultDto> ResetAllLocationsAsync()
+        {
+            var codes = await _dbContext.StockLocations
+                .AsNoTracking()
+                .Where(l => l.LocationCode != null && l.LocationCode != string.Empty)
+                .OrderBy(l => l.LocationCode)
+                .Select(l => l.LocationCode)
+                .ToListAsync();
+
+            var now = DateTime.UtcNow;
+            var affected = await _dbContext.StockLocations.ExecuteUpdateAsync(setters => setters
+                .SetProperty(l => l.LocationStatus, "NoHave")
+                .SetProperty(l => l.RunStatus, "enable")
+                .SetProperty(l => l.UpdatedAt, now));
+
+            var rcsFailDetails = new List<string>();
+            foreach (var code in codes)
+            {
+                var trimmed = code.Trim();
+                if (trimmed.Length == 0)
+                {
+                    continue;
+                }
+
+                string reqCode = Guid.NewGuid().ToString("N");
+                var rcsResult = await _rcsService.BindCtnrAndBinAsync(reqCode, trimmed, "3", null, null, "0");
+                if (rcsResult.Code != "0")
+                {
+                    rcsFailDetails.Add($"{trimmed}: {rcsResult.Message}");
+                }
+            }
+
+            var message = $"已全部复位，更新 {affected} 条";
+            if (rcsFailDetails.Count > 0)
+            {
+                var sb = new StringBuilder(message);
+                sb.Append($"；RCS解绑未成功 {rcsFailDetails.Count} 个");
+                const int maxSamples = 8;
+                if (rcsFailDetails.Count <= maxSamples)
+                {
+                    sb.Append("：").Append(string.Join("；", rcsFailDetails));
+                }
+                else
+                {
+                    sb.Append("（节选）：").Append(string.Join("；", rcsFailDetails.Take(maxSamples)));
+                    sb.Append("；…");
+                }
+
+                message = sb.ToString();
+            }
+
+            return new ResultDto { success = true, message = message };
+        }
+    }
+}

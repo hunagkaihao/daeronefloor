@@ -1,0 +1,103 @@
+{
+  "Log配置说明1": "LoggerClass表示日志的实现类，可填值为：Log4NetLogger或MySqlLogger，分别表示通过Log4Net和MySQL记录日志",
+  "Log配置说明2": "若选择Log4NetLogger，则需从log4net.config文件中进行进一步的配置，若选择MySqlLogger，则数据库连接为LogDbConnString",
+  "LogDbConnString": "Server=localhost;user id=root;password=root;database=base_ecs_log;charset=utf8;port=3306;allow user variables=true",
+  "LoggerClass": "Log4NetLogger",
+  "LogMaxVolume": 100000,
+  "LogClearInterval": 86400000,
+
+  "持久化配置": "Redis以及数据库",
+  "RedisConnString": "127.0.0.1:6379",
+  "RedisDBNumForEcs": 0,
+  "RedisDBNumForPlcCache": 1,
+
+
+  "EcsDbConnString": "Server=localhost;user id=root;password=123456;database=daerecs;charset=utf8;port=3306;allow user variables=true",
+
+  "PLC配置": "",
+  "RemovePlcTagTempValueOnStart": true,
+  "PlcTagMonitorChannel": "Plc.Monitor",
+  "HeartBeatsFromPlc": [
+
+  ],
+  "HeartBeatsToPlc": [
+
+  ],
+
+
+
+
+  "后台任务配置": "",
+  "BackgroundJobs": [
+
+    { "BGJobName": "LogCntManageJob" },
+    //{ "BGJobName": "PlcMonitorJob" },
+
+    { "BGJobName": "StationInStockJob" }, //下层入库口
+
+    { "BGJobName": "StationWorkBinJob" }, //下层称重信息获取位置
+
+    //{ "BGJobName": "StationSupplementBoxJob" }, //上层补充空箱
+
+
+
+
+
+    { "BGJobName": "StationHdOneStockJob" }, //滑道1后台
+    //{ "BGJobName": "StationHdTwoStockJob" }, //滑道2后台
+    // { "BGJobName": "StationOutStockJobNew" }, //上层供应商取料位——供应商取料 改成滑道任务触发的时候  直接扫码记录空箱容器编号。记录容容器取出时间
+
+
+
+   // { "BGJobName": "StationHCStockJob" }, //缓存后台
+
+    { "BGJobName": "StationWorkBinJob" } //下层称重信息获取位置
+
+
+
+  ],
+
+
+
+
+  "WebApi_MoneyAddRequest": [
+    {
+      "BaseUrl": "http://host",
+      "CallBackPath": "/moneyAddRequest"
+    }
+  ],
+
+
+
+
+  "xqzScannerSvrName": "XQZScannerSvr",
+  "xqyScannerSvrName": "XQYScannerSvr",
+
+  "xhzScannerSvrName": "XHZScannerSvr",
+  "xhyScannerSvrName": "XHYScannerSvr",
+
+  "szScannerSvrName": "SZScannerSvr",
+  "syScannerSvrName": "SYScannerSvr",
+
+  "hczScannerSvrName": "HCZScannerSvr",
+  "hcyScannerSvrName": "HCYScannerSvr",
+
+  "WeightSvrIP": "192.168.200.24",
+  "WeightSvrPort": "26",
+
+
+  "HdOneCode": "DG10010750101",
+  "HdTwoCode": "DG10020750101",
+  "HdThreeCode": "DG20010850101",
+  "HdFourCode": "DG20020850101",
+  "SSXXCode": "SSX0020650101",
+  "SSXSCode": "SSX0020650201",
+
+  "RCS调度任务配置": "",
+  "CMSServer": "http://192.168.20.93:8182",
+  "AGVEnable": "true",
+  "RCSTaskType": "F014",
+  "RCSContainerType": "3"
+
+
+}

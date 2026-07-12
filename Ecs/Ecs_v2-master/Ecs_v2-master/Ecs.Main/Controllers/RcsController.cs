@@ -1,0 +1,333 @@
+using Ecs.Main.Dto;
+using Ecs.Main.Services;
+using Ecs.EfCore.Repositories;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using System;
+using System.Linq;
+using System.Threading.Tasks;
+
+namespace Ecs.Main.Controllers
+{
+    [Route("Ecs/Rcs")]
+    [ApiController]
+    public class RcsController : ControllerBase
+    {
+        private readonly RcsService _rcsService;
+        private readonly EcsDbContext _dbContext;
+
+        public RcsController(RcsService rcsService, EcsDbContext dbContext)
+        {
+            _rcsService = rcsService;
+            _dbContext = dbContext;
+        }
+
+        /// <summary>
+        /// 更新库位状态
+        /// </summary>
+        /// <param name="locationCode">库位编号</param>
+        /// <param name="status">状态：Have=有货，NoHave=空闲</param>
+        private async Task UpdateLocationStatusAsync(string locationCode, string status)
+        {
+            try
+            {
+                var location = await _dbContext.StockLocations
+                    .FirstOrDefaultAsync(l => l.LocationCode == locationCode);
+                
+                if (location != null)
+                {
+                    location.LocationStatus = status;
+                    location.UpdatedAt = DateTime.UtcNow;
+                    await _dbContext.SaveChangesAsync();
+                }
+            }
+            catch (Exception ex)
+            {
+                // 记录错误但不影响主流程
+                Console.WriteLine($"更新库位状态失败: {ex.Message}");
+            }
+        }
+
+        /// <summary>
+        /// 创建CTU任务-空满交换
+        /// </summary>
+        /// <param name="request">任务请求</param>
+        /// <returns></returns>
+        [HttpPost("CreateCTUTask")]
+        public async Task<ResultAgvTaskDto> CreateCTUTaskAsync([FromBody] CreateCTUTaskDto request)
+        {
+            // 生成请求编号
+            string reqCode = Guid.NewGuid().ToString("N");
+            string ctnrTyp = "3"; // 容器类型默认为3
+            
+            return await _rcsService.CreateCTUTaskAsync(reqCode, request.TaskTyp, ctnrTyp, request.UserCallCodePath, request.TaskCode, request.CtnrCode);
+        }
+
+        /// <summary>
+        /// 解绑和绑定料箱和仓位
+        /// </summary>
+        /// <param name="request">绑定/解绑请求</param>
+        /// <returns></returns>
+        [HttpPost("BindCtnrAndBin")]
+        public async Task<ResultAgvTaskDto> BindCtnrAndBinAsync([FromBody] BindCtnrAndBinDto request)
+        {
+            return await _rcsService.BindCtnrAndBinAsync(request);
+        }
+
+        /// <summary>
+        /// HdOneCode 绑定/解绑接口
+        /// </summary>
+        /// <param name="indBind">1=绑定，0=解绑</param>
+        /// <returns></returns>
+        [HttpPost("BindHdOne")]
+        public async Task<ResultAgvTaskDto> BindHdOneAsync([FromBody] int indBind)
+        {
+            string reqCode = Guid.NewGuid().ToString("N");
+            string containerType = "3";
+            string containerNum = null;
+            string stgBinCode = "DG10010750101";
+            var result = await _rcsService.BindCtnrAndBinAsync(reqCode, stgBinCode, containerType, stgBinCode, containerNum, indBind.ToString());
+            
+            // 成功时更新数据库状态
+            if (result.Code == "0")
+            {
+                string newStatus = indBind == 1 ? "Have" : "NoHave";
+                await UpdateLocationStatusAsync(stgBinCode, newStatus);
+            }
+            
+            return result;
+        }
+
+        /// <summary>
+        /// HdTwoCode 绑定/解绑接口
+        /// </summary>
+        /// <param name="indBind">1=绑定，0=解绑</param>
+        /// <returns></returns>
+        [HttpPost("BindHdTwo")]
+        public async Task<ResultAgvTaskDto> BindHdTwoAsync([FromBody] int indBind)
+        {
+            string reqCode = Guid.NewGuid().ToString("N");
+            string containerType = "3";
+            string containerNum = null;
+            string stgBinCode = "DG10020750101";
+            var result = await _rcsService.BindCtnrAndBinAsync(reqCode, stgBinCode, containerType, stgBinCode, containerNum, indBind.ToString());
+            
+            // 成功时更新数据库状态
+            if (result.Code == "0")
+            {
+                string newStatus = indBind == 1 ? "Have" : "NoHave";
+                await UpdateLocationStatusAsync(stgBinCode, newStatus);
+            }
+            
+            return result;
+        }
+
+        /// <summary>
+        /// HdThreeCode 绑定/解绑接口
+        /// </summary>
+        /// <param name="indBind">1=绑定，0=解绑</param>
+        /// <returns></returns>
+        [HttpPost("BindHdThree")]
+        public async Task<ResultAgvTaskDto> BindHdThreeAsync([FromBody] int indBind)
+        {
+            string reqCode = Guid.NewGuid().ToString("N");
+            string containerType = "3";
+            string containerNum = null;
+            string stgBinCode = "DG20010850101";
+            var result = await _rcsService.BindCtnrAndBinAsync(reqCode, stgBinCode, containerType, stgBinCode, containerNum, indBind.ToString());
+            
+            // 成功时更新数据库状态
+            if (result.Code == "0")
+            {
+                string newStatus = indBind == 1 ? "Have" : "NoHave";
+                await UpdateLocationStatusAsync(stgBinCode, newStatus);
+            }
+            
+            return result;
+        }
+
+        /// <summary>
+        /// HdFourCode 绑定/解绑接口
+        /// </summary>
+        /// <param name="indBind">1=绑定，0=解绑</param>
+        /// <returns></returns>
+        [HttpPost("BindHdFour")]
+        public async Task<ResultAgvTaskDto> BindHdFourAsync([FromBody] int indBind)
+        {
+            string reqCode = Guid.NewGuid().ToString("N");
+            string containerType = "3";
+            string containerNum = null;
+            string stgBinCode = "DG20020850101";
+            var result = await _rcsService.BindCtnrAndBinAsync(reqCode, stgBinCode, containerType, stgBinCode, containerNum, indBind.ToString());
+            
+            // 成功时更新数据库状态
+            if (result.Code == "0")
+            {
+                string newStatus = indBind == 1 ? "Have" : "NoHave";
+                await UpdateLocationStatusAsync(stgBinCode, newStatus);
+            }
+            
+            return result;
+        }
+
+        /// <summary>
+        /// SSXXCode 绑定/解绑接口
+        /// </summary>
+        /// <param name="indBind">1=绑定，0=解绑</param>
+        /// <returns></returns>
+        [HttpPost("BindSSXX")]
+        public async Task<ResultAgvTaskDto> BindSSXXAsync([FromBody] int indBind)
+        {
+            string reqCode = Guid.NewGuid().ToString("N");
+            string containerType = "3";
+            string containerNum = null;
+            string stgBinCode = "SSX0020650101";
+            var result = await _rcsService.BindCtnrAndBinAsync(reqCode, stgBinCode, containerType, stgBinCode, containerNum, indBind.ToString());
+            
+            // 成功时更新数据库状态
+            if (result.Code == "0")
+            {
+                string newStatus = indBind == 1 ? "Have" : "NoHave";
+                await UpdateLocationStatusAsync(stgBinCode, newStatus);
+            }
+            
+            return result;
+        }
+
+        /// <summary>
+        /// SSXSCode 绑定/解绑接口
+        /// </summary>
+        /// <param name="indBind">1=绑定，0=解绑</param>
+        /// <returns></returns>
+        [HttpPost("BindSSXS")]
+        public async Task<ResultAgvTaskDto> BindSSXSAsync([FromBody] int indBind)
+        {
+            string reqCode = Guid.NewGuid().ToString("N");
+            string containerType = "3";
+            string containerNum = null;
+            string stgBinCode = "SSX0020650201";
+            var result = await _rcsService.BindCtnrAndBinAsync(reqCode, stgBinCode, containerType, stgBinCode, containerNum, indBind.ToString());
+            
+            // 成功时更新数据库状态
+            if (result.Code == "0")
+            {
+                string newStatus = indBind == 1 ? "Have" : "NoHave";
+                await UpdateLocationStatusAsync(stgBinCode, newStatus);
+            }
+            
+            return result;
+        }
+
+        /// <summary>
+        /// CTU任务回调
+        /// </summary>
+        /// <param name="input">回调请求</param>
+        /// <returns></returns>
+        [HttpPost("CtuCallback")]
+        public async Task<ResultAgvTaskDto> CtuCallbackAsync([FromBody] AgvCallBackRequest input)
+        {
+            try
+            {
+                Console.WriteLine($"RCS CTU回调开始，任务编号: {input.TaskCode}，方法: {input.Method}");
+
+                // 根据TaskCode查找任务
+                var task = await _dbContext.LocationTasks
+                    .FirstOrDefaultAsync(t => t.TaskCode == input.TaskCode);
+
+                if (task == null)
+                {
+                    Console.WriteLine($"未找到任务: {input.TaskCode}");
+                    return new ResultAgvTaskDto("1", "未找到任务", input.ReqCode, "");
+                }
+
+                Console.WriteLine($"找到任务: PointA={task.PointA}, PointD={task.PointD}");
+
+                // 更新任务状态
+                if (input.Method == "taskFinish")
+                {
+                    task.TaskStatus = "已完成";
+                    task.CompletedAt = DateTime.UtcNow;
+
+                    // 获取任务的4个点
+                    string pointA = task.PointA ?? string.Empty;
+                    string pointD = task.PointD ?? string.Empty;
+                    string ssxxCode = Shared.Config.Settings.ConfigData.SSXXCode ?? string.Empty;
+                    string ssxsCode = Shared.Config.Settings.ConfigData.SSXSCode ?? string.Empty;
+
+                    Console.WriteLine($"更新4个库位状态为enable: A={pointA}, B={ssxxCode}, C={ssxsCode}, D={pointD}");
+
+                    // 更新4个库位状态为enable
+                    var locations = await _dbContext.StockLocations
+                        .Where(l => l.LocationCode == pointA || 
+                                    l.LocationCode == pointD || 
+                                    l.LocationCode == ssxxCode || 
+                                    l.LocationCode == ssxsCode)
+                        .ToListAsync();
+
+                    foreach (var location in locations)
+                    {
+                        location.RunStatus = "enable";
+                        location.UpdatedAt = DateTime.UtcNow;
+                        Console.WriteLine($"更新库位状态为enable: {location.LocationCode}");
+                    }
+
+                    await _dbContext.SaveChangesAsync();
+
+                    // 调用RCS仓位解锁接口（解绑）
+                    Console.WriteLine("开始调用RCS仓位解锁接口");
+
+                    // A点：不再调用RCS解绑，直接更新库位状态为NoHave
+                    if (!string.IsNullOrEmpty(pointA))
+                    {
+                        Console.WriteLine("A点直接更新数据库为NoHave（不调用RCS解绑）");
+                        await UpdateLocationStatusAsync(pointA, "NoHave");
+                    }
+
+                    // 解锁B点
+                    if (!string.IsNullOrEmpty(ssxxCode))
+                    {
+                        string reqCodeB = Guid.NewGuid().ToString("N");
+                        var resultB = await _rcsService.BindCtnrAndBinAsync(reqCodeB, ssxxCode, "3", null, null, "0");
+                        Console.WriteLine($"解锁B点结果: {resultB.Message}");
+                        // 更新B点库位状态为NoHave
+                        if (resultB.Code == "0")
+                        {
+                            await UpdateLocationStatusAsync(ssxxCode, "NoHave");
+                        }
+                    }
+
+                    // C点：不再调用RCS解绑，直接更新库位状态为NoHave
+                    if (!string.IsNullOrEmpty(ssxsCode))
+                    {
+                        Console.WriteLine("C点直接更新数据库为NoHave（不调用RCS解绑）");
+                        await UpdateLocationStatusAsync(ssxsCode, "NoHave");
+                    }
+
+                    // 解锁D点
+                    if (!string.IsNullOrEmpty(pointD))
+                    {
+                        string reqCodeD = Guid.NewGuid().ToString("N");
+                        var resultD = await _rcsService.BindCtnrAndBinAsync(reqCodeD, pointD, "3", null, null, "0");
+                        Console.WriteLine($"解锁D点结果: {resultD.Message}");
+                        // 更新D点库位状态为NoHave
+                        if (resultD.Code == "0")
+                        {
+                            await UpdateLocationStatusAsync(pointD, "NoHave");
+                        }
+                    }
+
+                    Console.WriteLine($"任务已完成，所有库位已解锁");
+                    return new ResultAgvTaskDto("0", "成功", input.ReqCode, "");
+                }
+
+                return new ResultAgvTaskDto("0", "成功", input.ReqCode, "");
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"CTU回调处理失败: {ex.Message}");
+                return new ResultAgvTaskDto("1", ex.Message, input.ReqCode, "");
+            }
+        }
+    }
+}
+

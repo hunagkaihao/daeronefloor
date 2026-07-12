@@ -1,0 +1,1 @@
+﻿Add-Migration init -c Shared.Logger.LogByMySQL.MySqlLogContext -o Logger/LogByMySQL/Migrations
