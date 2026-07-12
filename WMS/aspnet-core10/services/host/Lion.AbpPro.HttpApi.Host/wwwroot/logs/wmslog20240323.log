@@ -1,0 +1,232 @@
+2024-03-23 16:51:06.573 +08:00 [INF] Starting default Dispatcher
+2024-03-23 16:51:06.665 +08:00 [INF] Starting the processing server.
+2024-03-23 16:51:06.668 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleEto.Deleted
+2024-03-23 16:51:06.668 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleNameChangedEto
+2024-03-23 16:51:06.669 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 MyApp.StockTask.Completed
+2024-03-23 16:51:06.670 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Lion.AbpPro.NotificationManagement.Notifications.DistributedEvents.CreatedNotificationDistributedEvent
+2024-03-23 16:51:06.700 +08:00 [INF] ### CAP started!
+2024-03-23 16:51:06.767 +08:00 [INF] Loaded ABP modules:
+2024-03-23 16:51:06.769 +08:00 [INF] - Lion.AbpPro.AbpProHttpApiHostModule
+2024-03-23 16:51:06.769 +08:00 [INF]   - Lion.AbpPro.AbpProHttpApiModule
+2024-03-23 16:51:06.770 +08:00 [INF]     - Lion.AbpPro.AbpProApplicationContractsModule
+2024-03-23 16:51:06.772 +08:00 [INF]       - Lion.AbpPro.AbpProDomainSharedModule
+2024-03-23 16:51:06.773 +08:00 [INF]         - Volo.Abp.AuditLogging.AbpAuditLoggingDomainSharedModule
+2024-03-23 16:51:06.773 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainSharedModule
+2024-03-23 16:51:06.774 +08:00 [INF]         - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainSharedModule
+2024-03-23 16:51:06.775 +08:00 [INF]           - Volo.Abp.Validation.AbpValidationModule
+2024-03-23 16:51:06.776 +08:00 [INF]             - Volo.Abp.Validation.AbpValidationAbstractionsModule
+2024-03-23 16:51:06.777 +08:00 [INF]             - Volo.Abp.Localization.AbpLocalizationModule
+2024-03-23 16:51:06.779 +08:00 [INF]               - Volo.Abp.VirtualFileSystem.AbpVirtualFileSystemModule
+2024-03-23 16:51:06.779 +08:00 [INF]               - Volo.Abp.Settings.AbpSettingsModule
+2024-03-23 16:51:06.780 +08:00 [INF]                 - Volo.Abp.Localization.AbpLocalizationAbstractionsModule
+2024-03-23 16:51:06.781 +08:00 [INF]                 - Volo.Abp.Security.AbpSecurityModule
+2024-03-23 16:51:06.782 +08:00 [INF]                 - Volo.Abp.MultiTenancy.AbpMultiTenancyModule
+2024-03-23 16:51:06.783 +08:00 [INF]                   - Volo.Abp.Data.AbpDataModule
+2024-03-23 16:51:06.783 +08:00 [INF]                     - Volo.Abp.ObjectExtending.AbpObjectExtendingModule
+2024-03-23 16:51:06.784 +08:00 [INF]                     - Volo.Abp.Uow.AbpUnitOfWorkModule
+2024-03-23 16:51:06.784 +08:00 [INF]                     - Volo.Abp.EventBus.Abstractions.AbpEventBusAbstractionsModule
+2024-03-23 16:51:06.785 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityDomainSharedModule
+2024-03-23 16:51:06.785 +08:00 [INF]           - Volo.Abp.Users.AbpUsersDomainSharedModule
+2024-03-23 16:51:06.786 +08:00 [INF]           - Volo.Abp.Features.AbpFeaturesModule
+2024-03-23 16:51:06.786 +08:00 [INF]             - Volo.Abp.Authorization.AbpAuthorizationAbstractionsModule
+2024-03-23 16:51:06.787 +08:00 [INF]         - Volo.Abp.IdentityServer.AbpIdentityServerDomainSharedModule
+2024-03-23 16:51:06.788 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainSharedModule
+2024-03-23 16:51:06.788 +08:00 [INF]         - Volo.Abp.SettingManagement.AbpSettingManagementDomainSharedModule
+2024-03-23 16:51:06.788 +08:00 [INF]         - Volo.Abp.TenantManagement.AbpTenantManagementDomainSharedModule
+2024-03-23 16:51:06.789 +08:00 [INF]         - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainSharedModule
+2024-03-23 16:51:06.789 +08:00 [INF]         - Lion.AbpPro.FileManagement.FileManagementDomainSharedModule
+2024-03-23 16:51:06.790 +08:00 [INF]         - Lion.AbpPro.BookManagement.BookManagementDomainSharedModule
+2024-03-23 16:51:06.790 +08:00 [INF]         - WarehouseManagement.WarehouseManagementDomainSharedModule
+2024-03-23 16:51:06.791 +08:00 [INF]       - Volo.Abp.Account.AbpAccountApplicationContractsModule
+2024-03-23 16:51:06.791 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityApplicationContractsModule
+2024-03-23 16:51:06.792 +08:00 [INF]           - Volo.Abp.Users.AbpUsersAbstractionModule
+2024-03-23 16:51:06.792 +08:00 [INF]             - Volo.Abp.EventBus.AbpEventBusModule
+2024-03-23 16:51:06.793 +08:00 [INF]               - Volo.Abp.Json.AbpJsonModule
+2024-03-23 16:51:06.794 +08:00 [INF]                 - Volo.Abp.Timing.AbpTimingModule
+2024-03-23 16:51:06.794 +08:00 [INF]               - Volo.Abp.Guids.AbpGuidsModule
+2024-03-23 16:51:06.795 +08:00 [INF]               - Volo.Abp.BackgroundWorkers.AbpBackgroundWorkersModule
+2024-03-23 16:51:06.795 +08:00 [INF]                 - Volo.Abp.Threading.AbpThreadingModule
+2024-03-23 16:51:06.796 +08:00 [INF]               - Volo.Abp.DistributedLocking.AbpDistributedLockingAbstractionsModule
+2024-03-23 16:51:06.796 +08:00 [INF]           - Volo.Abp.Authorization.AbpAuthorizationModule
+2024-03-23 16:51:06.797 +08:00 [INF]           - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationContractsModule
+2024-03-23 16:51:06.797 +08:00 [INF]             - Volo.Abp.Application.AbpDddApplicationContractsModule
+2024-03-23 16:51:06.798 +08:00 [INF]               - Volo.Abp.Auditing.AbpAuditingContractsModule
+2024-03-23 16:51:06.799 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationContractsModule
+2024-03-23 16:51:06.799 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementApplicationContractsModule
+2024-03-23 16:51:06.800 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementApplicationContractsModule
+2024-03-23 16:51:06.800 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationContractsModule
+2024-03-23 16:51:06.801 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementApplicationContractsModule
+2024-03-23 16:51:06.801 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementApplicationContractsModule
+2024-03-23 16:51:06.802 +08:00 [INF]       - WarehouseManagement.WarehouseManagementApplicationContractsModule
+2024-03-23 16:51:06.803 +08:00 [INF]     - Volo.Abp.Account.AbpAccountHttpApiModule
+2024-03-23 16:51:06.803 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityHttpApiModule
+2024-03-23 16:51:06.804 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcModule
+2024-03-23 16:51:06.804 +08:00 [INF]           - Volo.Abp.AspNetCore.AbpAspNetCoreModule
+2024-03-23 16:51:06.805 +08:00 [INF]             - Volo.Abp.Auditing.AbpAuditingModule
+2024-03-23 16:51:06.805 +08:00 [INF]             - Volo.Abp.Http.AbpHttpModule
+2024-03-23 16:51:06.806 +08:00 [INF]               - Volo.Abp.Http.AbpHttpAbstractionsModule
+2024-03-23 16:51:06.806 +08:00 [INF]               - Volo.Abp.Minify.AbpMinifyModule
+2024-03-23 16:51:06.807 +08:00 [INF]             - Volo.Abp.ExceptionHandling.AbpExceptionHandlingModule
+2024-03-23 16:51:06.807 +08:00 [INF]           - Volo.Abp.ApiVersioning.AbpApiVersioningAbstractionsModule
+2024-03-23 16:51:06.807 +08:00 [INF]           - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcContractsModule
+2024-03-23 16:51:06.808 +08:00 [INF]           - Volo.Abp.UI.Navigation.AbpUiNavigationModule
+2024-03-23 16:51:06.808 +08:00 [INF]             - Volo.Abp.UI.AbpUiModule
+2024-03-23 16:51:06.809 +08:00 [INF]           - Volo.Abp.GlobalFeatures.AbpGlobalFeaturesModule
+2024-03-23 16:51:06.809 +08:00 [INF]           - Volo.Abp.Application.AbpDddApplicationModule
+2024-03-23 16:51:06.810 +08:00 [INF]             - Volo.Abp.Domain.AbpDddDomainModule
+2024-03-23 16:51:06.810 +08:00 [INF]               - Volo.Abp.ObjectMapping.AbpObjectMappingModule
+2024-03-23 16:51:06.811 +08:00 [INF]               - Volo.Abp.Specifications.AbpSpecificationsModule
+2024-03-23 16:51:06.811 +08:00 [INF]     - Volo.Abp.PermissionManagement.HttpApi.AbpPermissionManagementHttpApiModule
+2024-03-23 16:51:06.812 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementHttpApiModule
+2024-03-23 16:51:06.812 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementHttpApiModule
+2024-03-23 16:51:06.813 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementHttpApiModule
+2024-03-23 16:51:06.813 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementHttpApiModule
+2024-03-23 16:51:06.814 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementHttpApiModule
+2024-03-23 16:51:06.814 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationContractsModule
+2024-03-23 16:51:06.815 +08:00 [INF]         - Lion.AbpPro.NotificationManagement.NotificationManagementDomainSharedModule
+2024-03-23 16:51:06.815 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementHttpApiModule
+2024-03-23 16:51:06.815 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementHttpApiModule
+2024-03-23 16:51:06.816 +08:00 [INF]     - WarehouseManagement.WarehouseManagementHttpApiModule
+2024-03-23 16:51:06.817 +08:00 [INF]   - Lion.AbpPro.Shared.Hosting.Microservices.SharedHostingMicroserviceModule
+2024-03-23 16:51:06.817 +08:00 [INF]     - Volo.Abp.Swashbuckle.AbpSwashbuckleModule
+2024-03-23 16:51:06.818 +08:00 [INF]     - Volo.Abp.Autofac.AbpAutofacModule
+2024-03-23 16:51:06.819 +08:00 [INF]       - Volo.Abp.Castle.AbpCastleCoreModule
+2024-03-23 16:51:06.820 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.MultiTenancy.AbpAspNetCoreMvcUiMultiTenancyModule
+2024-03-23 16:51:06.821 +08:00 [INF]     - Volo.Abp.AspNetCore.Mvc.UI.Theme.Shared.AbpAspNetCoreMvcUiThemeSharedModule
+2024-03-23 16:51:06.822 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Bootstrap.AbpAspNetCoreMvcUiBootstrapModule
+2024-03-23 16:51:06.822 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.AbpAspNetCoreMvcUiModule
+2024-03-23 16:51:06.823 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Packages.AbpAspNetCoreMvcUiPackagesModule
+2024-03-23 16:51:06.824 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingAbstractionsModule
+2024-03-23 16:51:06.825 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Widgets.AbpAspNetCoreMvcUiWidgetsModule
+2024-03-23 16:51:06.826 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingModule
+2024-03-23 16:51:06.827 +08:00 [INF]     - Volo.Abp.AspNetCore.MultiTenancy.AbpAspNetCoreMultiTenancyModule
+2024-03-23 16:51:06.828 +08:00 [INF]   - Lion.AbpPro.EntityFrameworkCore.AbpProEntityFrameworkCoreModule
+2024-03-23 16:51:06.829 +08:00 [INF]     - Lion.AbpPro.AbpProDomainModule
+2024-03-23 16:51:06.829 +08:00 [INF]       - Volo.Abp.AuditLogging.AbpAuditLoggingDomainModule
+2024-03-23 16:51:06.830 +08:00 [INF]       - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainModule
+2024-03-23 16:51:06.831 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsModule
+2024-03-23 16:51:06.832 +08:00 [INF]           - Volo.Abp.BackgroundJobs.AbpBackgroundJobsAbstractionsModule
+2024-03-23 16:51:06.832 +08:00 [INF]         - Volo.Abp.AutoMapper.AbpAutoMapperModule
+2024-03-23 16:51:06.833 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainModule
+2024-03-23 16:51:06.834 +08:00 [INF]         - Volo.Abp.Caching.AbpCachingModule
+2024-03-23 16:51:06.834 +08:00 [INF]           - Volo.Abp.Serialization.AbpSerializationModule
+2024-03-23 16:51:06.835 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityDomainModule
+2024-03-23 16:51:06.835 +08:00 [INF]         - Volo.Abp.Users.AbpUsersDomainModule
+2024-03-23 16:51:06.836 +08:00 [INF]       - Volo.Abp.PermissionManagement.Identity.AbpPermissionManagementDomainIdentityModule
+2024-03-23 16:51:06.836 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainModule
+2024-03-23 16:51:06.837 +08:00 [INF]       - Volo.Abp.IdentityServer.AbpIdentityServerDomainModule
+2024-03-23 16:51:06.838 +08:00 [INF]       - Volo.Abp.PermissionManagement.IdentityServer.AbpPermissionManagementDomainIdentityServerModule
+2024-03-23 16:51:06.838 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementDomainModule
+2024-03-23 16:51:06.839 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementDomainModule
+2024-03-23 16:51:06.840 +08:00 [INF]       - Volo.Abp.Emailing.AbpEmailingModule
+2024-03-23 16:51:06.840 +08:00 [INF]         - Volo.Abp.TextTemplating.AbpTextTemplatingModule
+2024-03-23 16:51:06.841 +08:00 [INF]           - Volo.Abp.TextTemplating.Scriban.AbpTextTemplatingScribanModule
+2024-03-23 16:51:06.841 +08:00 [INF]             - Volo.Abp.TextTemplating.AbpTextTemplatingCoreModule
+2024-03-23 16:51:06.842 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainModule
+2024-03-23 16:51:06.843 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementDomainModule
+2024-03-23 16:51:06.843 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementDomainModule
+2024-03-23 16:51:06.844 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementDomainModule
+2024-03-23 16:51:06.844 +08:00 [INF]       - WarehouseManagement.WarehouseManagementDomainModule
+2024-03-23 16:51:06.845 +08:00 [INF]     - Volo.Abp.Identity.EntityFrameworkCore.AbpIdentityEntityFrameworkCoreModule
+2024-03-23 16:51:06.846 +08:00 [INF]       - Volo.Abp.Users.EntityFrameworkCore.AbpUsersEntityFrameworkCoreModule
+2024-03-23 16:51:06.846 +08:00 [INF]         - Volo.Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule
+2024-03-23 16:51:06.847 +08:00 [INF]     - Volo.Abp.IdentityServer.EntityFrameworkCore.AbpIdentityServerEntityFrameworkCoreModule
+2024-03-23 16:51:06.847 +08:00 [INF]     - Volo.Abp.PermissionManagement.EntityFrameworkCore.AbpPermissionManagementEntityFrameworkCoreModule
+2024-03-23 16:51:06.848 +08:00 [INF]     - Volo.Abp.SettingManagement.EntityFrameworkCore.AbpSettingManagementEntityFrameworkCoreModule
+2024-03-23 16:51:06.848 +08:00 [INF]     - Volo.Abp.EntityFrameworkCore.MySQL.AbpEntityFrameworkCoreMySQLModule
+2024-03-23 16:51:06.849 +08:00 [INF]     - Volo.Abp.BackgroundJobs.EntityFrameworkCore.AbpBackgroundJobsEntityFrameworkCoreModule
+2024-03-23 16:51:06.850 +08:00 [INF]     - Volo.Abp.AuditLogging.EntityFrameworkCore.AbpAuditLoggingEntityFrameworkCoreModule
+2024-03-23 16:51:06.851 +08:00 [INF]     - Volo.Abp.TenantManagement.EntityFrameworkCore.AbpTenantManagementEntityFrameworkCoreModule
+2024-03-23 16:51:06.851 +08:00 [INF]     - Volo.Abp.FeatureManagement.EntityFrameworkCore.AbpFeatureManagementEntityFrameworkCoreModule
+2024-03-23 16:51:06.852 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.EntityFrameworkCore.DataDictionaryManagementEntityFrameworkCoreModule
+2024-03-23 16:51:06.853 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.EntityFrameworkCore.NotificationManagementEntityFrameworkCoreModule
+2024-03-23 16:51:06.853 +08:00 [INF]     - Lion.AbpPro.FileManagement.EntityFrameworkCore.FileManagementEntityFrameworkCoreModule
+2024-03-23 16:51:06.854 +08:00 [INF]     - Lion.AbpPro.BookManagement.EntityFrameworkCore.BookManagementEntityFrameworkCoreModule
+2024-03-23 16:51:06.855 +08:00 [INF]     - WarehouseManagement.EntityFrameworkCore.WarehouseManagementEntityFrameworkCoreModule
+2024-03-23 16:51:06.855 +08:00 [INF]   - Volo.Abp.AspNetCore.Authentication.JwtBearer.AbpAspNetCoreAuthenticationJwtBearerModule
+2024-03-23 16:51:06.856 +08:00 [INF]   - Volo.Abp.AspNetCore.Serilog.AbpAspNetCoreSerilogModule
+2024-03-23 16:51:06.857 +08:00 [INF]   - Volo.Abp.Account.Web.AbpAccountWebModule
+2024-03-23 16:51:06.857 +08:00 [INF]     - Volo.Abp.Identity.AspNetCore.AbpIdentityAspNetCoreModule
+2024-03-23 16:51:06.858 +08:00 [INF]   - Volo.Abp.BackgroundJobs.Hangfire.AbpBackgroundJobsHangfireModule
+2024-03-23 16:51:06.859 +08:00 [INF]     - Volo.Abp.Hangfire.AbpHangfireModule
+2024-03-23 16:51:06.860 +08:00 [INF]   - Lion.AbpPro.AbpProApplicationModule
+2024-03-23 16:51:06.860 +08:00 [INF]     - Volo.Abp.Account.AbpAccountApplicationModule
+2024-03-23 16:51:06.861 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityApplicationModule
+2024-03-23 16:51:06.862 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationModule
+2024-03-23 16:51:06.863 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementApplicationModule
+2024-03-23 16:51:06.865 +08:00 [INF]     - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationModule
+2024-03-23 16:51:06.867 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementApplicationModule
+2024-03-23 16:51:06.867 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationModule
+2024-03-23 16:51:06.868 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationModule
+2024-03-23 16:51:06.868 +08:00 [INF]       - Volo.Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule
+2024-03-23 16:51:06.869 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementApplicationModule
+2024-03-23 16:51:06.869 +08:00 [INF]       - Volo.Abp.BlobStoring.Aliyun.AbpBlobStoringAliyunModule
+2024-03-23 16:51:06.870 +08:00 [INF]         - Volo.Abp.BlobStoring.AbpBlobStoringModule
+2024-03-23 16:51:06.870 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementApplicationModule
+2024-03-23 16:51:06.871 +08:00 [INF]     - WarehouseManagement.WarehouseManagementApplicationModule
+2024-03-23 16:51:06.871 +08:00 [INF]   - Lion.AbpPro.CAP.AbpProAbpCapModule
+2024-03-23 16:51:06.872 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.Theme.Basic.AbpAspNetCoreMvcUiBasicThemeModule
+2024-03-23 16:51:06.872 +08:00 [INF]   - Volo.Abp.Caching.StackExchangeRedis.AbpCachingStackExchangeRedisModule
+2024-03-23 16:51:07.716 +08:00 [INF] DB tables already exist. Exit install
+2024-03-23 16:51:07.748 +08:00 [INF] Starting Hangfire Server using job storage: 'Server: localhost@daer'
+2024-03-23 16:51:07.750 +08:00 [INF] Using the following options for SQL Server job storage:
+2024-03-23 16:51:07.751 +08:00 [INF]     Queue poll interval: 00:00:15.
+2024-03-23 16:51:07.752 +08:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2024-03-23 16:51:08.091 +08:00 [INF] Server laptop-7ojdk6rl:9392:1d5d7e11 successfully announced in 306.0581 ms
+2024-03-23 16:51:08.103 +08:00 [INF] Server laptop-7ojdk6rl:9392:1d5d7e11 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2024-03-23 16:51:08.251 +08:00 [INF] Server laptop-7ojdk6rl:9392:1d5d7e11 all the dispatchers started
+2024-03-23 16:51:09.459 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: LAPTOP-7OJDK6RL_78ebc3db226f47cbada3f0d063952c1f
+2024-03-23 16:51:09.520 +08:00 [INF] Connected to Redis.
+2024-03-23 16:51:09.521 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: LAPTOP-7OJDK6RL_fedafa6444e7430280f67bf4ad072043
+2024-03-23 16:51:09.545 +08:00 [INF] Connected to Redis.
+2024-03-23 16:51:09.575 +08:00 [INF] Initialized all ABP modules.
+2024-03-23 16:51:09.675 +08:00 [INF] Now listening on: http://[::]:5000
+2024-03-23 16:51:09.680 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2024-03-23 16:51:09.681 +08:00 [INF] Hosting environment: Development
+2024-03-23 16:51:09.683 +08:00 [INF] Content root path: D:\XJT\项目4-达尔\zengbu\aspnet-core\services\host\Lion.AbpPro.HttpApi.Host
+2024-03-23 16:51:16.015 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - -
+2024-03-23 16:51:16.472 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-23 16:51:16.737 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-23 16:51:17.873 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui.css - -
+2024-03-23 16:51:17.885 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/_framework/aspnetcore-browser-refresh.js - -
+2024-03-23 16:51:17.885 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/_vs/browserLink - -
+2024-03-23 16:51:17.891 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/_framework/aspnetcore-browser-refresh.js - - - 200 12380 application/javascript;+charset=utf-8 4.7980ms
+2024-03-23 16:51:17.902 +08:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2024-03-23 16:51:17.920 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - - - 200 - text/html;charset=utf-8 1908.5341ms
+2024-03-23 16:51:17.920 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui.css - - - 200 143632 text/css 46.9482ms
+2024-03-23 16:51:17.957 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 72.1374ms
+2024-03-23 16:51:18.163 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/AbpPro/swagger.json - -
+2024-03-23 16:51:18.175 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/favicon-32x32.png - -
+2024-03-23 16:51:18.184 +08:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2024-03-23 16:51:18.186 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/favicon-32x32.png - - - 200 628 image/png 11.0472ms
+2024-03-23 16:51:20.470 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/AbpPro/swagger.json - - - 200 - application/json;charset=utf-8 2307.0206ms
+2024-03-23 16:51:37.043 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/abp/Swashbuckle/SetCsrfCookie - -
+2024-03-23 16:51:37.121 +08:00 [INF] Executing endpoint 'Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle)'
+2024-03-23 16:51:37.156 +08:00 [INF] Route matched with {area = "Abp", action = "SetCsrfCookie", controller = "AbpSwashbuckle", page = ""}. Executing controller action with signature Void SetCsrfCookie() on controller Volo.Abp.Swashbuckle.AbpSwashbuckleController (Volo.Abp.Swashbuckle).
+2024-03-23 16:51:37.211 +08:00 [INF] Executing action method Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle) - Validation state: "Valid"
+2024-03-23 16:51:37.229 +08:00 [WRN] The cookie 'XSRF-TOKEN' has set 'SameSite=None' and must also set 'Secure'.
+2024-03-23 16:51:37.235 +08:00 [INF] Executed action method Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle), returned result Microsoft.AspNetCore.Mvc.EmptyResult in 10.7408ms.
+2024-03-23 16:51:37.256 +08:00 [INF] Executed action Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle) in 91.4019ms
+2024-03-23 16:51:37.259 +08:00 [INF] Executed endpoint 'Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle)'
+2024-03-23 16:51:37.261 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/abp/Swashbuckle/SetCsrfCookie - - - 204 - - 217.6583ms
+2024-03-23 16:51:37.306 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/GetAllListStorageBoxDetailAsync - 0
+2024-03-23 16:51:37.312 +08:00 [INF] CORS policy execution failed.
+2024-03-23 16:51:37.313 +08:00 [INF] Request origin http://localhost:5000 does not have permission to access the resource.
+2024-03-23 16:51:37.316 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetAllListStorageBoxDetailAsync (WarehouseManagement.HttpApi)'
+2024-03-23 16:51:37.321 +08:00 [INF] Route matched with {action = "GetAllListStorageBoxDetail", controller = "StorageBoxDetails", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.ResultRcljZmcallPCDto]] GetAllListStorageBoxDetailAsync() on controller WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController (WarehouseManagement.HttpApi).
+2024-03-23 16:51:38.005 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetAllListStorageBoxDetailAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-23 16:51:39.552 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetAllListStorageBoxDetailAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 1545.5159ms.
+2024-03-23 16:51:39.646 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.ResultRcljZmcallPCDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-23 16:51:39.683 +08:00 [INF] Executed action WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetAllListStorageBoxDetailAsync (WarehouseManagement.HttpApi) in 2359.057ms
+2024-03-23 16:51:39.687 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetAllListStorageBoxDetailAsync (WarehouseManagement.HttpApi)'
+2024-03-23 16:51:40.083 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/GetAllListStorageBoxDetailAsync - 0 - 200 - application/json;+charset=utf-8 2777.0444ms

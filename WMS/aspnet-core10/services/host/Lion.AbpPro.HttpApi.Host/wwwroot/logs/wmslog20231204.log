@@ -1,0 +1,666 @@
+2023-12-04 14:31:27.965 +08:00 [INF] Starting default Dispatcher
+2023-12-04 14:31:28.072 +08:00 [INF] Starting the processing server.
+2023-12-04 14:31:28.075 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleEto.Deleted
+2023-12-04 14:31:28.076 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleNameChangedEto
+2023-12-04 14:31:28.077 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 MyApp.StockTask.Completed
+2023-12-04 14:31:28.078 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Lion.AbpPro.NotificationManagement.Notifications.DistributedEvents.CreatedNotificationDistributedEvent
+2023-12-04 14:31:28.107 +08:00 [INF] ### CAP started!
+2023-12-04 14:31:28.143 +08:00 [INF] Loaded ABP modules:
+2023-12-04 14:31:28.144 +08:00 [INF] - Lion.AbpPro.AbpProHttpApiHostModule
+2023-12-04 14:31:28.144 +08:00 [INF]   - Lion.AbpPro.AbpProHttpApiModule
+2023-12-04 14:31:28.145 +08:00 [INF]     - Lion.AbpPro.AbpProApplicationContractsModule
+2023-12-04 14:31:28.145 +08:00 [INF]       - Lion.AbpPro.AbpProDomainSharedModule
+2023-12-04 14:31:28.146 +08:00 [INF]         - Volo.Abp.AuditLogging.AbpAuditLoggingDomainSharedModule
+2023-12-04 14:31:28.147 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainSharedModule
+2023-12-04 14:31:28.147 +08:00 [INF]         - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainSharedModule
+2023-12-04 14:31:28.148 +08:00 [INF]           - Volo.Abp.Validation.AbpValidationModule
+2023-12-04 14:31:28.149 +08:00 [INF]             - Volo.Abp.Validation.AbpValidationAbstractionsModule
+2023-12-04 14:31:28.149 +08:00 [INF]             - Volo.Abp.Localization.AbpLocalizationModule
+2023-12-04 14:31:28.150 +08:00 [INF]               - Volo.Abp.VirtualFileSystem.AbpVirtualFileSystemModule
+2023-12-04 14:31:28.151 +08:00 [INF]               - Volo.Abp.Settings.AbpSettingsModule
+2023-12-04 14:31:28.151 +08:00 [INF]                 - Volo.Abp.Localization.AbpLocalizationAbstractionsModule
+2023-12-04 14:31:28.151 +08:00 [INF]                 - Volo.Abp.Security.AbpSecurityModule
+2023-12-04 14:31:28.152 +08:00 [INF]                 - Volo.Abp.MultiTenancy.AbpMultiTenancyModule
+2023-12-04 14:31:28.152 +08:00 [INF]                   - Volo.Abp.Data.AbpDataModule
+2023-12-04 14:31:28.153 +08:00 [INF]                     - Volo.Abp.ObjectExtending.AbpObjectExtendingModule
+2023-12-04 14:31:28.154 +08:00 [INF]                     - Volo.Abp.Uow.AbpUnitOfWorkModule
+2023-12-04 14:31:28.155 +08:00 [INF]                     - Volo.Abp.EventBus.Abstractions.AbpEventBusAbstractionsModule
+2023-12-04 14:31:28.156 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityDomainSharedModule
+2023-12-04 14:31:28.156 +08:00 [INF]           - Volo.Abp.Users.AbpUsersDomainSharedModule
+2023-12-04 14:31:28.157 +08:00 [INF]           - Volo.Abp.Features.AbpFeaturesModule
+2023-12-04 14:31:28.158 +08:00 [INF]             - Volo.Abp.Authorization.AbpAuthorizationAbstractionsModule
+2023-12-04 14:31:28.158 +08:00 [INF]         - Volo.Abp.IdentityServer.AbpIdentityServerDomainSharedModule
+2023-12-04 14:31:28.159 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainSharedModule
+2023-12-04 14:31:28.159 +08:00 [INF]         - Volo.Abp.SettingManagement.AbpSettingManagementDomainSharedModule
+2023-12-04 14:31:28.160 +08:00 [INF]         - Volo.Abp.TenantManagement.AbpTenantManagementDomainSharedModule
+2023-12-04 14:31:28.160 +08:00 [INF]         - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainSharedModule
+2023-12-04 14:31:28.161 +08:00 [INF]         - Lion.AbpPro.FileManagement.FileManagementDomainSharedModule
+2023-12-04 14:31:28.162 +08:00 [INF]         - Lion.AbpPro.BookManagement.BookManagementDomainSharedModule
+2023-12-04 14:31:28.162 +08:00 [INF]         - WarehouseManagement.WarehouseManagementDomainSharedModule
+2023-12-04 14:31:28.165 +08:00 [INF]       - Volo.Abp.Account.AbpAccountApplicationContractsModule
+2023-12-04 14:31:28.167 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityApplicationContractsModule
+2023-12-04 14:31:28.168 +08:00 [INF]           - Volo.Abp.Users.AbpUsersAbstractionModule
+2023-12-04 14:31:28.168 +08:00 [INF]             - Volo.Abp.EventBus.AbpEventBusModule
+2023-12-04 14:31:28.170 +08:00 [INF]               - Volo.Abp.Json.AbpJsonModule
+2023-12-04 14:31:28.170 +08:00 [INF]                 - Volo.Abp.Timing.AbpTimingModule
+2023-12-04 14:31:28.171 +08:00 [INF]               - Volo.Abp.Guids.AbpGuidsModule
+2023-12-04 14:31:28.172 +08:00 [INF]               - Volo.Abp.BackgroundWorkers.AbpBackgroundWorkersModule
+2023-12-04 14:31:28.173 +08:00 [INF]                 - Volo.Abp.Threading.AbpThreadingModule
+2023-12-04 14:31:28.175 +08:00 [INF]               - Volo.Abp.DistributedLocking.AbpDistributedLockingAbstractionsModule
+2023-12-04 14:31:28.176 +08:00 [INF]           - Volo.Abp.Authorization.AbpAuthorizationModule
+2023-12-04 14:31:28.177 +08:00 [INF]           - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationContractsModule
+2023-12-04 14:31:28.178 +08:00 [INF]             - Volo.Abp.Application.AbpDddApplicationContractsModule
+2023-12-04 14:31:28.178 +08:00 [INF]               - Volo.Abp.Auditing.AbpAuditingContractsModule
+2023-12-04 14:31:28.179 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationContractsModule
+2023-12-04 14:31:28.180 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementApplicationContractsModule
+2023-12-04 14:31:28.180 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementApplicationContractsModule
+2023-12-04 14:31:28.181 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationContractsModule
+2023-12-04 14:31:28.182 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementApplicationContractsModule
+2023-12-04 14:31:28.182 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementApplicationContractsModule
+2023-12-04 14:31:28.183 +08:00 [INF]       - WarehouseManagement.WarehouseManagementApplicationContractsModule
+2023-12-04 14:31:28.186 +08:00 [INF]     - Volo.Abp.Account.AbpAccountHttpApiModule
+2023-12-04 14:31:28.187 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityHttpApiModule
+2023-12-04 14:31:28.188 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcModule
+2023-12-04 14:31:28.188 +08:00 [INF]           - Volo.Abp.AspNetCore.AbpAspNetCoreModule
+2023-12-04 14:31:28.189 +08:00 [INF]             - Volo.Abp.Auditing.AbpAuditingModule
+2023-12-04 14:31:28.191 +08:00 [INF]             - Volo.Abp.Http.AbpHttpModule
+2023-12-04 14:31:28.192 +08:00 [INF]               - Volo.Abp.Http.AbpHttpAbstractionsModule
+2023-12-04 14:31:28.193 +08:00 [INF]               - Volo.Abp.Minify.AbpMinifyModule
+2023-12-04 14:31:28.193 +08:00 [INF]             - Volo.Abp.ExceptionHandling.AbpExceptionHandlingModule
+2023-12-04 14:31:28.194 +08:00 [INF]           - Volo.Abp.ApiVersioning.AbpApiVersioningAbstractionsModule
+2023-12-04 14:31:28.195 +08:00 [INF]           - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcContractsModule
+2023-12-04 14:31:28.196 +08:00 [INF]           - Volo.Abp.UI.Navigation.AbpUiNavigationModule
+2023-12-04 14:31:28.197 +08:00 [INF]             - Volo.Abp.UI.AbpUiModule
+2023-12-04 14:31:28.197 +08:00 [INF]           - Volo.Abp.GlobalFeatures.AbpGlobalFeaturesModule
+2023-12-04 14:31:28.198 +08:00 [INF]           - Volo.Abp.Application.AbpDddApplicationModule
+2023-12-04 14:31:28.201 +08:00 [INF]             - Volo.Abp.Domain.AbpDddDomainModule
+2023-12-04 14:31:28.203 +08:00 [INF]               - Volo.Abp.ObjectMapping.AbpObjectMappingModule
+2023-12-04 14:31:28.203 +08:00 [INF]               - Volo.Abp.Specifications.AbpSpecificationsModule
+2023-12-04 14:31:28.204 +08:00 [INF]     - Volo.Abp.PermissionManagement.HttpApi.AbpPermissionManagementHttpApiModule
+2023-12-04 14:31:28.205 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementHttpApiModule
+2023-12-04 14:31:28.205 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementHttpApiModule
+2023-12-04 14:31:28.208 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementHttpApiModule
+2023-12-04 14:31:28.208 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementHttpApiModule
+2023-12-04 14:31:28.209 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementHttpApiModule
+2023-12-04 14:31:28.210 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationContractsModule
+2023-12-04 14:31:28.211 +08:00 [INF]         - Lion.AbpPro.NotificationManagement.NotificationManagementDomainSharedModule
+2023-12-04 14:31:28.212 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementHttpApiModule
+2023-12-04 14:31:28.213 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementHttpApiModule
+2023-12-04 14:31:28.214 +08:00 [INF]     - WarehouseManagement.WarehouseManagementHttpApiModule
+2023-12-04 14:31:28.214 +08:00 [INF]   - Lion.AbpPro.Shared.Hosting.Microservices.SharedHostingMicroserviceModule
+2023-12-04 14:31:28.215 +08:00 [INF]     - Volo.Abp.Swashbuckle.AbpSwashbuckleModule
+2023-12-04 14:31:28.216 +08:00 [INF]     - Volo.Abp.Autofac.AbpAutofacModule
+2023-12-04 14:31:28.216 +08:00 [INF]       - Volo.Abp.Castle.AbpCastleCoreModule
+2023-12-04 14:31:28.217 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.MultiTenancy.AbpAspNetCoreMvcUiMultiTenancyModule
+2023-12-04 14:31:28.218 +08:00 [INF]     - Volo.Abp.AspNetCore.Mvc.UI.Theme.Shared.AbpAspNetCoreMvcUiThemeSharedModule
+2023-12-04 14:31:28.218 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Bootstrap.AbpAspNetCoreMvcUiBootstrapModule
+2023-12-04 14:31:28.219 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.AbpAspNetCoreMvcUiModule
+2023-12-04 14:31:28.220 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Packages.AbpAspNetCoreMvcUiPackagesModule
+2023-12-04 14:31:28.220 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingAbstractionsModule
+2023-12-04 14:31:28.221 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Widgets.AbpAspNetCoreMvcUiWidgetsModule
+2023-12-04 14:31:28.221 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingModule
+2023-12-04 14:31:28.222 +08:00 [INF]     - Volo.Abp.AspNetCore.MultiTenancy.AbpAspNetCoreMultiTenancyModule
+2023-12-04 14:31:28.223 +08:00 [INF]   - Lion.AbpPro.EntityFrameworkCore.AbpProEntityFrameworkCoreModule
+2023-12-04 14:31:28.223 +08:00 [INF]     - Lion.AbpPro.AbpProDomainModule
+2023-12-04 14:31:28.224 +08:00 [INF]       - Volo.Abp.AuditLogging.AbpAuditLoggingDomainModule
+2023-12-04 14:31:28.225 +08:00 [INF]       - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainModule
+2023-12-04 14:31:28.226 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsModule
+2023-12-04 14:31:28.226 +08:00 [INF]           - Volo.Abp.BackgroundJobs.AbpBackgroundJobsAbstractionsModule
+2023-12-04 14:31:28.227 +08:00 [INF]         - Volo.Abp.AutoMapper.AbpAutoMapperModule
+2023-12-04 14:31:28.227 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainModule
+2023-12-04 14:31:28.228 +08:00 [INF]         - Volo.Abp.Caching.AbpCachingModule
+2023-12-04 14:31:28.229 +08:00 [INF]           - Volo.Abp.Serialization.AbpSerializationModule
+2023-12-04 14:31:28.229 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityDomainModule
+2023-12-04 14:31:28.231 +08:00 [INF]         - Volo.Abp.Users.AbpUsersDomainModule
+2023-12-04 14:31:28.231 +08:00 [INF]       - Volo.Abp.PermissionManagement.Identity.AbpPermissionManagementDomainIdentityModule
+2023-12-04 14:31:28.232 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainModule
+2023-12-04 14:31:28.233 +08:00 [INF]       - Volo.Abp.IdentityServer.AbpIdentityServerDomainModule
+2023-12-04 14:31:28.234 +08:00 [INF]       - Volo.Abp.PermissionManagement.IdentityServer.AbpPermissionManagementDomainIdentityServerModule
+2023-12-04 14:31:28.235 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementDomainModule
+2023-12-04 14:31:28.235 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementDomainModule
+2023-12-04 14:31:28.236 +08:00 [INF]       - Volo.Abp.Emailing.AbpEmailingModule
+2023-12-04 14:31:28.237 +08:00 [INF]         - Volo.Abp.TextTemplating.AbpTextTemplatingModule
+2023-12-04 14:31:28.237 +08:00 [INF]           - Volo.Abp.TextTemplating.Scriban.AbpTextTemplatingScribanModule
+2023-12-04 14:31:28.238 +08:00 [INF]             - Volo.Abp.TextTemplating.AbpTextTemplatingCoreModule
+2023-12-04 14:31:28.238 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainModule
+2023-12-04 14:31:28.239 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementDomainModule
+2023-12-04 14:31:28.241 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementDomainModule
+2023-12-04 14:31:28.242 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementDomainModule
+2023-12-04 14:31:28.242 +08:00 [INF]       - WarehouseManagement.WarehouseManagementDomainModule
+2023-12-04 14:31:28.243 +08:00 [INF]     - Volo.Abp.Identity.EntityFrameworkCore.AbpIdentityEntityFrameworkCoreModule
+2023-12-04 14:31:28.244 +08:00 [INF]       - Volo.Abp.Users.EntityFrameworkCore.AbpUsersEntityFrameworkCoreModule
+2023-12-04 14:31:28.245 +08:00 [INF]         - Volo.Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule
+2023-12-04 14:31:28.245 +08:00 [INF]     - Volo.Abp.IdentityServer.EntityFrameworkCore.AbpIdentityServerEntityFrameworkCoreModule
+2023-12-04 14:31:28.246 +08:00 [INF]     - Volo.Abp.PermissionManagement.EntityFrameworkCore.AbpPermissionManagementEntityFrameworkCoreModule
+2023-12-04 14:31:28.247 +08:00 [INF]     - Volo.Abp.SettingManagement.EntityFrameworkCore.AbpSettingManagementEntityFrameworkCoreModule
+2023-12-04 14:31:28.248 +08:00 [INF]     - Volo.Abp.EntityFrameworkCore.MySQL.AbpEntityFrameworkCoreMySQLModule
+2023-12-04 14:31:28.248 +08:00 [INF]     - Volo.Abp.BackgroundJobs.EntityFrameworkCore.AbpBackgroundJobsEntityFrameworkCoreModule
+2023-12-04 14:31:28.249 +08:00 [INF]     - Volo.Abp.AuditLogging.EntityFrameworkCore.AbpAuditLoggingEntityFrameworkCoreModule
+2023-12-04 14:31:28.250 +08:00 [INF]     - Volo.Abp.TenantManagement.EntityFrameworkCore.AbpTenantManagementEntityFrameworkCoreModule
+2023-12-04 14:31:28.250 +08:00 [INF]     - Volo.Abp.FeatureManagement.EntityFrameworkCore.AbpFeatureManagementEntityFrameworkCoreModule
+2023-12-04 14:31:28.251 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.EntityFrameworkCore.DataDictionaryManagementEntityFrameworkCoreModule
+2023-12-04 14:31:28.252 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.EntityFrameworkCore.NotificationManagementEntityFrameworkCoreModule
+2023-12-04 14:31:28.253 +08:00 [INF]     - Lion.AbpPro.FileManagement.EntityFrameworkCore.FileManagementEntityFrameworkCoreModule
+2023-12-04 14:31:28.253 +08:00 [INF]     - Lion.AbpPro.BookManagement.EntityFrameworkCore.BookManagementEntityFrameworkCoreModule
+2023-12-04 14:31:28.254 +08:00 [INF]     - WarehouseManagement.EntityFrameworkCore.WarehouseManagementEntityFrameworkCoreModule
+2023-12-04 14:31:28.255 +08:00 [INF]   - Volo.Abp.AspNetCore.Authentication.JwtBearer.AbpAspNetCoreAuthenticationJwtBearerModule
+2023-12-04 14:31:28.255 +08:00 [INF]   - Volo.Abp.AspNetCore.Serilog.AbpAspNetCoreSerilogModule
+2023-12-04 14:31:28.256 +08:00 [INF]   - Volo.Abp.Account.Web.AbpAccountWebModule
+2023-12-04 14:31:28.257 +08:00 [INF]     - Volo.Abp.Identity.AspNetCore.AbpIdentityAspNetCoreModule
+2023-12-04 14:31:28.258 +08:00 [INF]   - Volo.Abp.BackgroundJobs.Hangfire.AbpBackgroundJobsHangfireModule
+2023-12-04 14:31:28.259 +08:00 [INF]     - Volo.Abp.Hangfire.AbpHangfireModule
+2023-12-04 14:31:28.259 +08:00 [INF]   - Lion.AbpPro.AbpProApplicationModule
+2023-12-04 14:31:28.260 +08:00 [INF]     - Volo.Abp.Account.AbpAccountApplicationModule
+2023-12-04 14:31:28.261 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityApplicationModule
+2023-12-04 14:31:28.261 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationModule
+2023-12-04 14:31:28.262 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementApplicationModule
+2023-12-04 14:31:28.262 +08:00 [INF]     - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationModule
+2023-12-04 14:31:28.263 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementApplicationModule
+2023-12-04 14:31:28.264 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationModule
+2023-12-04 14:31:28.264 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationModule
+2023-12-04 14:31:28.265 +08:00 [INF]       - Volo.Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule
+2023-12-04 14:31:28.265 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementApplicationModule
+2023-12-04 14:31:28.266 +08:00 [INF]       - Volo.Abp.BlobStoring.Aliyun.AbpBlobStoringAliyunModule
+2023-12-04 14:31:28.266 +08:00 [INF]         - Volo.Abp.BlobStoring.AbpBlobStoringModule
+2023-12-04 14:31:28.267 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementApplicationModule
+2023-12-04 14:31:28.267 +08:00 [INF]     - WarehouseManagement.WarehouseManagementApplicationModule
+2023-12-04 14:31:28.268 +08:00 [INF]   - Lion.AbpPro.CAP.AbpProAbpCapModule
+2023-12-04 14:31:28.268 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.Theme.Basic.AbpAspNetCoreMvcUiBasicThemeModule
+2023-12-04 14:31:28.269 +08:00 [INF]   - Volo.Abp.Caching.StackExchangeRedis.AbpCachingStackExchangeRedisModule
+2023-12-04 14:31:28.850 +08:00 [INF] DB tables already exist. Exit install
+2023-12-04 14:31:28.978 +08:00 [INF] Starting Hangfire Server using job storage: 'Server: localhost@daer'
+2023-12-04 14:31:29.049 +08:00 [INF] Using the following options for SQL Server job storage:
+2023-12-04 14:31:29.051 +08:00 [INF]     Queue poll interval: 00:00:15.
+2023-12-04 14:31:29.058 +08:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2023-12-04 14:31:29.746 +08:00 [INF] Server laptop-1bo4k28d:27588:1e0db765 successfully announced in 535.6736 ms
+2023-12-04 14:31:29.759 +08:00 [INF] Server laptop-1bo4k28d:27588:1e0db765 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2023-12-04 14:31:29.785 +08:00 [INF] 1 servers were removed due to timeout
+2023-12-04 14:31:30.052 +08:00 [INF] Server laptop-1bo4k28d:27588:1e0db765 all the dispatchers started
+2023-12-04 14:31:30.405 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: LAPTOP-1BO4K28D_e67234dd7e4b4355adcea213b95c91c8
+2023-12-04 14:31:30.493 +08:00 [INF] Connected to Redis.
+2023-12-04 14:31:30.494 +08:00 [INF] Initialized all ABP modules.
+2023-12-04 14:31:30.607 +08:00 [INF] Now listening on: http://[::]:5000
+2023-12-04 14:31:30.612 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2023-12-04 14:31:30.613 +08:00 [INF] Hosting environment: Development
+2023-12-04 14:31:30.613 +08:00 [INF] Content root path: D:\Project\daer\host\aspnet-core\services\host\Lion.AbpPro.HttpApi.Host
+2023-12-04 14:32:03.452 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/app/account/login - -
+2023-12-04 14:32:03.903 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-04 14:32:04.028 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-04 14:32:04.131 +08:00 [INF] CORS policy execution successful.
+2023-12-04 14:32:04.180 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/app/account/login - - - 204 - - 728.6221ms
+2023-12-04 14:32:04.185 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/app/account/login application/json 37
+2023-12-04 14:32:04.192 +08:00 [INF] CORS policy execution successful.
+2023-12-04 14:32:04.668 +08:00 [INF] Executing endpoint 'Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi)'
+2023-12-04 14:32:04.715 +08:00 [INF] Route matched with {action = "Login", controller = "Account", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Lion.AbpPro.Users.Dtos.LoginOutput] LoginAsync(Lion.AbpPro.Users.Dtos.LoginInput) on controller Lion.AbpPro.Controllers.Systems.AccountController (Lion.AbpPro.HttpApi).
+2023-12-04 14:32:05.434 +08:00 [INF] Executing action method Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi) - Validation state: "Valid"
+2023-12-04 14:32:06.438 +08:00 [WRN] The cookie '.AspNetCore.Identity.Application' has set 'SameSite=None' and must also set 'Secure'.
+2023-12-04 14:32:06.441 +08:00 [INF] AuthenticationScheme: Identity.Application signed in.
+2023-12-04 14:32:06.534 +08:00 [INF] Executed action method Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 1089.8316ms.
+2023-12-04 14:32:06.557 +08:00 [INF] Executing ObjectResult, writing value of type 'Lion.AbpPro.Users.Dtos.LoginOutput'.
+2023-12-04 14:32:06.575 +08:00 [INF] Executed action Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi) in 1851.6778ms
+2023-12-04 14:32:06.579 +08:00 [INF] Executed endpoint 'Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi)'
+2023-12-04 14:32:06.902 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/app/account/login application/json 37 - 200 - application/json;+charset=utf-8 2716.1588ms
+2023-12-04 14:32:06.909 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/abp/application-configuration - -
+2023-12-04 14:32:06.911 +08:00 [INF] CORS policy execution successful.
+2023-12-04 14:32:06.913 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/abp/application-configuration - - - 204 - - 4.2786ms
+2023-12-04 14:32:06.914 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/abp/application-configuration - -
+2023-12-04 14:32:06.916 +08:00 [INF] CORS policy execution successful.
+2023-12-04 14:32:06.963 +08:00 [INF] Executing endpoint 'Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc)'
+2023-12-04 14:32:06.967 +08:00 [INF] Route matched with {area = "abp", action = "Get", controller = "AbpApplicationConfiguration", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.ApplicationConfigurationDto] GetAsync() on controller Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController (Volo.Abp.AspNetCore.Mvc).
+2023-12-04 14:32:06.986 +08:00 [INF] Executing action method Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc) - Validation state: "Valid"
+2023-12-04 14:32:06.990 +08:00 [WRN] The cookie 'XSRF-TOKEN' has set 'SameSite=None' and must also set 'Secure'.
+2023-12-04 14:32:07.307 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-04 14:32:07.409 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-04 14:32:07.869 +08:00 [INF] Executed action method Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 882.2303ms.
+2023-12-04 14:32:07.877 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.ApplicationConfigurationDto'.
+2023-12-04 14:32:07.902 +08:00 [INF] Executed action Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc) in 932.9471ms
+2023-12-04 14:32:07.905 +08:00 [INF] Executed endpoint 'Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc)'
+2023-12-04 14:32:07.909 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-04 14:32:07.917 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-04 14:32:07.934 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-04 14:32:07.942 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-04 14:32:07.944 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/abp/application-configuration - - - 200 - application/json;+charset=utf-8 1029.3784ms
+2023-12-04 14:32:37.613 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - -
+2023-12-04 14:32:37.615 +08:00 [INF] CORS policy execution successful.
+2023-12-04 14:32:37.616 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - - - 204 - - 3.2147ms
+2023-12-04 14:32:37.617 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 28
+2023-12-04 14:32:37.621 +08:00 [INF] CORS policy execution successful.
+2023-12-04 14:32:37.622 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 14:32:37.625 +08:00 [INF] Route matched with {action = "GetListByScanBoxCode", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[WarehouseManagement.StorageBoxs.GoodsInBox]] GetListByScanBoxCodeAsync(WarehouseManagement.StorageBoxs.Dto.CreateStorageBoxDto) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-12-04 14:32:39.856 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-04 14:32:40.389 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 530.1131ms.
+2023-12-04 14:32:40.420 +08:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[WarehouseManagement.StorageBoxs.GoodsInBox, WarehouseManagement.Domain.Shared, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-04 14:32:40.428 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) in 2802.0392ms
+2023-12-04 14:32:40.430 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 14:32:40.458 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 28 - 200 - application/json;+charset=utf-8 2840.5756ms
+2023-12-04 14:44:59.011 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrder - -
+2023-12-04 14:44:59.014 +08:00 [INF] CORS policy execution successful.
+2023-12-04 14:44:59.015 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrder - - - 204 - - 3.5046ms
+2023-12-04 14:44:59.017 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrder application/json 44
+2023-12-04 14:44:59.019 +08:00 [INF] CORS policy execution successful.
+2023-12-04 14:44:59.022 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderAsync (WarehouseManagement.HttpApi)'
+2023-12-04 14:44:59.026 +08:00 [INF] Route matched with {action = "GetPagingListByOrder", controller = "StorageBoxDetails", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto]] GetPagingListByOrderAsync(WarehouseManagement.StorageBoxs.Dto.PageStorageBoxDetailByOrderandGoods) on controller WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController (WarehouseManagement.HttpApi).
+2023-12-04 14:44:59.073 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-04 14:44:59.279 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 204.2933ms.
+2023-12-04 14:44:59.303 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-04 14:44:59.321 +08:00 [INF] Executed action WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderAsync (WarehouseManagement.HttpApi) in 293.0824ms
+2023-12-04 14:44:59.324 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderAsync (WarehouseManagement.HttpApi)'
+2023-12-04 14:44:59.363 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrder application/json 44 - 200 - application/json;+charset=utf-8 345.7644ms
+2023-12-04 14:57:40.342 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - -
+2023-12-04 14:57:40.344 +08:00 [INF] CORS policy execution successful.
+2023-12-04 14:57:40.346 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - - - 204 - - 3.9569ms
+2023-12-04 14:57:40.347 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 27
+2023-12-04 14:57:40.348 +08:00 [INF] CORS policy execution successful.
+2023-12-04 14:57:40.350 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 14:57:40.351 +08:00 [INF] Route matched with {action = "GetListByScanBoxCode", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[WarehouseManagement.StorageBoxs.GoodsInBox]] GetListByScanBoxCodeAsync(WarehouseManagement.StorageBoxs.Dto.CreateStorageBoxDto) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-12-04 14:57:40.380 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-04 14:57:40.636 +08:00 [WRN] ---------- RemoteServiceErrorInfo ----------
+{
+  "code": null,
+  "message": "料箱信息不存在",
+  "details": "UserFriendlyException: 料箱信息不存在\r\nSTACK TRACE:    at WarehouseManagement.StorageBoxs.StorageBoxAppService.GetListByScanBoxCodeAsync(CreateStorageBoxDto input) in D:\\Project\\daer\\host\\aspnet-core\\modules\\WarehouseManagement\\src\\WarehouseManagement.Application\\StorageBoxs\\StorageBoxAppService.cs:line 357\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.GlobalFeatures.GlobalFeatureInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.Auditing.AuditingInterceptor.ProceedByLoggingAsync(IAbpMethodInvocation invocation, IAuditingHelper auditingHelper, IAuditLogScope auditLogScope)\r\n   at Volo.Abp.Auditing.AuditingInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.Validation.ValidationInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.Uow.UnitOfWorkInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync(CreateStorageBoxDto input) in D:\\Project\\daer\\host\\aspnet-core\\modules\\WarehouseManagement\\src\\WarehouseManagement.HttpApi\\StorageBoxs\\StorageBoxsController.cs:line 135\r\n   at lambda_method3091(Closure , Object )\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextExceptionFilterAsync>g__Awaited|26_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)\r\n",
+  "data": null,
+  "validationErrors": null
+}
+
+2023-12-04 14:57:40.640 +08:00 [WRN] 料箱信息不存在
+Volo.Abp.UserFriendlyException: 料箱信息不存在
+   at WarehouseManagement.StorageBoxs.StorageBoxAppService.GetListByScanBoxCodeAsync(CreateStorageBoxDto input) in D:\Project\daer\host\aspnet-core\modules\WarehouseManagement\src\WarehouseManagement.Application\StorageBoxs\StorageBoxAppService.cs:line 357
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.GlobalFeatures.GlobalFeatureInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.Auditing.AuditingInterceptor.ProceedByLoggingAsync(IAbpMethodInvocation invocation, IAuditingHelper auditingHelper, IAuditLogScope auditLogScope)
+   at Volo.Abp.Auditing.AuditingInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.Validation.ValidationInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.Uow.UnitOfWorkInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync(CreateStorageBoxDto input) in D:\Project\daer\host\aspnet-core\modules\WarehouseManagement\src\WarehouseManagement.HttpApi\StorageBoxs\StorageBoxsController.cs:line 135
+   at lambda_method3091(Closure , Object )
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextExceptionFilterAsync>g__Awaited|26_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+2023-12-04 14:57:40.646 +08:00 [WRN] Code:
+2023-12-04 14:57:40.647 +08:00 [WRN] Details:
+2023-12-04 14:57:40.648 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Http.RemoteServiceErrorResponse'.
+2023-12-04 14:57:40.650 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) in 298.0789ms
+2023-12-04 14:57:40.651 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 14:57:40.688 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 27 - 500 - application/json;+charset=utf-8 340.6406ms
+2023-12-04 14:58:18.020 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - -
+2023-12-04 14:58:18.022 +08:00 [INF] CORS policy execution successful.
+2023-12-04 14:58:18.024 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - - - 204 - - 3.2976ms
+2023-12-04 14:58:18.024 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 26
+2023-12-04 14:58:18.025 +08:00 [INF] CORS policy execution successful.
+2023-12-04 14:58:18.027 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 14:58:18.028 +08:00 [INF] Route matched with {action = "GetListByScanBoxCode", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[WarehouseManagement.StorageBoxs.GoodsInBox]] GetListByScanBoxCodeAsync(WarehouseManagement.StorageBoxs.Dto.CreateStorageBoxDto) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-12-04 14:58:18.056 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-04 14:58:18.168 +08:00 [WRN] ---------- RemoteServiceErrorInfo ----------
+{
+  "code": null,
+  "message": "料箱信息不存在",
+  "details": "UserFriendlyException: 料箱信息不存在\r\nSTACK TRACE:    at WarehouseManagement.StorageBoxs.StorageBoxAppService.GetListByScanBoxCodeAsync(CreateStorageBoxDto input) in D:\\Project\\daer\\host\\aspnet-core\\modules\\WarehouseManagement\\src\\WarehouseManagement.Application\\StorageBoxs\\StorageBoxAppService.cs:line 357\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.GlobalFeatures.GlobalFeatureInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.Auditing.AuditingInterceptor.ProceedByLoggingAsync(IAbpMethodInvocation invocation, IAuditingHelper auditingHelper, IAuditLogScope auditLogScope)\r\n   at Volo.Abp.Auditing.AuditingInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.Validation.ValidationInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.Uow.UnitOfWorkInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync(CreateStorageBoxDto input) in D:\\Project\\daer\\host\\aspnet-core\\modules\\WarehouseManagement\\src\\WarehouseManagement.HttpApi\\StorageBoxs\\StorageBoxsController.cs:line 135\r\n   at lambda_method3091(Closure , Object )\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextExceptionFilterAsync>g__Awaited|26_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)\r\n",
+  "data": null,
+  "validationErrors": null
+}
+
+2023-12-04 14:58:18.170 +08:00 [WRN] 料箱信息不存在
+Volo.Abp.UserFriendlyException: 料箱信息不存在
+   at WarehouseManagement.StorageBoxs.StorageBoxAppService.GetListByScanBoxCodeAsync(CreateStorageBoxDto input) in D:\Project\daer\host\aspnet-core\modules\WarehouseManagement\src\WarehouseManagement.Application\StorageBoxs\StorageBoxAppService.cs:line 357
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.GlobalFeatures.GlobalFeatureInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.Auditing.AuditingInterceptor.ProceedByLoggingAsync(IAbpMethodInvocation invocation, IAuditingHelper auditingHelper, IAuditLogScope auditLogScope)
+   at Volo.Abp.Auditing.AuditingInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.Validation.ValidationInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.Uow.UnitOfWorkInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync(CreateStorageBoxDto input) in D:\Project\daer\host\aspnet-core\modules\WarehouseManagement\src\WarehouseManagement.HttpApi\StorageBoxs\StorageBoxsController.cs:line 135
+   at lambda_method3091(Closure , Object )
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextExceptionFilterAsync>g__Awaited|26_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+2023-12-04 14:58:18.174 +08:00 [WRN] Code:
+2023-12-04 14:58:18.175 +08:00 [WRN] Details:
+2023-12-04 14:58:18.176 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Http.RemoteServiceErrorResponse'.
+2023-12-04 14:58:18.177 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) in 148.686ms
+2023-12-04 14:58:18.178 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 14:58:18.208 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 26 - 500 - application/json;+charset=utf-8 183.5960ms
+2023-12-04 14:58:56.157 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - -
+2023-12-04 14:58:56.159 +08:00 [INF] CORS policy execution successful.
+2023-12-04 14:58:56.159 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - - - 204 - - 2.8887ms
+2023-12-04 14:58:56.160 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 25
+2023-12-04 14:58:56.161 +08:00 [INF] CORS policy execution successful.
+2023-12-04 14:58:56.163 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 14:58:56.164 +08:00 [INF] Route matched with {action = "GetListByScanBoxCode", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[WarehouseManagement.StorageBoxs.GoodsInBox]] GetListByScanBoxCodeAsync(WarehouseManagement.StorageBoxs.Dto.CreateStorageBoxDto) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-12-04 14:58:56.193 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-04 14:58:56.337 +08:00 [WRN] ---------- RemoteServiceErrorInfo ----------
+{
+  "code": null,
+  "message": "料箱信息不存在",
+  "details": "UserFriendlyException: 料箱信息不存在\r\nSTACK TRACE:    at WarehouseManagement.StorageBoxs.StorageBoxAppService.GetListByScanBoxCodeAsync(CreateStorageBoxDto input) in D:\\Project\\daer\\host\\aspnet-core\\modules\\WarehouseManagement\\src\\WarehouseManagement.Application\\StorageBoxs\\StorageBoxAppService.cs:line 357\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.GlobalFeatures.GlobalFeatureInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.Auditing.AuditingInterceptor.ProceedByLoggingAsync(IAbpMethodInvocation invocation, IAuditingHelper auditingHelper, IAuditLogScope auditLogScope)\r\n   at Volo.Abp.Auditing.AuditingInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.Validation.ValidationInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.Uow.UnitOfWorkInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync(CreateStorageBoxDto input) in D:\\Project\\daer\\host\\aspnet-core\\modules\\WarehouseManagement\\src\\WarehouseManagement.HttpApi\\StorageBoxs\\StorageBoxsController.cs:line 135\r\n   at lambda_method3091(Closure , Object )\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextExceptionFilterAsync>g__Awaited|26_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)\r\n",
+  "data": null,
+  "validationErrors": null
+}
+
+2023-12-04 14:58:56.339 +08:00 [WRN] 料箱信息不存在
+Volo.Abp.UserFriendlyException: 料箱信息不存在
+   at WarehouseManagement.StorageBoxs.StorageBoxAppService.GetListByScanBoxCodeAsync(CreateStorageBoxDto input) in D:\Project\daer\host\aspnet-core\modules\WarehouseManagement\src\WarehouseManagement.Application\StorageBoxs\StorageBoxAppService.cs:line 357
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.GlobalFeatures.GlobalFeatureInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.Auditing.AuditingInterceptor.ProceedByLoggingAsync(IAbpMethodInvocation invocation, IAuditingHelper auditingHelper, IAuditLogScope auditLogScope)
+   at Volo.Abp.Auditing.AuditingInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.Validation.ValidationInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.Uow.UnitOfWorkInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync(CreateStorageBoxDto input) in D:\Project\daer\host\aspnet-core\modules\WarehouseManagement\src\WarehouseManagement.HttpApi\StorageBoxs\StorageBoxsController.cs:line 135
+   at lambda_method3091(Closure , Object )
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextExceptionFilterAsync>g__Awaited|26_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+2023-12-04 14:58:56.345 +08:00 [WRN] Code:
+2023-12-04 14:58:56.345 +08:00 [WRN] Details:
+2023-12-04 14:58:56.346 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Http.RemoteServiceErrorResponse'.
+2023-12-04 14:58:56.347 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) in 181.97ms
+2023-12-04 14:58:56.348 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 14:58:56.379 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 25 - 500 - application/json;+charset=utf-8 218.3003ms
+2023-12-04 14:59:08.117 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - -
+2023-12-04 14:59:08.118 +08:00 [INF] CORS policy execution successful.
+2023-12-04 14:59:08.118 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - - - 204 - - 1.5634ms
+2023-12-04 14:59:08.119 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 28
+2023-12-04 14:59:08.120 +08:00 [INF] CORS policy execution successful.
+2023-12-04 14:59:08.121 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 14:59:08.122 +08:00 [INF] Route matched with {action = "GetListByScanBoxCode", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[WarehouseManagement.StorageBoxs.GoodsInBox]] GetListByScanBoxCodeAsync(WarehouseManagement.StorageBoxs.Dto.CreateStorageBoxDto) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-12-04 14:59:08.150 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-04 14:59:08.183 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 29.6843ms.
+2023-12-04 14:59:08.185 +08:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[WarehouseManagement.StorageBoxs.GoodsInBox, WarehouseManagement.Domain.Shared, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-04 14:59:08.186 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) in 62.7197ms
+2023-12-04 14:59:08.187 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 14:59:08.208 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 28 - 200 - application/json;+charset=utf-8 89.1922ms
+2023-12-04 14:59:38.286 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - -
+2023-12-04 14:59:38.287 +08:00 [INF] CORS policy execution successful.
+2023-12-04 14:59:38.290 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - - - 204 - - 3.6656ms
+2023-12-04 14:59:38.291 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 28
+2023-12-04 14:59:38.292 +08:00 [INF] CORS policy execution successful.
+2023-12-04 14:59:38.294 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 14:59:38.295 +08:00 [INF] Route matched with {action = "GetListByScanBoxCode", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[WarehouseManagement.StorageBoxs.GoodsInBox]] GetListByScanBoxCodeAsync(WarehouseManagement.StorageBoxs.Dto.CreateStorageBoxDto) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-12-04 14:59:38.323 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-04 14:59:38.347 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 21.1888ms.
+2023-12-04 14:59:38.349 +08:00 [INF] Executing ObjectResult, writing value of type 'null'.
+2023-12-04 14:59:38.350 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) in 53.8378ms
+2023-12-04 14:59:38.351 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 14:59:38.379 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 28 - 204 0 - 88.4111ms
+2023-12-04 15:00:36.411 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - -
+2023-12-04 15:00:36.413 +08:00 [INF] CORS policy execution successful.
+2023-12-04 15:00:36.414 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - - - 204 - - 3.1225ms
+2023-12-04 15:00:36.415 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 28
+2023-12-04 15:00:36.415 +08:00 [INF] CORS policy execution successful.
+2023-12-04 15:00:36.417 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 15:00:36.418 +08:00 [INF] Route matched with {action = "GetListByScanBoxCode", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[WarehouseManagement.StorageBoxs.GoodsInBox]] GetListByScanBoxCodeAsync(WarehouseManagement.StorageBoxs.Dto.CreateStorageBoxDto) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-12-04 15:00:36.447 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-04 15:00:36.473 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 24.9108ms.
+2023-12-04 15:00:36.475 +08:00 [INF] Executing ObjectResult, writing value of type 'null'.
+2023-12-04 15:00:36.476 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) in 56.754ms
+2023-12-04 15:00:36.476 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 15:00:36.501 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 28 - 204 0 - 86.1686ms
+2023-12-04 15:00:51.033 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - -
+2023-12-04 15:00:51.035 +08:00 [INF] CORS policy execution successful.
+2023-12-04 15:00:51.037 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - - - 204 - - 3.9917ms
+2023-12-04 15:00:51.038 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 26
+2023-12-04 15:00:51.040 +08:00 [INF] CORS policy execution successful.
+2023-12-04 15:00:51.041 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 15:00:51.042 +08:00 [INF] Route matched with {action = "GetListByScanBoxCode", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[WarehouseManagement.StorageBoxs.GoodsInBox]] GetListByScanBoxCodeAsync(WarehouseManagement.StorageBoxs.Dto.CreateStorageBoxDto) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-12-04 15:00:51.070 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-04 15:00:51.213 +08:00 [WRN] ---------- RemoteServiceErrorInfo ----------
+{
+  "code": null,
+  "message": "料箱信息不存在",
+  "details": "UserFriendlyException: 料箱信息不存在\r\nSTACK TRACE:    at WarehouseManagement.StorageBoxs.StorageBoxAppService.GetListByScanBoxCodeAsync(CreateStorageBoxDto input) in D:\\Project\\daer\\host\\aspnet-core\\modules\\WarehouseManagement\\src\\WarehouseManagement.Application\\StorageBoxs\\StorageBoxAppService.cs:line 357\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.GlobalFeatures.GlobalFeatureInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.Auditing.AuditingInterceptor.ProceedByLoggingAsync(IAbpMethodInvocation invocation, IAuditingHelper auditingHelper, IAuditLogScope auditLogScope)\r\n   at Volo.Abp.Auditing.AuditingInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.Validation.ValidationInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.Uow.UnitOfWorkInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync(CreateStorageBoxDto input) in D:\\Project\\daer\\host\\aspnet-core\\modules\\WarehouseManagement\\src\\WarehouseManagement.HttpApi\\StorageBoxs\\StorageBoxsController.cs:line 135\r\n   at lambda_method3091(Closure , Object )\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextExceptionFilterAsync>g__Awaited|26_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)\r\n",
+  "data": null,
+  "validationErrors": null
+}
+
+2023-12-04 15:00:51.216 +08:00 [WRN] 料箱信息不存在
+Volo.Abp.UserFriendlyException: 料箱信息不存在
+   at WarehouseManagement.StorageBoxs.StorageBoxAppService.GetListByScanBoxCodeAsync(CreateStorageBoxDto input) in D:\Project\daer\host\aspnet-core\modules\WarehouseManagement\src\WarehouseManagement.Application\StorageBoxs\StorageBoxAppService.cs:line 357
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.GlobalFeatures.GlobalFeatureInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.Auditing.AuditingInterceptor.ProceedByLoggingAsync(IAbpMethodInvocation invocation, IAuditingHelper auditingHelper, IAuditLogScope auditLogScope)
+   at Volo.Abp.Auditing.AuditingInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.Validation.ValidationInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.Uow.UnitOfWorkInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync(CreateStorageBoxDto input) in D:\Project\daer\host\aspnet-core\modules\WarehouseManagement\src\WarehouseManagement.HttpApi\StorageBoxs\StorageBoxsController.cs:line 135
+   at lambda_method3091(Closure , Object )
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextExceptionFilterAsync>g__Awaited|26_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+2023-12-04 15:00:51.221 +08:00 [WRN] Code:
+2023-12-04 15:00:51.221 +08:00 [WRN] Details:
+2023-12-04 15:00:51.222 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Http.RemoteServiceErrorResponse'.
+2023-12-04 15:00:51.223 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) in 178.8325ms
+2023-12-04 15:00:51.223 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 15:00:51.250 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 26 - 500 - application/json;+charset=utf-8 212.0230ms
+2023-12-04 15:10:46.440 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - -
+2023-12-04 15:10:46.443 +08:00 [INF] CORS policy execution successful.
+2023-12-04 15:10:46.444 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - - - 204 - - 3.5802ms
+2023-12-04 15:10:46.445 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 28
+2023-12-04 15:10:46.446 +08:00 [INF] CORS policy execution successful.
+2023-12-04 15:10:46.447 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 15:10:46.448 +08:00 [INF] Route matched with {action = "GetListByScanBoxCode", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[WarehouseManagement.StorageBoxs.GoodsInBox]] GetListByScanBoxCodeAsync(WarehouseManagement.StorageBoxs.Dto.CreateStorageBoxDto) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-12-04 15:10:46.477 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-04 15:10:46.510 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 29.8324ms.
+2023-12-04 15:10:46.512 +08:00 [INF] Executing ObjectResult, writing value of type 'null'.
+2023-12-04 15:10:46.513 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) in 63.7518ms
+2023-12-04 15:10:46.514 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 15:10:46.534 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 28 - 204 0 - 88.4253ms
+2023-12-04 15:12:09.037 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - -
+2023-12-04 15:12:09.039 +08:00 [INF] CORS policy execution successful.
+2023-12-04 15:12:09.041 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - - - 204 - - 3.8389ms
+2023-12-04 15:12:09.042 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 28
+2023-12-04 15:12:09.043 +08:00 [INF] CORS policy execution successful.
+2023-12-04 15:12:09.045 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 15:12:09.046 +08:00 [INF] Route matched with {action = "GetListByScanBoxCode", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[WarehouseManagement.StorageBoxs.GoodsInBox]] GetListByScanBoxCodeAsync(WarehouseManagement.StorageBoxs.Dto.CreateStorageBoxDto) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-12-04 15:12:09.073 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-04 15:12:09.097 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 21.9345ms.
+2023-12-04 15:12:09.099 +08:00 [INF] Executing ObjectResult, writing value of type 'null'.
+2023-12-04 15:12:09.100 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) in 52.8348ms
+2023-12-04 15:12:09.101 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 15:12:09.121 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 28 - 204 0 - 78.7832ms
+2023-12-04 15:14:53.853 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/pageEmptyBoxs - -
+2023-12-04 15:14:53.855 +08:00 [INF] CORS policy execution successful.
+2023-12-04 15:14:53.856 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/pageEmptyBoxs - - - 204 - - 3.0923ms
+2023-12-04 15:14:53.857 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/pageEmptyBoxs application/json 2
+2023-12-04 15:14:53.858 +08:00 [INF] CORS policy execution successful.
+2023-12-04 15:14:53.860 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi)'
+2023-12-04 15:14:53.864 +08:00 [INF] Route matched with {action = "GetPagingEmptyBoxList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto]] GetPagingEmptyBoxListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxListInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-12-04 15:14:53.886 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-04 15:14:53.948 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 58.9082ms.
+2023-12-04 15:14:53.954 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-04 15:14:53.957 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi) in 91.3067ms
+2023-12-04 15:14:53.959 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi)'
+2023-12-04 15:14:53.983 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/pageEmptyBoxs application/json 2 - 200 - application/json;+charset=utf-8 125.2351ms
+2023-12-04 15:14:59.412 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrder - -
+2023-12-04 15:14:59.413 +08:00 [INF] CORS policy execution successful.
+2023-12-04 15:14:59.414 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrder - - - 204 - - 2.5339ms
+2023-12-04 15:14:59.416 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrder application/json 44
+2023-12-04 15:14:59.417 +08:00 [INF] CORS policy execution successful.
+2023-12-04 15:14:59.419 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderAsync (WarehouseManagement.HttpApi)'
+2023-12-04 15:14:59.421 +08:00 [INF] Route matched with {action = "GetPagingListByOrder", controller = "StorageBoxDetails", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto]] GetPagingListByOrderAsync(WarehouseManagement.StorageBoxs.Dto.PageStorageBoxDetailByOrderandGoods) on controller WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController (WarehouseManagement.HttpApi).
+2023-12-04 15:14:59.436 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-04 15:14:59.466 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 28.3711ms.
+2023-12-04 15:14:59.483 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-04 15:14:59.486 +08:00 [INF] Executed action WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderAsync (WarehouseManagement.HttpApi) in 63.1142ms
+2023-12-04 15:14:59.487 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderAsync (WarehouseManagement.HttpApi)'
+2023-12-04 15:14:59.522 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrder application/json 44 - 200 - application/json;+charset=utf-8 106.0008ms
+2023-12-04 15:15:07.055 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - -
+2023-12-04 15:15:07.057 +08:00 [INF] CORS policy execution successful.
+2023-12-04 15:15:07.059 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - - - 204 - - 3.5930ms
+2023-12-04 15:15:07.060 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 28
+2023-12-04 15:15:07.061 +08:00 [INF] CORS policy execution successful.
+2023-12-04 15:15:07.063 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 15:15:07.064 +08:00 [INF] Route matched with {action = "GetListByScanBoxCode", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[WarehouseManagement.StorageBoxs.GoodsInBox]] GetListByScanBoxCodeAsync(WarehouseManagement.StorageBoxs.Dto.CreateStorageBoxDto) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-12-04 15:15:07.091 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-04 15:15:07.127 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 32.2678ms.
+2023-12-04 15:15:07.129 +08:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[WarehouseManagement.StorageBoxs.GoodsInBox, WarehouseManagement.Domain.Shared, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-04 15:15:07.130 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) in 64.9023ms
+2023-12-04 15:15:07.131 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 15:15:07.154 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 28 - 200 - application/json;+charset=utf-8 94.5914ms
+2023-12-04 15:15:27.448 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanGoodsCode?goodsCode=200110014 - -
+2023-12-04 15:15:27.454 +08:00 [INF] CORS policy execution successful.
+2023-12-04 15:15:27.454 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanGoodsCode?goodsCode=200110014 - - - 204 - - 5.9298ms
+2023-12-04 15:15:27.455 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanGoodsCode?goodsCode=200110014 - 0
+2023-12-04 15:15:27.456 +08:00 [INF] CORS policy execution successful.
+2023-12-04 15:15:27.457 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanGoodsCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 15:15:27.462 +08:00 [INF] Route matched with {action = "GetListByScanGoodsCode", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[WarehouseManagement.StorageBoxs.GoodsInBox]] GetListByScanGoodsCodeAsync(System.String) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-12-04 15:15:27.520 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanGoodsCodeAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-04 15:15:27.569 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanGoodsCodeAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 44.2886ms.
+2023-12-04 15:15:27.570 +08:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[WarehouseManagement.StorageBoxs.GoodsInBox, WarehouseManagement.Domain.Shared, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-04 15:15:27.571 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanGoodsCodeAsync (WarehouseManagement.HttpApi) in 107.8642ms
+2023-12-04 15:15:27.572 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanGoodsCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 15:15:27.594 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanGoodsCode?goodsCode=200110014 - 0 - 200 - application/json;+charset=utf-8 138.5052ms
+2023-12-04 15:15:38.306 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - -
+2023-12-04 15:15:38.307 +08:00 [INF] CORS policy execution successful.
+2023-12-04 15:15:38.309 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - - - 204 - - 3.2920ms
+2023-12-04 15:15:38.310 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 27
+2023-12-04 15:15:38.311 +08:00 [INF] CORS policy execution successful.
+2023-12-04 15:15:38.313 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 15:15:38.314 +08:00 [INF] Route matched with {action = "GetListByScanBoxCode", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[WarehouseManagement.StorageBoxs.GoodsInBox]] GetListByScanBoxCodeAsync(WarehouseManagement.StorageBoxs.Dto.CreateStorageBoxDto) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-12-04 15:15:38.341 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-04 15:15:38.448 +08:00 [WRN] ---------- RemoteServiceErrorInfo ----------
+{
+  "code": null,
+  "message": "料箱信息不存在",
+  "details": "UserFriendlyException: 料箱信息不存在\r\nSTACK TRACE:    at WarehouseManagement.StorageBoxs.StorageBoxAppService.GetListByScanBoxCodeAsync(CreateStorageBoxDto input) in D:\\Project\\daer\\host\\aspnet-core\\modules\\WarehouseManagement\\src\\WarehouseManagement.Application\\StorageBoxs\\StorageBoxAppService.cs:line 357\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.GlobalFeatures.GlobalFeatureInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.Auditing.AuditingInterceptor.ProceedByLoggingAsync(IAbpMethodInvocation invocation, IAuditingHelper auditingHelper, IAuditLogScope auditLogScope)\r\n   at Volo.Abp.Auditing.AuditingInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.Validation.ValidationInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.Uow.UnitOfWorkInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync(CreateStorageBoxDto input) in D:\\Project\\daer\\host\\aspnet-core\\modules\\WarehouseManagement\\src\\WarehouseManagement.HttpApi\\StorageBoxs\\StorageBoxsController.cs:line 135\r\n   at lambda_method3091(Closure , Object )\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextExceptionFilterAsync>g__Awaited|26_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)\r\n",
+  "data": null,
+  "validationErrors": null
+}
+
+2023-12-04 15:15:38.451 +08:00 [WRN] 料箱信息不存在
+Volo.Abp.UserFriendlyException: 料箱信息不存在
+   at WarehouseManagement.StorageBoxs.StorageBoxAppService.GetListByScanBoxCodeAsync(CreateStorageBoxDto input) in D:\Project\daer\host\aspnet-core\modules\WarehouseManagement\src\WarehouseManagement.Application\StorageBoxs\StorageBoxAppService.cs:line 357
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.GlobalFeatures.GlobalFeatureInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.Auditing.AuditingInterceptor.ProceedByLoggingAsync(IAbpMethodInvocation invocation, IAuditingHelper auditingHelper, IAuditLogScope auditLogScope)
+   at Volo.Abp.Auditing.AuditingInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.Validation.ValidationInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.Uow.UnitOfWorkInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync(CreateStorageBoxDto input) in D:\Project\daer\host\aspnet-core\modules\WarehouseManagement\src\WarehouseManagement.HttpApi\StorageBoxs\StorageBoxsController.cs:line 135
+   at lambda_method3091(Closure , Object )
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextExceptionFilterAsync>g__Awaited|26_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+2023-12-04 15:15:38.456 +08:00 [WRN] Code:
+2023-12-04 15:15:38.456 +08:00 [WRN] Details:
+2023-12-04 15:15:38.457 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Http.RemoteServiceErrorResponse'.
+2023-12-04 15:15:38.458 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) in 141.8062ms
+2023-12-04 15:15:38.459 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 15:15:38.484 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 27 - 500 - application/json;+charset=utf-8 173.6399ms
+2023-12-04 15:15:41.922 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - -
+2023-12-04 15:15:41.924 +08:00 [INF] CORS policy execution successful.
+2023-12-04 15:15:41.925 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/getListByScanBoxCode - - - 204 - - 2.6372ms
+2023-12-04 15:15:41.926 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 28
+2023-12-04 15:15:41.927 +08:00 [INF] CORS policy execution successful.
+2023-12-04 15:15:41.928 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 15:15:41.929 +08:00 [INF] Route matched with {action = "GetListByScanBoxCode", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[WarehouseManagement.StorageBoxs.GoodsInBox]] GetListByScanBoxCodeAsync(WarehouseManagement.StorageBoxs.Dto.CreateStorageBoxDto) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-12-04 15:15:41.955 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-04 15:15:41.983 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 25.7646ms.
+2023-12-04 15:15:41.985 +08:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[WarehouseManagement.StorageBoxs.GoodsInBox, WarehouseManagement.Domain.Shared, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-04 15:15:41.985 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi) in 55.4584ms
+2023-12-04 15:15:41.986 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetListByScanBoxCodeAsync (WarehouseManagement.HttpApi)'
+2023-12-04 15:15:42.009 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/getListByScanBoxCode application/json 28 - 200 - application/json;+charset=utf-8 83.4732ms

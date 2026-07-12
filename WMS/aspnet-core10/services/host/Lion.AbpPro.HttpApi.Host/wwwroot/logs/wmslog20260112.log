@@ -1,0 +1,325 @@
+2026-01-12 15:49:05.028 +08:00 [INF] Starting default Dispatcher
+2026-01-12 15:49:05.142 +08:00 [INF] Starting the processing server.
+2026-01-12 15:49:05.145 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleEto.Deleted
+2026-01-12 15:49:05.146 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleNameChangedEto
+2026-01-12 15:49:05.148 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 MyApp.StockTask.Completed
+2026-01-12 15:49:05.150 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Lion.AbpPro.NotificationManagement.Notifications.DistributedEvents.CreatedNotificationDistributedEvent
+2026-01-12 15:49:05.186 +08:00 [INF] ### CAP started!
+2026-01-12 15:49:05.192 +08:00 [INF] PreCallTask后台服务已启动，每5秒检查一次库位92-3-1状态
+2026-01-12 15:49:09.972 +08:00 [INF] Loaded ABP modules:
+2026-01-12 15:49:09.973 +08:00 [INF] - Lion.AbpPro.AbpProHttpApiHostModule
+2026-01-12 15:49:09.974 +08:00 [INF]   - Lion.AbpPro.AbpProHttpApiModule
+2026-01-12 15:49:09.975 +08:00 [INF]     - Lion.AbpPro.AbpProApplicationContractsModule
+2026-01-12 15:49:09.976 +08:00 [INF]       - Lion.AbpPro.AbpProDomainSharedModule
+2026-01-12 15:49:09.976 +08:00 [INF]         - Volo.Abp.AuditLogging.AbpAuditLoggingDomainSharedModule
+2026-01-12 15:49:09.977 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainSharedModule
+2026-01-12 15:49:09.977 +08:00 [INF]         - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainSharedModule
+2026-01-12 15:49:09.978 +08:00 [INF]           - Volo.Abp.Validation.AbpValidationModule
+2026-01-12 15:49:09.978 +08:00 [INF]             - Volo.Abp.Validation.AbpValidationAbstractionsModule
+2026-01-12 15:49:09.979 +08:00 [INF]             - Volo.Abp.Localization.AbpLocalizationModule
+2026-01-12 15:49:09.980 +08:00 [INF]               - Volo.Abp.VirtualFileSystem.AbpVirtualFileSystemModule
+2026-01-12 15:49:09.981 +08:00 [INF]               - Volo.Abp.Settings.AbpSettingsModule
+2026-01-12 15:49:09.982 +08:00 [INF]                 - Volo.Abp.Localization.AbpLocalizationAbstractionsModule
+2026-01-12 15:49:09.982 +08:00 [INF]                 - Volo.Abp.Security.AbpSecurityModule
+2026-01-12 15:49:09.982 +08:00 [INF]                 - Volo.Abp.MultiTenancy.AbpMultiTenancyModule
+2026-01-12 15:49:09.983 +08:00 [INF]                   - Volo.Abp.Data.AbpDataModule
+2026-01-12 15:49:09.984 +08:00 [INF]                     - Volo.Abp.ObjectExtending.AbpObjectExtendingModule
+2026-01-12 15:49:09.986 +08:00 [INF]                     - Volo.Abp.Uow.AbpUnitOfWorkModule
+2026-01-12 15:49:09.987 +08:00 [INF]                     - Volo.Abp.EventBus.Abstractions.AbpEventBusAbstractionsModule
+2026-01-12 15:49:09.988 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityDomainSharedModule
+2026-01-12 15:49:09.989 +08:00 [INF]           - Volo.Abp.Users.AbpUsersDomainSharedModule
+2026-01-12 15:49:09.990 +08:00 [INF]           - Volo.Abp.Features.AbpFeaturesModule
+2026-01-12 15:49:09.990 +08:00 [INF]             - Volo.Abp.Authorization.AbpAuthorizationAbstractionsModule
+2026-01-12 15:49:09.991 +08:00 [INF]         - Volo.Abp.IdentityServer.AbpIdentityServerDomainSharedModule
+2026-01-12 15:49:09.991 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainSharedModule
+2026-01-12 15:49:09.992 +08:00 [INF]         - Volo.Abp.SettingManagement.AbpSettingManagementDomainSharedModule
+2026-01-12 15:49:09.992 +08:00 [INF]         - Volo.Abp.TenantManagement.AbpTenantManagementDomainSharedModule
+2026-01-12 15:49:09.994 +08:00 [INF]         - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainSharedModule
+2026-01-12 15:49:09.994 +08:00 [INF]         - Lion.AbpPro.FileManagement.FileManagementDomainSharedModule
+2026-01-12 15:49:09.995 +08:00 [INF]         - Lion.AbpPro.BookManagement.BookManagementDomainSharedModule
+2026-01-12 15:49:09.995 +08:00 [INF]         - WarehouseManagement.WarehouseManagementDomainSharedModule
+2026-01-12 15:49:09.996 +08:00 [INF]       - Volo.Abp.Account.AbpAccountApplicationContractsModule
+2026-01-12 15:49:09.996 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityApplicationContractsModule
+2026-01-12 15:49:09.998 +08:00 [INF]           - Volo.Abp.Users.AbpUsersAbstractionModule
+2026-01-12 15:49:09.999 +08:00 [INF]             - Volo.Abp.EventBus.AbpEventBusModule
+2026-01-12 15:49:09.999 +08:00 [INF]               - Volo.Abp.Json.AbpJsonModule
+2026-01-12 15:49:10.000 +08:00 [INF]                 - Volo.Abp.Timing.AbpTimingModule
+2026-01-12 15:49:10.003 +08:00 [INF]               - Volo.Abp.Guids.AbpGuidsModule
+2026-01-12 15:49:10.004 +08:00 [INF]               - Volo.Abp.BackgroundWorkers.AbpBackgroundWorkersModule
+2026-01-12 15:49:10.004 +08:00 [INF]                 - Volo.Abp.Threading.AbpThreadingModule
+2026-01-12 15:49:10.005 +08:00 [INF]               - Volo.Abp.DistributedLocking.AbpDistributedLockingAbstractionsModule
+2026-01-12 15:49:10.005 +08:00 [INF]           - Volo.Abp.Authorization.AbpAuthorizationModule
+2026-01-12 15:49:10.006 +08:00 [INF]           - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationContractsModule
+2026-01-12 15:49:10.007 +08:00 [INF]             - Volo.Abp.Application.AbpDddApplicationContractsModule
+2026-01-12 15:49:10.007 +08:00 [INF]               - Volo.Abp.Auditing.AbpAuditingContractsModule
+2026-01-12 15:49:10.007 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationContractsModule
+2026-01-12 15:49:10.008 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementApplicationContractsModule
+2026-01-12 15:49:10.008 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementApplicationContractsModule
+2026-01-12 15:49:10.008 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationContractsModule
+2026-01-12 15:49:10.009 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementApplicationContractsModule
+2026-01-12 15:49:10.009 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementApplicationContractsModule
+2026-01-12 15:49:10.010 +08:00 [INF]       - WarehouseManagement.WarehouseManagementApplicationContractsModule
+2026-01-12 15:49:10.011 +08:00 [INF]     - Volo.Abp.Account.AbpAccountHttpApiModule
+2026-01-12 15:49:10.011 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityHttpApiModule
+2026-01-12 15:49:10.012 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcModule
+2026-01-12 15:49:10.013 +08:00 [INF]           - Volo.Abp.AspNetCore.AbpAspNetCoreModule
+2026-01-12 15:49:10.014 +08:00 [INF]             - Volo.Abp.Auditing.AbpAuditingModule
+2026-01-12 15:49:10.015 +08:00 [INF]             - Volo.Abp.Http.AbpHttpModule
+2026-01-12 15:49:10.015 +08:00 [INF]               - Volo.Abp.Http.AbpHttpAbstractionsModule
+2026-01-12 15:49:10.017 +08:00 [INF]               - Volo.Abp.Minify.AbpMinifyModule
+2026-01-12 15:49:10.019 +08:00 [INF]             - Volo.Abp.ExceptionHandling.AbpExceptionHandlingModule
+2026-01-12 15:49:10.020 +08:00 [INF]           - Volo.Abp.ApiVersioning.AbpApiVersioningAbstractionsModule
+2026-01-12 15:49:10.020 +08:00 [INF]           - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcContractsModule
+2026-01-12 15:49:10.021 +08:00 [INF]           - Volo.Abp.UI.Navigation.AbpUiNavigationModule
+2026-01-12 15:49:10.021 +08:00 [INF]             - Volo.Abp.UI.AbpUiModule
+2026-01-12 15:49:10.022 +08:00 [INF]           - Volo.Abp.GlobalFeatures.AbpGlobalFeaturesModule
+2026-01-12 15:49:10.022 +08:00 [INF]           - Volo.Abp.Application.AbpDddApplicationModule
+2026-01-12 15:49:10.023 +08:00 [INF]             - Volo.Abp.Domain.AbpDddDomainModule
+2026-01-12 15:49:10.024 +08:00 [INF]               - Volo.Abp.ObjectMapping.AbpObjectMappingModule
+2026-01-12 15:49:10.024 +08:00 [INF]               - Volo.Abp.Specifications.AbpSpecificationsModule
+2026-01-12 15:49:10.025 +08:00 [INF]     - Volo.Abp.PermissionManagement.HttpApi.AbpPermissionManagementHttpApiModule
+2026-01-12 15:49:10.025 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementHttpApiModule
+2026-01-12 15:49:10.026 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementHttpApiModule
+2026-01-12 15:49:10.027 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementHttpApiModule
+2026-01-12 15:49:10.028 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementHttpApiModule
+2026-01-12 15:49:10.028 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementHttpApiModule
+2026-01-12 15:49:10.029 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationContractsModule
+2026-01-12 15:49:10.029 +08:00 [INF]         - Lion.AbpPro.NotificationManagement.NotificationManagementDomainSharedModule
+2026-01-12 15:49:10.031 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementHttpApiModule
+2026-01-12 15:49:10.037 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementHttpApiModule
+2026-01-12 15:49:10.038 +08:00 [INF]     - WarehouseManagement.WarehouseManagementHttpApiModule
+2026-01-12 15:49:10.038 +08:00 [INF]   - Lion.AbpPro.Shared.Hosting.Microservices.SharedHostingMicroserviceModule
+2026-01-12 15:49:10.039 +08:00 [INF]     - Volo.Abp.Swashbuckle.AbpSwashbuckleModule
+2026-01-12 15:49:10.040 +08:00 [INF]     - Volo.Abp.Autofac.AbpAutofacModule
+2026-01-12 15:49:10.040 +08:00 [INF]       - Volo.Abp.Castle.AbpCastleCoreModule
+2026-01-12 15:49:10.041 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.MultiTenancy.AbpAspNetCoreMvcUiMultiTenancyModule
+2026-01-12 15:49:10.041 +08:00 [INF]     - Volo.Abp.AspNetCore.Mvc.UI.Theme.Shared.AbpAspNetCoreMvcUiThemeSharedModule
+2026-01-12 15:49:10.042 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Bootstrap.AbpAspNetCoreMvcUiBootstrapModule
+2026-01-12 15:49:10.042 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.AbpAspNetCoreMvcUiModule
+2026-01-12 15:49:10.043 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Packages.AbpAspNetCoreMvcUiPackagesModule
+2026-01-12 15:49:10.043 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingAbstractionsModule
+2026-01-12 15:49:10.044 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Widgets.AbpAspNetCoreMvcUiWidgetsModule
+2026-01-12 15:49:10.044 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingModule
+2026-01-12 15:49:10.045 +08:00 [INF]     - Volo.Abp.AspNetCore.MultiTenancy.AbpAspNetCoreMultiTenancyModule
+2026-01-12 15:49:10.045 +08:00 [INF]   - Lion.AbpPro.EntityFrameworkCore.AbpProEntityFrameworkCoreModule
+2026-01-12 15:49:10.046 +08:00 [INF]     - Lion.AbpPro.AbpProDomainModule
+2026-01-12 15:49:10.047 +08:00 [INF]       - Volo.Abp.AuditLogging.AbpAuditLoggingDomainModule
+2026-01-12 15:49:10.050 +08:00 [INF]       - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainModule
+2026-01-12 15:49:10.050 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsModule
+2026-01-12 15:49:10.051 +08:00 [INF]           - Volo.Abp.BackgroundJobs.AbpBackgroundJobsAbstractionsModule
+2026-01-12 15:49:10.052 +08:00 [INF]         - Volo.Abp.AutoMapper.AbpAutoMapperModule
+2026-01-12 15:49:10.052 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainModule
+2026-01-12 15:49:10.053 +08:00 [INF]         - Volo.Abp.Caching.AbpCachingModule
+2026-01-12 15:49:10.053 +08:00 [INF]           - Volo.Abp.Serialization.AbpSerializationModule
+2026-01-12 15:49:10.053 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityDomainModule
+2026-01-12 15:49:10.054 +08:00 [INF]         - Volo.Abp.Users.AbpUsersDomainModule
+2026-01-12 15:49:10.054 +08:00 [INF]       - Volo.Abp.PermissionManagement.Identity.AbpPermissionManagementDomainIdentityModule
+2026-01-12 15:49:10.054 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainModule
+2026-01-12 15:49:10.055 +08:00 [INF]       - Volo.Abp.IdentityServer.AbpIdentityServerDomainModule
+2026-01-12 15:49:10.055 +08:00 [INF]       - Volo.Abp.PermissionManagement.IdentityServer.AbpPermissionManagementDomainIdentityServerModule
+2026-01-12 15:49:10.056 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementDomainModule
+2026-01-12 15:49:10.056 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementDomainModule
+2026-01-12 15:49:10.057 +08:00 [INF]       - Volo.Abp.Emailing.AbpEmailingModule
+2026-01-12 15:49:10.057 +08:00 [INF]         - Volo.Abp.TextTemplating.AbpTextTemplatingModule
+2026-01-12 15:49:10.058 +08:00 [INF]           - Volo.Abp.TextTemplating.Scriban.AbpTextTemplatingScribanModule
+2026-01-12 15:49:10.058 +08:00 [INF]             - Volo.Abp.TextTemplating.AbpTextTemplatingCoreModule
+2026-01-12 15:49:10.058 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainModule
+2026-01-12 15:49:10.059 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementDomainModule
+2026-01-12 15:49:10.059 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementDomainModule
+2026-01-12 15:49:10.060 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementDomainModule
+2026-01-12 15:49:10.060 +08:00 [INF]       - WarehouseManagement.WarehouseManagementDomainModule
+2026-01-12 15:49:10.060 +08:00 [INF]     - Volo.Abp.Identity.EntityFrameworkCore.AbpIdentityEntityFrameworkCoreModule
+2026-01-12 15:49:10.061 +08:00 [INF]       - Volo.Abp.Users.EntityFrameworkCore.AbpUsersEntityFrameworkCoreModule
+2026-01-12 15:49:10.061 +08:00 [INF]         - Volo.Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule
+2026-01-12 15:49:10.062 +08:00 [INF]     - Volo.Abp.IdentityServer.EntityFrameworkCore.AbpIdentityServerEntityFrameworkCoreModule
+2026-01-12 15:49:10.062 +08:00 [INF]     - Volo.Abp.PermissionManagement.EntityFrameworkCore.AbpPermissionManagementEntityFrameworkCoreModule
+2026-01-12 15:49:10.063 +08:00 [INF]     - Volo.Abp.SettingManagement.EntityFrameworkCore.AbpSettingManagementEntityFrameworkCoreModule
+2026-01-12 15:49:10.063 +08:00 [INF]     - Volo.Abp.EntityFrameworkCore.MySQL.AbpEntityFrameworkCoreMySQLModule
+2026-01-12 15:49:10.065 +08:00 [INF]     - Volo.Abp.BackgroundJobs.EntityFrameworkCore.AbpBackgroundJobsEntityFrameworkCoreModule
+2026-01-12 15:49:10.066 +08:00 [INF]     - Volo.Abp.AuditLogging.EntityFrameworkCore.AbpAuditLoggingEntityFrameworkCoreModule
+2026-01-12 15:49:10.066 +08:00 [INF]     - Volo.Abp.TenantManagement.EntityFrameworkCore.AbpTenantManagementEntityFrameworkCoreModule
+2026-01-12 15:49:10.067 +08:00 [INF]     - Volo.Abp.FeatureManagement.EntityFrameworkCore.AbpFeatureManagementEntityFrameworkCoreModule
+2026-01-12 15:49:10.067 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.EntityFrameworkCore.DataDictionaryManagementEntityFrameworkCoreModule
+2026-01-12 15:49:10.068 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.EntityFrameworkCore.NotificationManagementEntityFrameworkCoreModule
+2026-01-12 15:49:10.068 +08:00 [INF]     - Lion.AbpPro.FileManagement.EntityFrameworkCore.FileManagementEntityFrameworkCoreModule
+2026-01-12 15:49:10.068 +08:00 [INF]     - Lion.AbpPro.BookManagement.EntityFrameworkCore.BookManagementEntityFrameworkCoreModule
+2026-01-12 15:49:10.069 +08:00 [INF]     - WarehouseManagement.EntityFrameworkCore.WarehouseManagementEntityFrameworkCoreModule
+2026-01-12 15:49:10.069 +08:00 [INF]   - Volo.Abp.AspNetCore.Authentication.JwtBearer.AbpAspNetCoreAuthenticationJwtBearerModule
+2026-01-12 15:49:10.070 +08:00 [INF]   - Volo.Abp.AspNetCore.Serilog.AbpAspNetCoreSerilogModule
+2026-01-12 15:49:10.070 +08:00 [INF]   - Volo.Abp.Account.Web.AbpAccountWebModule
+2026-01-12 15:49:10.071 +08:00 [INF]     - Volo.Abp.Identity.AspNetCore.AbpIdentityAspNetCoreModule
+2026-01-12 15:49:10.072 +08:00 [INF]   - Volo.Abp.BackgroundJobs.Hangfire.AbpBackgroundJobsHangfireModule
+2026-01-12 15:49:10.072 +08:00 [INF]     - Volo.Abp.Hangfire.AbpHangfireModule
+2026-01-12 15:49:10.073 +08:00 [INF]   - Lion.AbpPro.AbpProApplicationModule
+2026-01-12 15:49:10.073 +08:00 [INF]     - Volo.Abp.Account.AbpAccountApplicationModule
+2026-01-12 15:49:10.074 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityApplicationModule
+2026-01-12 15:49:10.074 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationModule
+2026-01-12 15:49:10.075 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementApplicationModule
+2026-01-12 15:49:10.075 +08:00 [INF]     - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationModule
+2026-01-12 15:49:10.076 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementApplicationModule
+2026-01-12 15:49:10.076 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationModule
+2026-01-12 15:49:10.077 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationModule
+2026-01-12 15:49:10.077 +08:00 [INF]       - Volo.Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule
+2026-01-12 15:49:10.077 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementApplicationModule
+2026-01-12 15:49:10.078 +08:00 [INF]       - Volo.Abp.BlobStoring.Aliyun.AbpBlobStoringAliyunModule
+2026-01-12 15:49:10.078 +08:00 [INF]         - Volo.Abp.BlobStoring.AbpBlobStoringModule
+2026-01-12 15:49:10.079 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementApplicationModule
+2026-01-12 15:49:10.081 +08:00 [INF]     - WarehouseManagement.WarehouseManagementApplicationModule
+2026-01-12 15:49:10.083 +08:00 [INF]   - Lion.AbpPro.CAP.AbpProAbpCapModule
+2026-01-12 15:49:10.083 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.Theme.Basic.AbpAspNetCoreMvcUiBasicThemeModule
+2026-01-12 15:49:10.084 +08:00 [INF]   - Volo.Abp.Caching.StackExchangeRedis.AbpCachingStackExchangeRedisModule
+2026-01-12 15:49:10.333 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:49:10.389 +08:00 [INF] DB tables already exist. Exit install
+2026-01-12 15:49:10.423 +08:00 [INF] Starting Hangfire Server using job storage: 'Server: localhost@daer'
+2026-01-12 15:49:10.426 +08:00 [INF] Using the following options for SQL Server job storage:
+2026-01-12 15:49:10.427 +08:00 [INF]     Queue poll interval: 00:00:15.
+2026-01-12 15:49:10.429 +08:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-01-12 15:49:10.926 +08:00 [INF] Server desktop-362lam4:18728:55e49e1e successfully announced in 430.8632 ms
+2026-01-12 15:49:10.942 +08:00 [INF] Server desktop-362lam4:18728:55e49e1e is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-01-12 15:49:10.974 +08:00 [INF] 1 servers were removed due to timeout
+2026-01-12 15:49:11.179 +08:00 [INF] Server desktop-362lam4:18728:55e49e1e all the dispatchers started
+2026-01-12 15:49:11.638 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: DESKTOP-362LAM4_c2a4284dcfc840c2a386b2515c4a77d4
+2026-01-12 15:49:11.689 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: DESKTOP-362LAM4_91d47d3fd9fb44f19a4963c4e941c119
+2026-01-12 15:49:11.706 +08:00 [INF] Connected to Redis.
+2026-01-12 15:49:11.709 +08:00 [INF] Connected to Redis.
+2026-01-12 15:49:11.739 +08:00 [INF] Initialized all ABP modules.
+2026-01-12 15:49:11.922 +08:00 [INF] Now listening on: http://[::]:5000
+2026-01-12 15:49:12.131 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-12 15:49:12.133 +08:00 [INF] Hosting environment: Development
+2026-01-12 15:49:12.135 +08:00 [INF] Content root path: C:\Users\Administrator\Desktop\aspnet-core10\services\host\Lion.AbpPro.HttpApi.Host
+2026-01-12 15:49:15.553 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:49:20.565 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:49:25.585 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:49:30.605 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:49:35.621 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:49:40.645 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:49:45.682 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:49:50.705 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:49:55.727 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:50:00.757 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:50:05.766 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:50:10.791 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:50:15.828 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:50:20.854 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:50:25.889 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:50:30.927 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:50:35.973 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:50:40.998 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:50:46.033 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:50:51.054 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:50:56.078 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:51:01.110 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:51:06.135 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:51:11.163 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:51:16.183 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:51:21.202 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:51:26.240 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:51:26.421 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - -
+2026-01-12 15:51:27.460 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2026-01-12 15:51:27.622 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2026-01-12 15:51:29.114 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - -
+2026-01-12 15:51:29.148 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/_framework/aspnetcore-browser-refresh.js - -
+2026-01-12 15:51:29.167 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/_vs/browserLink - -
+2026-01-12 15:51:29.187 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/_framework/aspnetcore-browser-refresh.js - - - 200 12380 application/javascript;+charset=utf-8 32.3035ms
+2026-01-12 15:51:29.204 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - - - 200 - text/html;charset=utf-8 90.4422ms
+2026-01-12 15:51:29.204 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - - - 200 - text/html;charset=utf-8 2788.8018ms
+2026-01-12 15:51:29.280 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 113.0529ms
+2026-01-12 15:51:29.329 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/AbpPro/swagger.json - -
+2026-01-12 15:51:31.255 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:51:31.605 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/AbpPro/swagger.json - - - 200 - application/json;charset=utf-8 2276.3000ms
+2026-01-12 15:51:36.299 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:51:41.307 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:51:46.338 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:51:51.379 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:51:56.395 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:52:01.416 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:52:06.436 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:52:11.460 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:52:16.474 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:52:21.493 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:52:23.065 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/abp/Swashbuckle/SetCsrfCookie application/json -
+2026-01-12 15:52:23.154 +08:00 [INF] Executing endpoint 'Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle)'
+2026-01-12 15:52:23.222 +08:00 [INF] Route matched with {area = "Abp", action = "SetCsrfCookie", controller = "AbpSwashbuckle", page = ""}. Executing controller action with signature Void SetCsrfCookie() on controller Volo.Abp.Swashbuckle.AbpSwashbuckleController (Volo.Abp.Swashbuckle).
+2026-01-12 15:52:23.340 +08:00 [INF] Executing action method Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle) - Validation state: "Valid"
+2026-01-12 15:52:23.375 +08:00 [WRN] The cookie 'XSRF-TOKEN' has set 'SameSite=None' and must also set 'Secure'.
+2026-01-12 15:52:23.387 +08:00 [INF] Executed action method Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle), returned result Microsoft.AspNetCore.Mvc.EmptyResult in 24.8125ms.
+2026-01-12 15:52:23.415 +08:00 [INF] Executed action Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle) in 175.8321ms
+2026-01-12 15:52:23.419 +08:00 [INF] Executed endpoint 'Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle)'
+2026-01-12 15:52:23.422 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/abp/Swashbuckle/SetCsrfCookie application/json - - 204 - - 357.4289ms
+2026-01-12 15:52:23.447 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/AgvTasks/ctuCallback application/json 450
+2026-01-12 15:52:23.453 +08:00 [INF] CORS policy execution failed.
+2026-01-12 15:52:23.456 +08:00 [INF] Request origin http://localhost:5000 does not have permission to access the resource.
+2026-01-12 15:52:23.466 +08:00 [INF] Executing endpoint 'WarehouseManagement.AgvTasks.AgvTasksController.CtuCallbackAsync (WarehouseManagement.HttpApi)'
+2026-01-12 15:52:23.505 +08:00 [INF] Route matched with {action = "CtuCallback", controller = "AgvTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[WarehouseManagement.AgvTasks.Dto.ResultAgvTaskDto] CtuCallbackAsync(WarehouseManagement.AgvTasks.Dto.AgvCallBackRequest) on controller WarehouseManagement.AgvTasks.AgvTasksController (WarehouseManagement.HttpApi).
+2026-01-12 15:52:26.517 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:52:27.111 +08:00 [INF] Executing action method WarehouseManagement.AgvTasks.AgvTasksController.CtuCallbackAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-01-12 15:52:27.196 +08:00 [INF] Ctu调度回调开始
+2026-01-12 15:52:27.202 +08:00 [INF] Ctu回调输入参数:{"ReqCode":"string","ReqTime":"string","InterfaceName":"string","CooX":0.0,"CooY":0.0,"CurrentPositionCode":"string","Data":"string","MapCode":"string","MapDataCode":"string","Method":"taskFinish","PodCode":"string","PodDir":"string","RobotCode":"string","TaskCode":"c936e08179bf482199dbfb6e95a03637","WbCode":"string","CallCode":"string","CtnrCode":"string","StgBinCode":"string"}
+2026-01-12 15:52:27.450 +08:00 [ERR] 回调错误Input string was not in a correct format.
+2026-01-12 15:52:27.454 +08:00 [INF] Executed action method WarehouseManagement.AgvTasks.AgvTasksController.CtuCallbackAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 340.3296ms.
+2026-01-12 15:52:27.467 +08:00 [INF] Executing ObjectResult, writing value of type 'WarehouseManagement.AgvTasks.Dto.ResultAgvTaskDto'.
+2026-01-12 15:52:27.483 +08:00 [INF] Executed action WarehouseManagement.AgvTasks.AgvTasksController.CtuCallbackAsync (WarehouseManagement.HttpApi) in 3974.9436ms
+2026-01-12 15:52:27.485 +08:00 [INF] Executed endpoint 'WarehouseManagement.AgvTasks.AgvTasksController.CtuCallbackAsync (WarehouseManagement.HttpApi)'
+2026-01-12 15:52:28.566 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/AgvTasks/ctuCallback application/json 450 - 200 - application/json;+charset=utf-8 5119.1713ms
+2026-01-12 15:52:31.550 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:52:36.574 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:52:41.604 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:52:46.633 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:52:51.654 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:52:56.683 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:53:01.699 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:53:06.717 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:53:11.729 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:53:16.539 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/AgvTasks/agvCallback application/json 450
+2026-01-12 15:53:16.563 +08:00 [INF] CORS policy execution failed.
+2026-01-12 15:53:16.566 +08:00 [INF] Request origin http://localhost:5000 does not have permission to access the resource.
+2026-01-12 15:53:16.569 +08:00 [INF] Executing endpoint 'WarehouseManagement.AgvTasks.AgvTasksController.AgvCallbackAsync (WarehouseManagement.HttpApi)'
+2026-01-12 15:53:16.573 +08:00 [INF] Route matched with {action = "AgvCallback", controller = "AgvTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[WarehouseManagement.AgvTasks.Dto.ResultAgvTaskDto] AgvCallbackAsync(WarehouseManagement.AgvTasks.Dto.AgvCallBackRequest) on controller WarehouseManagement.AgvTasks.AgvTasksController (WarehouseManagement.HttpApi).
+2026-01-12 15:53:16.588 +08:00 [INF] Executing action method WarehouseManagement.AgvTasks.AgvTasksController.AgvCallbackAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-01-12 15:53:16.598 +08:00 [INF] Agv调度回调开始
+2026-01-12 15:53:16.599 +08:00 [INF] AGV回调输入参数:{"ReqCode":"string","ReqTime":"string","InterfaceName":"string","CooX":0.0,"CooY":0.0,"CurrentPositionCode":"string","Data":"string","MapCode":"string","MapDataCode":"string","Method":"taskFinish","PodCode":"string","PodDir":"string","RobotCode":"string","TaskCode":"c936e08179bf482199dbfb6e95a03637","WbCode":"string","CallCode":"string","CtnrCode":"string","StgBinCode":"string"}
+2026-01-12 15:53:16.686 +08:00 [ERR] 回调错误Input string was not in a correct format.
+2026-01-12 15:53:16.689 +08:00 [INF] Executed action method WarehouseManagement.AgvTasks.AgvTasksController.AgvCallbackAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 99.1572ms.
+2026-01-12 15:53:16.691 +08:00 [INF] Executing ObjectResult, writing value of type 'WarehouseManagement.AgvTasks.Dto.ResultAgvTaskDto'.
+2026-01-12 15:53:16.694 +08:00 [INF] Executed action WarehouseManagement.AgvTasks.AgvTasksController.AgvCallbackAsync (WarehouseManagement.HttpApi) in 117.695ms
+2026-01-12 15:53:16.696 +08:00 [INF] Executed endpoint 'WarehouseManagement.AgvTasks.AgvTasksController.AgvCallbackAsync (WarehouseManagement.HttpApi)'
+2026-01-12 15:53:16.722 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/AgvTasks/agvCallback application/json 450 - 200 - application/json;+charset=utf-8 183.8093ms
+2026-01-12 15:53:16.754 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:53:21.784 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:53:26.815 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:53:31.846 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:53:36.875 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:53:41.891 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:53:46.922 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:53:51.939 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:53:56.968 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:54:01.980 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:54:07.006 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:54:12.036 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:54:17.074 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:54:22.098 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:54:27.135 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:54:32.158 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:54:37.183 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:54:42.198 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:54:47.235 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:54:52.263 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:54:57.276 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:55:02.288 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:55:07.310 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:55:12.334 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:55:17.357 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:55:22.374 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:55:27.392 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:55:32.414 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-01-12 15:55:37.439 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发

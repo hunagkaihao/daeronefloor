@@ -1,0 +1,407 @@
+2025-11-23 22:46:12.930 +08:00 [INF] Starting default Dispatcher
+2025-11-23 22:46:13.014 +08:00 [INF] Starting the processing server.
+2025-11-23 22:46:13.017 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleEto.Deleted
+2025-11-23 22:46:13.018 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleNameChangedEto
+2025-11-23 22:46:13.020 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 MyApp.StockTask.Completed
+2025-11-23 22:46:13.021 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Lion.AbpPro.NotificationManagement.Notifications.DistributedEvents.CreatedNotificationDistributedEvent
+2025-11-23 22:46:13.045 +08:00 [INF] ### CAP started!
+2025-11-23 22:46:13.085 +08:00 [INF] Loaded ABP modules:
+2025-11-23 22:46:13.086 +08:00 [INF] - Lion.AbpPro.AbpProHttpApiHostModule
+2025-11-23 22:46:13.086 +08:00 [INF]   - Lion.AbpPro.AbpProHttpApiModule
+2025-11-23 22:46:13.087 +08:00 [INF]     - Lion.AbpPro.AbpProApplicationContractsModule
+2025-11-23 22:46:13.088 +08:00 [INF]       - Lion.AbpPro.AbpProDomainSharedModule
+2025-11-23 22:46:13.089 +08:00 [INF]         - Volo.Abp.AuditLogging.AbpAuditLoggingDomainSharedModule
+2025-11-23 22:46:13.089 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainSharedModule
+2025-11-23 22:46:13.090 +08:00 [INF]         - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainSharedModule
+2025-11-23 22:46:13.091 +08:00 [INF]           - Volo.Abp.Validation.AbpValidationModule
+2025-11-23 22:46:13.092 +08:00 [INF]             - Volo.Abp.Validation.AbpValidationAbstractionsModule
+2025-11-23 22:46:13.092 +08:00 [INF]             - Volo.Abp.Localization.AbpLocalizationModule
+2025-11-23 22:46:13.093 +08:00 [INF]               - Volo.Abp.VirtualFileSystem.AbpVirtualFileSystemModule
+2025-11-23 22:46:13.094 +08:00 [INF]               - Volo.Abp.Settings.AbpSettingsModule
+2025-11-23 22:46:13.095 +08:00 [INF]                 - Volo.Abp.Localization.AbpLocalizationAbstractionsModule
+2025-11-23 22:46:13.095 +08:00 [INF]                 - Volo.Abp.Security.AbpSecurityModule
+2025-11-23 22:46:13.096 +08:00 [INF]                 - Volo.Abp.MultiTenancy.AbpMultiTenancyModule
+2025-11-23 22:46:13.096 +08:00 [INF]                   - Volo.Abp.Data.AbpDataModule
+2025-11-23 22:46:13.097 +08:00 [INF]                     - Volo.Abp.ObjectExtending.AbpObjectExtendingModule
+2025-11-23 22:46:13.098 +08:00 [INF]                     - Volo.Abp.Uow.AbpUnitOfWorkModule
+2025-11-23 22:46:13.099 +08:00 [INF]                     - Volo.Abp.EventBus.Abstractions.AbpEventBusAbstractionsModule
+2025-11-23 22:46:13.100 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityDomainSharedModule
+2025-11-23 22:46:13.101 +08:00 [INF]           - Volo.Abp.Users.AbpUsersDomainSharedModule
+2025-11-23 22:46:13.102 +08:00 [INF]           - Volo.Abp.Features.AbpFeaturesModule
+2025-11-23 22:46:13.102 +08:00 [INF]             - Volo.Abp.Authorization.AbpAuthorizationAbstractionsModule
+2025-11-23 22:46:13.103 +08:00 [INF]         - Volo.Abp.IdentityServer.AbpIdentityServerDomainSharedModule
+2025-11-23 22:46:13.104 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainSharedModule
+2025-11-23 22:46:13.105 +08:00 [INF]         - Volo.Abp.SettingManagement.AbpSettingManagementDomainSharedModule
+2025-11-23 22:46:13.106 +08:00 [INF]         - Volo.Abp.TenantManagement.AbpTenantManagementDomainSharedModule
+2025-11-23 22:46:13.107 +08:00 [INF]         - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainSharedModule
+2025-11-23 22:46:13.108 +08:00 [INF]         - Lion.AbpPro.FileManagement.FileManagementDomainSharedModule
+2025-11-23 22:46:13.109 +08:00 [INF]         - Lion.AbpPro.BookManagement.BookManagementDomainSharedModule
+2025-11-23 22:46:13.110 +08:00 [INF]         - WarehouseManagement.WarehouseManagementDomainSharedModule
+2025-11-23 22:46:13.110 +08:00 [INF]       - Volo.Abp.Account.AbpAccountApplicationContractsModule
+2025-11-23 22:46:13.111 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityApplicationContractsModule
+2025-11-23 22:46:13.112 +08:00 [INF]           - Volo.Abp.Users.AbpUsersAbstractionModule
+2025-11-23 22:46:13.114 +08:00 [INF]             - Volo.Abp.EventBus.AbpEventBusModule
+2025-11-23 22:46:13.114 +08:00 [INF]               - Volo.Abp.Json.AbpJsonModule
+2025-11-23 22:46:13.115 +08:00 [INF]                 - Volo.Abp.Timing.AbpTimingModule
+2025-11-23 22:46:13.117 +08:00 [INF]               - Volo.Abp.Guids.AbpGuidsModule
+2025-11-23 22:46:13.119 +08:00 [INF]               - Volo.Abp.BackgroundWorkers.AbpBackgroundWorkersModule
+2025-11-23 22:46:13.120 +08:00 [INF]                 - Volo.Abp.Threading.AbpThreadingModule
+2025-11-23 22:46:13.121 +08:00 [INF]               - Volo.Abp.DistributedLocking.AbpDistributedLockingAbstractionsModule
+2025-11-23 22:46:13.121 +08:00 [INF]           - Volo.Abp.Authorization.AbpAuthorizationModule
+2025-11-23 22:46:13.122 +08:00 [INF]           - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationContractsModule
+2025-11-23 22:46:13.122 +08:00 [INF]             - Volo.Abp.Application.AbpDddApplicationContractsModule
+2025-11-23 22:46:13.123 +08:00 [INF]               - Volo.Abp.Auditing.AbpAuditingContractsModule
+2025-11-23 22:46:13.124 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationContractsModule
+2025-11-23 22:46:13.125 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementApplicationContractsModule
+2025-11-23 22:46:13.126 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementApplicationContractsModule
+2025-11-23 22:46:13.127 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationContractsModule
+2025-11-23 22:46:13.182 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementApplicationContractsModule
+2025-11-23 22:46:13.183 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementApplicationContractsModule
+2025-11-23 22:46:13.184 +08:00 [INF]       - WarehouseManagement.WarehouseManagementApplicationContractsModule
+2025-11-23 22:46:13.185 +08:00 [INF]     - Volo.Abp.Account.AbpAccountHttpApiModule
+2025-11-23 22:46:13.186 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityHttpApiModule
+2025-11-23 22:46:13.187 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcModule
+2025-11-23 22:46:13.187 +08:00 [INF]           - Volo.Abp.AspNetCore.AbpAspNetCoreModule
+2025-11-23 22:46:13.189 +08:00 [INF]             - Volo.Abp.Auditing.AbpAuditingModule
+2025-11-23 22:46:13.190 +08:00 [INF]             - Volo.Abp.Http.AbpHttpModule
+2025-11-23 22:46:13.192 +08:00 [INF]               - Volo.Abp.Http.AbpHttpAbstractionsModule
+2025-11-23 22:46:13.192 +08:00 [INF]               - Volo.Abp.Minify.AbpMinifyModule
+2025-11-23 22:46:13.193 +08:00 [INF]             - Volo.Abp.ExceptionHandling.AbpExceptionHandlingModule
+2025-11-23 22:46:13.194 +08:00 [INF]           - Volo.Abp.ApiVersioning.AbpApiVersioningAbstractionsModule
+2025-11-23 22:46:13.194 +08:00 [INF]           - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcContractsModule
+2025-11-23 22:46:13.195 +08:00 [INF]           - Volo.Abp.UI.Navigation.AbpUiNavigationModule
+2025-11-23 22:46:13.196 +08:00 [INF]             - Volo.Abp.UI.AbpUiModule
+2025-11-23 22:46:13.197 +08:00 [INF]           - Volo.Abp.GlobalFeatures.AbpGlobalFeaturesModule
+2025-11-23 22:46:13.197 +08:00 [INF]           - Volo.Abp.Application.AbpDddApplicationModule
+2025-11-23 22:46:13.198 +08:00 [INF]             - Volo.Abp.Domain.AbpDddDomainModule
+2025-11-23 22:46:13.199 +08:00 [INF]               - Volo.Abp.ObjectMapping.AbpObjectMappingModule
+2025-11-23 22:46:13.199 +08:00 [INF]               - Volo.Abp.Specifications.AbpSpecificationsModule
+2025-11-23 22:46:13.200 +08:00 [INF]     - Volo.Abp.PermissionManagement.HttpApi.AbpPermissionManagementHttpApiModule
+2025-11-23 22:46:13.201 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementHttpApiModule
+2025-11-23 22:46:13.202 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementHttpApiModule
+2025-11-23 22:46:13.203 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementHttpApiModule
+2025-11-23 22:46:13.204 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementHttpApiModule
+2025-11-23 22:46:13.204 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementHttpApiModule
+2025-11-23 22:46:13.205 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationContractsModule
+2025-11-23 22:46:13.206 +08:00 [INF]         - Lion.AbpPro.NotificationManagement.NotificationManagementDomainSharedModule
+2025-11-23 22:46:13.206 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementHttpApiModule
+2025-11-23 22:46:13.207 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementHttpApiModule
+2025-11-23 22:46:13.208 +08:00 [INF]     - WarehouseManagement.WarehouseManagementHttpApiModule
+2025-11-23 22:46:13.208 +08:00 [INF]   - Lion.AbpPro.Shared.Hosting.Microservices.SharedHostingMicroserviceModule
+2025-11-23 22:46:13.209 +08:00 [INF]     - Volo.Abp.Swashbuckle.AbpSwashbuckleModule
+2025-11-23 22:46:13.210 +08:00 [INF]     - Volo.Abp.Autofac.AbpAutofacModule
+2025-11-23 22:46:13.210 +08:00 [INF]       - Volo.Abp.Castle.AbpCastleCoreModule
+2025-11-23 22:46:13.211 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.MultiTenancy.AbpAspNetCoreMvcUiMultiTenancyModule
+2025-11-23 22:46:13.211 +08:00 [INF]     - Volo.Abp.AspNetCore.Mvc.UI.Theme.Shared.AbpAspNetCoreMvcUiThemeSharedModule
+2025-11-23 22:46:13.212 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Bootstrap.AbpAspNetCoreMvcUiBootstrapModule
+2025-11-23 22:46:13.213 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.AbpAspNetCoreMvcUiModule
+2025-11-23 22:46:13.213 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Packages.AbpAspNetCoreMvcUiPackagesModule
+2025-11-23 22:46:13.214 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingAbstractionsModule
+2025-11-23 22:46:13.215 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Widgets.AbpAspNetCoreMvcUiWidgetsModule
+2025-11-23 22:46:13.215 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingModule
+2025-11-23 22:46:13.216 +08:00 [INF]     - Volo.Abp.AspNetCore.MultiTenancy.AbpAspNetCoreMultiTenancyModule
+2025-11-23 22:46:13.217 +08:00 [INF]   - Lion.AbpPro.EntityFrameworkCore.AbpProEntityFrameworkCoreModule
+2025-11-23 22:46:13.217 +08:00 [INF]     - Lion.AbpPro.AbpProDomainModule
+2025-11-23 22:46:13.218 +08:00 [INF]       - Volo.Abp.AuditLogging.AbpAuditLoggingDomainModule
+2025-11-23 22:46:13.219 +08:00 [INF]       - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainModule
+2025-11-23 22:46:13.219 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsModule
+2025-11-23 22:46:13.220 +08:00 [INF]           - Volo.Abp.BackgroundJobs.AbpBackgroundJobsAbstractionsModule
+2025-11-23 22:46:13.220 +08:00 [INF]         - Volo.Abp.AutoMapper.AbpAutoMapperModule
+2025-11-23 22:46:13.221 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainModule
+2025-11-23 22:46:13.222 +08:00 [INF]         - Volo.Abp.Caching.AbpCachingModule
+2025-11-23 22:46:13.223 +08:00 [INF]           - Volo.Abp.Serialization.AbpSerializationModule
+2025-11-23 22:46:13.224 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityDomainModule
+2025-11-23 22:46:13.226 +08:00 [INF]         - Volo.Abp.Users.AbpUsersDomainModule
+2025-11-23 22:46:13.226 +08:00 [INF]       - Volo.Abp.PermissionManagement.Identity.AbpPermissionManagementDomainIdentityModule
+2025-11-23 22:46:13.227 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainModule
+2025-11-23 22:46:13.228 +08:00 [INF]       - Volo.Abp.IdentityServer.AbpIdentityServerDomainModule
+2025-11-23 22:46:13.229 +08:00 [INF]       - Volo.Abp.PermissionManagement.IdentityServer.AbpPermissionManagementDomainIdentityServerModule
+2025-11-23 22:46:13.230 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementDomainModule
+2025-11-23 22:46:13.231 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementDomainModule
+2025-11-23 22:46:13.231 +08:00 [INF]       - Volo.Abp.Emailing.AbpEmailingModule
+2025-11-23 22:46:13.232 +08:00 [INF]         - Volo.Abp.TextTemplating.AbpTextTemplatingModule
+2025-11-23 22:46:13.233 +08:00 [INF]           - Volo.Abp.TextTemplating.Scriban.AbpTextTemplatingScribanModule
+2025-11-23 22:46:13.233 +08:00 [INF]             - Volo.Abp.TextTemplating.AbpTextTemplatingCoreModule
+2025-11-23 22:46:13.234 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainModule
+2025-11-23 22:46:13.234 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementDomainModule
+2025-11-23 22:46:13.235 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementDomainModule
+2025-11-23 22:46:13.236 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementDomainModule
+2025-11-23 22:46:13.237 +08:00 [INF]       - WarehouseManagement.WarehouseManagementDomainModule
+2025-11-23 22:46:13.237 +08:00 [INF]     - Volo.Abp.Identity.EntityFrameworkCore.AbpIdentityEntityFrameworkCoreModule
+2025-11-23 22:46:13.239 +08:00 [INF]       - Volo.Abp.Users.EntityFrameworkCore.AbpUsersEntityFrameworkCoreModule
+2025-11-23 22:46:13.242 +08:00 [INF]         - Volo.Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule
+2025-11-23 22:46:13.243 +08:00 [INF]     - Volo.Abp.IdentityServer.EntityFrameworkCore.AbpIdentityServerEntityFrameworkCoreModule
+2025-11-23 22:46:13.245 +08:00 [INF]     - Volo.Abp.PermissionManagement.EntityFrameworkCore.AbpPermissionManagementEntityFrameworkCoreModule
+2025-11-23 22:46:13.245 +08:00 [INF]     - Volo.Abp.SettingManagement.EntityFrameworkCore.AbpSettingManagementEntityFrameworkCoreModule
+2025-11-23 22:46:13.246 +08:00 [INF]     - Volo.Abp.EntityFrameworkCore.MySQL.AbpEntityFrameworkCoreMySQLModule
+2025-11-23 22:46:13.247 +08:00 [INF]     - Volo.Abp.BackgroundJobs.EntityFrameworkCore.AbpBackgroundJobsEntityFrameworkCoreModule
+2025-11-23 22:46:13.248 +08:00 [INF]     - Volo.Abp.AuditLogging.EntityFrameworkCore.AbpAuditLoggingEntityFrameworkCoreModule
+2025-11-23 22:46:13.248 +08:00 [INF]     - Volo.Abp.TenantManagement.EntityFrameworkCore.AbpTenantManagementEntityFrameworkCoreModule
+2025-11-23 22:46:13.249 +08:00 [INF]     - Volo.Abp.FeatureManagement.EntityFrameworkCore.AbpFeatureManagementEntityFrameworkCoreModule
+2025-11-23 22:46:13.250 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.EntityFrameworkCore.DataDictionaryManagementEntityFrameworkCoreModule
+2025-11-23 22:46:13.251 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.EntityFrameworkCore.NotificationManagementEntityFrameworkCoreModule
+2025-11-23 22:46:13.251 +08:00 [INF]     - Lion.AbpPro.FileManagement.EntityFrameworkCore.FileManagementEntityFrameworkCoreModule
+2025-11-23 22:46:13.252 +08:00 [INF]     - Lion.AbpPro.BookManagement.EntityFrameworkCore.BookManagementEntityFrameworkCoreModule
+2025-11-23 22:46:13.253 +08:00 [INF]     - WarehouseManagement.EntityFrameworkCore.WarehouseManagementEntityFrameworkCoreModule
+2025-11-23 22:46:13.255 +08:00 [INF]   - Volo.Abp.AspNetCore.Authentication.JwtBearer.AbpAspNetCoreAuthenticationJwtBearerModule
+2025-11-23 22:46:13.255 +08:00 [INF]   - Volo.Abp.AspNetCore.Serilog.AbpAspNetCoreSerilogModule
+2025-11-23 22:46:13.259 +08:00 [INF]   - Volo.Abp.Account.Web.AbpAccountWebModule
+2025-11-23 22:46:13.259 +08:00 [INF]     - Volo.Abp.Identity.AspNetCore.AbpIdentityAspNetCoreModule
+2025-11-23 22:46:13.260 +08:00 [INF]   - Volo.Abp.BackgroundJobs.Hangfire.AbpBackgroundJobsHangfireModule
+2025-11-23 22:46:13.260 +08:00 [INF]     - Volo.Abp.Hangfire.AbpHangfireModule
+2025-11-23 22:46:13.261 +08:00 [INF]   - Lion.AbpPro.AbpProApplicationModule
+2025-11-23 22:46:13.262 +08:00 [INF]     - Volo.Abp.Account.AbpAccountApplicationModule
+2025-11-23 22:46:13.263 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityApplicationModule
+2025-11-23 22:46:13.263 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationModule
+2025-11-23 22:46:13.264 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementApplicationModule
+2025-11-23 22:46:13.264 +08:00 [INF]     - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationModule
+2025-11-23 22:46:13.265 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementApplicationModule
+2025-11-23 22:46:13.266 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationModule
+2025-11-23 22:46:13.266 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationModule
+2025-11-23 22:46:13.267 +08:00 [INF]       - Volo.Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule
+2025-11-23 22:46:13.268 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementApplicationModule
+2025-11-23 22:46:13.268 +08:00 [INF]       - Volo.Abp.BlobStoring.Aliyun.AbpBlobStoringAliyunModule
+2025-11-23 22:46:13.269 +08:00 [INF]         - Volo.Abp.BlobStoring.AbpBlobStoringModule
+2025-11-23 22:46:13.270 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementApplicationModule
+2025-11-23 22:46:13.271 +08:00 [INF]     - WarehouseManagement.WarehouseManagementApplicationModule
+2025-11-23 22:46:13.272 +08:00 [INF]   - Lion.AbpPro.CAP.AbpProAbpCapModule
+2025-11-23 22:46:13.272 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.Theme.Basic.AbpAspNetCoreMvcUiBasicThemeModule
+2025-11-23 22:46:13.273 +08:00 [INF]   - Volo.Abp.Caching.StackExchangeRedis.AbpCachingStackExchangeRedisModule
+2025-11-23 22:46:15.718 +08:00 [INF] DB tables already exist. Exit install
+2025-11-23 22:46:15.750 +08:00 [INF] Starting Hangfire Server using job storage: 'Server: localhost@daer'
+2025-11-23 22:46:15.753 +08:00 [INF] Using the following options for SQL Server job storage:
+2025-11-23 22:46:15.756 +08:00 [INF]     Queue poll interval: 00:00:15.
+2025-11-23 22:46:15.758 +08:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2025-11-23 22:46:16.112 +08:00 [INF] Server laptop-7ojdk6rl:19416:d9ce3444 successfully announced in 322.1958 ms
+2025-11-23 22:46:16.119 +08:00 [INF] Server laptop-7ojdk6rl:19416:d9ce3444 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2025-11-23 22:46:16.145 +08:00 [INF] 2 servers were removed due to timeout
+2025-11-23 22:46:16.309 +08:00 [INF] Server laptop-7ojdk6rl:19416:d9ce3444 all the dispatchers started
+2025-11-23 22:46:16.475 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: LAPTOP-7OJDK6RL_a8715885afc64614ba3de5ecfdb73dbf
+2025-11-23 22:46:16.528 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: LAPTOP-7OJDK6RL_e34f9edf9ed148dabb211b49f50f937d
+2025-11-23 22:46:16.529 +08:00 [INF] Connected to Redis.
+2025-11-23 22:46:16.557 +08:00 [INF] Connected to Redis.
+2025-11-23 22:46:16.571 +08:00 [INF] Initialized all ABP modules.
+2025-11-23 22:46:16.722 +08:00 [INF] Now listening on: http://[::]:5000
+2025-11-23 22:46:16.893 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-23 22:46:16.894 +08:00 [INF] Hosting environment: Development
+2025-11-23 22:46:16.894 +08:00 [INF] Content root path: D:\XJT\项目20-达尔双层滚筒线\1最新程序\WMS\aspnet-core\services\host\Lion.AbpPro.HttpApi.Host
+2025-11-23 22:47:48.884 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/app/account/login - -
+2025-11-23 22:47:49.422 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2025-11-23 22:47:49.613 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2025-11-23 22:47:49.702 +08:00 [INF] CORS policy execution successful.
+2025-11-23 22:47:49.747 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/app/account/login - - - 204 - - 865.2474ms
+2025-11-23 22:47:49.752 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/app/account/login application/json 37
+2025-11-23 22:47:49.762 +08:00 [INF] CORS policy execution successful.
+2025-11-23 22:47:50.220 +08:00 [INF] Executing endpoint 'Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi)'
+2025-11-23 22:47:50.260 +08:00 [INF] Route matched with {action = "Login", controller = "Account", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Lion.AbpPro.Users.Dtos.LoginOutput] LoginAsync(Lion.AbpPro.Users.Dtos.LoginInput) on controller Lion.AbpPro.Controllers.Systems.AccountController (Lion.AbpPro.HttpApi).
+2025-11-23 22:47:51.044 +08:00 [INF] Executing action method Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi) - Validation state: "Valid"
+2025-11-23 22:47:52.103 +08:00 [WRN] The cookie '.AspNetCore.Identity.Application' has set 'SameSite=None' and must also set 'Secure'.
+2025-11-23 22:47:52.105 +08:00 [INF] AuthenticationScheme: Identity.Application signed in.
+2025-11-23 22:47:52.208 +08:00 [INF] Executed action method Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 1154.165ms.
+2025-11-23 22:47:52.230 +08:00 [INF] Executing ObjectResult, writing value of type 'Lion.AbpPro.Users.Dtos.LoginOutput'.
+2025-11-23 22:47:52.248 +08:00 [INF] Executed action Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi) in 1981.2684ms
+2025-11-23 22:47:52.251 +08:00 [INF] Executed endpoint 'Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi)'
+2025-11-23 22:47:52.622 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/app/account/login application/json 37 - 200 - application/json;+charset=utf-8 2870.0313ms
+2025-11-23 22:47:52.626 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/abp/application-configuration - -
+2025-11-23 22:47:52.627 +08:00 [INF] CORS policy execution successful.
+2025-11-23 22:47:52.628 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/abp/application-configuration - - - 204 - - 2.2659ms
+2025-11-23 22:47:52.629 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/abp/application-configuration - -
+2025-11-23 22:47:52.631 +08:00 [INF] CORS policy execution successful.
+2025-11-23 22:47:52.802 +08:00 [INF] Executing endpoint 'Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc)'
+2025-11-23 22:47:52.815 +08:00 [INF] Route matched with {area = "abp", action = "Get", controller = "AbpApplicationConfiguration", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.ApplicationConfigurationDto] GetAsync() on controller Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController (Volo.Abp.AspNetCore.Mvc).
+2025-11-23 22:47:52.837 +08:00 [INF] Executing action method Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc) - Validation state: "Valid"
+2025-11-23 22:47:52.842 +08:00 [WRN] The cookie 'XSRF-TOKEN' has set 'SameSite=None' and must also set 'Secure'.
+2025-11-23 22:47:53.163 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2025-11-23 22:47:53.283 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2025-11-23 22:47:53.726 +08:00 [INF] Executed action method Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 888.4323ms.
+2025-11-23 22:47:53.733 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.ApplicationConfigurationDto'.
+2025-11-23 22:47:53.754 +08:00 [INF] Executed action Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc) in 936.4686ms
+2025-11-23 22:47:53.757 +08:00 [INF] Executed endpoint 'Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc)'
+2025-11-23 22:47:53.760 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2025-11-23 22:47:53.765 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2025-11-23 22:47:53.769 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2025-11-23 22:47:53.773 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2025-11-23 22:47:53.775 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/abp/application-configuration - - - 200 - application/json;+charset=utf-8 1145.5594ms
+2025-11-23 22:48:03.545 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Warehouses/page - -
+2025-11-23 22:48:03.547 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/chatHub?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJMaW9uQWJwUHJvIiwiaXNzIjoiTGlvbkFicFBybyIsInN1YiI6IjNhMGNiMTk0LTkxMGMtZmRmOS01YmQwLTBlNmU0YTc3YjZhNCIsImdpdmVuX25hbWUiOiJhZG1pbiIsIm5hbWUiOiJhZG1pbiIsImVtYWlsIjoiYWRtaW5AYWJwLmlvIiwidGVuYW50aWQiOiIiLCJyb2xlIjoiYWRtaW4iLCJuYmYiOjE3NjM5MDkyNzIsImV4cCI6MTc2Mzk5NTY3MiwiaWF0IjoxNzYzOTA5MjcyfQ.ZLOVhIxYo0kbHMGiZOJ62mLRq0ec_u88j0ocl0RnGns - -
+2025-11-23 22:48:03.547 +08:00 [INF] CORS policy execution successful.
+2025-11-23 22:48:03.548 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Warehouses/page - - - 204 - - 3.4487ms
+2025-11-23 22:48:03.549 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Warehouses/page application/json 2
+2025-11-23 22:48:03.551 +08:00 [INF] CORS policy execution successful.
+2025-11-23 22:48:03.555 +08:00 [INF] CORS policy execution successful.
+2025-11-23 22:48:03.556 +08:00 [INF] Executing endpoint 'WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2025-11-23 22:48:03.560 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Warehouses", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Warehouses.Dto.WarehouseDto]] GetPagingListAsync(WarehouseManagement.Warehouses.Dto.PagingWarehouseListInput) on controller WarehouseManagement.Warehouses.WarehousesController (WarehouseManagement.HttpApi).
+2025-11-23 22:48:03.563 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/chatHub?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJMaW9uQWJwUHJvIiwiaXNzIjoiTGlvbkFicFBybyIsInN1YiI6IjNhMGNiMTk0LTkxMGMtZmRmOS01YmQwLTBlNmU0YTc3YjZhNCIsImdpdmVuX25hbWUiOiJhZG1pbiIsIm5hbWUiOiJhZG1pbiIsImVtYWlsIjoiYWRtaW5AYWJwLmlvIiwidGVuYW50aWQiOiIiLCJyb2xlIjoiYWRtaW4iLCJuYmYiOjE3NjM5MDkyNzIsImV4cCI6MTc2Mzk5NTY3MiwiaWF0IjoxNzYzOTA5MjcyfQ.ZLOVhIxYo0kbHMGiZOJ62mLRq0ec_u88j0ocl0RnGns - - - 404 0 - 16.0019ms
+2025-11-23 22:48:03.626 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2025-11-23 22:48:03.636 +08:00 [INF] CORS policy execution successful.
+2025-11-23 22:48:03.647 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 20.0012ms
+2025-11-23 22:48:03.659 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 29
+2025-11-23 22:48:03.665 +08:00 [INF] CORS policy execution successful.
+2025-11-23 22:48:03.671 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2025-11-23 22:48:03.683 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2025-11-23 22:48:04.377 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2025-11-23 22:48:04.387 +08:00 [INF] Executing action method WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2025-11-23 22:48:04.475 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2025-11-23 22:48:04.499 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2025-11-23 22:48:05.165 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 786.8524ms.
+2025-11-23 22:48:05.195 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-23 22:48:05.212 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 1522.5468ms
+2025-11-23 22:48:05.214 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2025-11-23 22:48:05.252 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 29 - 200 - application/json;+charset=utf-8 1593.2906ms
+2025-11-23 22:48:06.508 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2025-11-23 22:48:06.531 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2025-11-23 22:48:06.627 +08:00 [INF] Executed action method WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 2238.4159ms.
+2025-11-23 22:48:06.638 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Warehouses.Dto.WarehouseDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-23 22:48:06.645 +08:00 [INF] Executed action WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi) in 3084.2432ms
+2025-11-23 22:48:06.646 +08:00 [INF] Executed endpoint 'WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2025-11-23 22:48:06.678 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Warehouses/page application/json 2 - 200 - application/json;+charset=utf-8 3128.9831ms
+2025-11-23 22:48:16.802 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/AgvTasks/page - -
+2025-11-23 22:48:16.804 +08:00 [INF] CORS policy execution successful.
+2025-11-23 22:48:16.806 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/AgvTasks/page - - - 204 - - 4.0514ms
+2025-11-23 22:48:16.807 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/AgvTasks/page application/json 115
+2025-11-23 22:48:16.813 +08:00 [INF] CORS policy execution successful.
+2025-11-23 22:48:16.820 +08:00 [INF] Executing endpoint 'WarehouseManagement.AgvTasks.AgvTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2025-11-23 22:48:16.825 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "AgvTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.AgvTasks.Dto.AgvTaskDto]] GetPagingListAsync(WarehouseManagement.AgvTasks.Dto.PagingAgvTaskListInput) on controller WarehouseManagement.AgvTasks.AgvTasksController (WarehouseManagement.HttpApi).
+2025-11-23 22:48:19.496 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/page - -
+2025-11-23 22:48:19.497 +08:00 [INF] CORS policy execution successful.
+2025-11-23 22:48:19.500 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/page - - - 204 - - 3.9047ms
+2025-11-23 22:48:19.505 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114
+2025-11-23 22:48:19.519 +08:00 [INF] CORS policy execution successful.
+2025-11-23 22:48:19.521 +08:00 [INF] Executing endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2025-11-23 22:48:19.564 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StockTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StockTasks.Dto.StockTaskDto]] GetPagingListAsync(WarehouseManagement.StockTasks.Dto.PagingStockTaskListInput) on controller WarehouseManagement.StockTasks.StockTasksController (WarehouseManagement.HttpApi).
+2025-11-23 22:48:20.028 +08:00 [INF] Executing action method WarehouseManagement.AgvTasks.AgvTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2025-11-23 22:48:20.314 +08:00 [INF] Executed action method WarehouseManagement.AgvTasks.AgvTasksController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 285.4145ms.
+2025-11-23 22:48:20.388 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.AgvTasks.Dto.AgvTaskDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-23 22:48:20.409 +08:00 [INF] Executed action WarehouseManagement.AgvTasks.AgvTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) in 3582.0537ms
+2025-11-23 22:48:20.415 +08:00 [INF] Executed endpoint 'WarehouseManagement.AgvTasks.AgvTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2025-11-23 22:48:20.503 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/AgvTasks/page application/json 115 - 200 - application/json;+charset=utf-8 3695.9264ms
+2025-11-23 22:48:20.875 +08:00 [INF] Executing action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2025-11-23 22:48:21.120 +08:00 [INF] Executed action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 243.0363ms.
+2025-11-23 22:48:21.153 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StockTasks.Dto.StockTaskDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-23 22:48:21.166 +08:00 [INF] Executed action WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) in 1577.1262ms
+2025-11-23 22:48:21.169 +08:00 [INF] Executed endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2025-11-23 22:48:21.192 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114 - 200 - application/json;+charset=utf-8 1687.6767ms
+2025-11-23 22:48:23.947 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/pageDetail - -
+2025-11-23 22:48:23.948 +08:00 [INF] CORS policy execution successful.
+2025-11-23 22:48:23.949 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/pageDetail - - - 204 - - 2.1355ms
+2025-11-23 22:48:23.950 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StockTasks/pageDetail application/json 48
+2025-11-23 22:48:23.951 +08:00 [INF] CORS policy execution successful.
+2025-11-23 22:48:23.954 +08:00 [INF] Executing endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingDetailListAsync (WarehouseManagement.HttpApi)'
+2025-11-23 22:48:23.960 +08:00 [INF] Route matched with {action = "GetPagingDetailList", controller = "StockTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StockTasks.Dto.StockTaskDetailDto]] GetPagingDetailListAsync(WarehouseManagement.StockTasks.Dto.PagingStockTaskDetailInput) on controller WarehouseManagement.StockTasks.StockTasksController (WarehouseManagement.HttpApi).
+2025-11-23 22:48:23.996 +08:00 [INF] Executing action method WarehouseManagement.StockTasks.StockTasksController.GetPagingDetailListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2025-11-23 22:48:24.170 +08:00 [INF] Executed action method WarehouseManagement.StockTasks.StockTasksController.GetPagingDetailListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 171.8032ms.
+2025-11-23 22:48:24.180 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StockTasks.Dto.StockTaskDetailDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-23 22:48:24.187 +08:00 [INF] Executed action WarehouseManagement.StockTasks.StockTasksController.GetPagingDetailListAsync (WarehouseManagement.HttpApi) in 225.359ms
+2025-11-23 22:48:24.188 +08:00 [INF] Executed endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingDetailListAsync (WarehouseManagement.HttpApi)'
+2025-11-23 22:48:24.223 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StockTasks/pageDetail application/json 48 - 200 - application/json;+charset=utf-8 273.6142ms
+2025-11-23 22:48:27.696 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StockTasks/pageDetail application/json 48
+2025-11-23 22:48:27.697 +08:00 [INF] CORS policy execution successful.
+2025-11-23 22:48:27.700 +08:00 [INF] Executing endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingDetailListAsync (WarehouseManagement.HttpApi)'
+2025-11-23 22:48:27.701 +08:00 [INF] Route matched with {action = "GetPagingDetailList", controller = "StockTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StockTasks.Dto.StockTaskDetailDto]] GetPagingDetailListAsync(WarehouseManagement.StockTasks.Dto.PagingStockTaskDetailInput) on controller WarehouseManagement.StockTasks.StockTasksController (WarehouseManagement.HttpApi).
+2025-11-23 22:48:27.757 +08:00 [INF] Executing action method WarehouseManagement.StockTasks.StockTasksController.GetPagingDetailListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2025-11-23 22:48:27.789 +08:00 [INF] Executed action method WarehouseManagement.StockTasks.StockTasksController.GetPagingDetailListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 30.1294ms.
+2025-11-23 22:48:27.794 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StockTasks.Dto.StockTaskDetailDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-23 22:48:27.797 +08:00 [INF] Executed action WarehouseManagement.StockTasks.StockTasksController.GetPagingDetailListAsync (WarehouseManagement.HttpApi) in 91.6141ms
+2025-11-23 22:48:27.799 +08:00 [INF] Executed endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingDetailListAsync (WarehouseManagement.HttpApi)'
+2025-11-23 22:48:27.824 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StockTasks/pageDetail application/json 48 - 200 - application/json;+charset=utf-8 128.1363ms
+2025-11-23 22:48:51.208 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - -
+2025-11-23 22:48:51.400 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - - - 200 - text/html;charset=utf-8 192.4649ms
+2025-11-23 22:48:51.413 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui.css - -
+2025-11-23 22:48:51.416 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui-bundle.js - -
+2025-11-23 22:48:51.416 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/ui/abp.swagger.js - -
+2025-11-23 22:48:51.416 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui-standalone-preset.js - -
+2025-11-23 22:48:51.415 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/ui/abp.js - -
+2025-11-23 22:48:51.417 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/_framework/aspnetcore-browser-refresh.js - -
+2025-11-23 22:48:51.427 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/_framework/aspnetcore-browser-refresh.js - - - 200 12380 application/javascript;+charset=utf-8 10.0053ms
+2025-11-23 22:48:51.429 +08:00 [INF] Sending file. Request path: '/swagger/ui/abp.swagger.js'. Physical path: 'N/A'
+2025-11-23 22:48:51.429 +08:00 [INF] Sending file. Request path: '/swagger/ui/abp.js'. Physical path: 'N/A'
+2025-11-23 22:48:51.437 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/ui/abp.swagger.js - - - 200 1057 application/javascript 20.9852ms
+2025-11-23 22:48:51.440 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/ui/abp.js - - - 200 3122 application/javascript 24.6261ms
+2025-11-23 22:48:51.458 +08:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-11-23 22:48:51.460 +08:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-11-23 22:48:51.464 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui.css - - - 200 143632 text/css 51.1554ms
+2025-11-23 22:48:51.466 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui-standalone-preset.js - - - 200 337162 application/javascript 49.6070ms
+2025-11-23 22:48:51.486 +08:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-11-23 22:48:51.491 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui-bundle.js - - - 200 1092889 application/javascript 74.6810ms
+2025-11-23 22:48:51.978 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/_vs/browserLink - -
+2025-11-23 22:48:52.051 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 73.0926ms
+2025-11-23 22:48:52.938 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/AbpPro/swagger.json - -
+2025-11-23 22:48:54.441 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/AbpPro/swagger.json - - - 200 - application/json;charset=utf-8 1502.4446ms
+2025-11-23 22:49:53.234 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/abp/Swashbuckle/SetCsrfCookie application/json -
+2025-11-23 22:49:53.239 +08:00 [INF] Executing endpoint 'Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle)'
+2025-11-23 22:49:53.241 +08:00 [INF] Route matched with {area = "Abp", action = "SetCsrfCookie", controller = "AbpSwashbuckle", page = ""}. Executing controller action with signature Void SetCsrfCookie() on controller Volo.Abp.Swashbuckle.AbpSwashbuckleController (Volo.Abp.Swashbuckle).
+2025-11-23 22:49:53.243 +08:00 [INF] Executing action method Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle) - Validation state: "Valid"
+2025-11-23 22:49:53.245 +08:00 [WRN] The cookie 'XSRF-TOKEN' has set 'SameSite=None' and must also set 'Secure'.
+2025-11-23 22:49:53.247 +08:00 [INF] Executed action method Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle), returned result Microsoft.AspNetCore.Mvc.EmptyResult in 2.055ms.
+2025-11-23 22:49:53.249 +08:00 [INF] Executed action Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle) in 6.3991ms
+2025-11-23 22:49:53.250 +08:00 [INF] Executed endpoint 'Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle)'
+2025-11-23 22:49:53.251 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/abp/Swashbuckle/SetCsrfCookie application/json - - 204 - - 17.2630ms
+2025-11-23 22:49:53.297 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/AgvTasks/ctuCallback application/json 425
+2025-11-23 22:49:53.301 +08:00 [INF] CORS policy execution failed.
+2025-11-23 22:49:53.302 +08:00 [INF] Request origin http://localhost:5000 does not have permission to access the resource.
+2025-11-23 22:49:53.304 +08:00 [INF] Executing endpoint 'WarehouseManagement.AgvTasks.AgvTasksController.CtuCallbackAsync (WarehouseManagement.HttpApi)'
+2025-11-23 22:49:53.329 +08:00 [INF] Route matched with {action = "CtuCallback", controller = "AgvTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[WarehouseManagement.AgvTasks.Dto.ResultAgvTaskDto] CtuCallbackAsync(WarehouseManagement.AgvTasks.Dto.AgvCallBackRequest) on controller WarehouseManagement.AgvTasks.AgvTasksController (WarehouseManagement.HttpApi).
+2025-11-23 22:49:53.353 +08:00 [INF] Executing action method WarehouseManagement.AgvTasks.AgvTasksController.CtuCallbackAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2025-11-23 22:49:53.368 +08:00 [INF] Ctu调度回调开始
+2025-11-23 22:49:53.372 +08:00 [INF] Ctu回调输入参数:{"ReqCode":"string","ReqTime":"string","InterfaceName":"string","CooX":0.0,"CooY":0.0,"CurrentPositionCode":"string","Data":"string","MapCode":"string","MapDataCode":"string","Method":"outTaskFinish","PodCode":"string","PodDir":"string","RobotCode":"string","TaskCode":"8632","WbCode":"string","CallCode":"string","CtnrCode":"string","StgBinCode":"string"}
+2025-11-23 22:50:00.641 +08:00 [DBG] AGVTask:8632 SetAsCompleted is start。
+2025-11-23 22:50:17.129 +08:00 [DBG] AGVTask:8632 SetAsCompleted is end
+2025-11-23 22:50:18.881 +08:00 [DBG] Task:8705 SetAsCompleted is start。
+2025-11-23 22:50:18.953 +08:00 [DBG] Cell:91-7-1 RunStatus is set Enable Method:SetRunStatus
+2025-11-23 22:50:18.955 +08:00 [WRN] 库位:91-7-1的库位状态设置为Have。方法名：SetCellStatus
+2025-11-23 22:50:18.961 +08:00 [DBG] Cell:92-4-1 RunStatus is set Enable Method:SetRunStatus
+2025-11-23 22:50:18.962 +08:00 [WRN] 库位:92-4-1的库位状态设置为Nohave。方法名：SetCellStatus
+2025-11-23 22:50:19.136 +08:00 [WRN] Box:1332 is SetCell Cell:671。Method：SetCell
+2025-11-23 22:50:19.178 +08:00 [DBG] Cell:91-7-1 RunStatus is set Enable Method:SetRunStatus
+2025-11-23 22:50:19.179 +08:00 [WRN] 库位:91-7-1的库位状态设置为Have。方法名：SetCellStatus
+2025-11-23 22:50:19.187 +08:00 [DBG] Cell:92-4-1 RunStatus is set Enable Method:SetRunStatus
+2025-11-23 22:50:19.190 +08:00 [WRN] 库位:92-4-1的库位状态设置为Nohave。方法名：SetCellStatus
+2025-11-23 22:50:19.201 +08:00 [WRN] Box:1332 is SetCell Cell:671。Method：SetCell
+2025-11-23 22:50:19.334 +08:00 [DBG]  Task:8705 SetAsCompleted is end。
+2025-11-23 22:50:53.766 +08:00 [WRN] 库位:91-7-1的库位状态设置为Nohave。方法名：SetCellStatus
+2025-11-23 22:51:15.961 +08:00 [WRN] Box:1332 is SetCell Cell:0。Method：SetCell
+2025-11-23 22:51:18.791 +08:00 [INF] Executed action method WarehouseManagement.AgvTasks.AgvTasksController.CtuCallbackAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 85437.3789ms.
+2025-11-23 22:51:18.828 +08:00 [INF] Executing ObjectResult, writing value of type 'WarehouseManagement.AgvTasks.Dto.ResultAgvTaskDto'.
+2025-11-23 22:51:18.831 +08:00 [INF] Executed action WarehouseManagement.AgvTasks.AgvTasksController.CtuCallbackAsync (WarehouseManagement.HttpApi) in 85495.3777ms
+2025-11-23 22:51:18.836 +08:00 [INF] Executed endpoint 'WarehouseManagement.AgvTasks.AgvTasksController.CtuCallbackAsync (WarehouseManagement.HttpApi)'
+2025-11-23 22:51:19.956 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/AgvTasks/ctuCallback application/json 425 - 200 - application/json;+charset=utf-8 86659.1210ms

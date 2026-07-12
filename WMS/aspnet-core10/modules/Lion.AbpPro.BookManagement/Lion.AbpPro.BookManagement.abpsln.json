@@ -1,0 +1,7 @@
+{
+  "modules": {
+    "Lion.AbpPro.BookManagement": {
+      "path": "Lion.AbpPro.BookManagement.abpmdl.json"
+    }
+  }
+}

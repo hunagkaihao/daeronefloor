@@ -1,0 +1,111 @@
+{
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {},
+      "host": {}
+    }
+  },
+  "packages": {
+    "Lion.AbpPro.BookManagement.Domain.Shared": {
+      "path": "src/Lion.AbpPro.BookManagement.Domain.Shared/Lion.AbpPro.BookManagement.Domain.Shared.abppkg.json",
+      "folder": "src"
+    },
+    "Lion.AbpPro.BookManagement.Domain": {
+      "path": "src/Lion.AbpPro.BookManagement.Domain/Lion.AbpPro.BookManagement.Domain.abppkg.json",
+      "folder": "src"
+    },
+    "Lion.AbpPro.BookManagement.Application.Contracts": {
+      "path": "src/Lion.AbpPro.BookManagement.Application.Contracts/Lion.AbpPro.BookManagement.Application.Contracts.abppkg.json",
+      "folder": "src"
+    },
+    "Lion.AbpPro.BookManagement.Application": {
+      "path": "src/Lion.AbpPro.BookManagement.Application/Lion.AbpPro.BookManagement.Application.abppkg.json",
+      "folder": "src"
+    },
+    "Lion.AbpPro.BookManagement.EntityFrameworkCore": {
+      "path": "src/Lion.AbpPro.BookManagement.EntityFrameworkCore/Lion.AbpPro.BookManagement.EntityFrameworkCore.abppkg.json",
+      "folder": "src"
+    },
+    "Lion.AbpPro.BookManagement.MongoDB": {
+      "path": "src/Lion.AbpPro.BookManagement.MongoDB/Lion.AbpPro.BookManagement.MongoDB.abppkg.json",
+      "folder": "src"
+    },
+    "Lion.AbpPro.BookManagement.HttpApi": {
+      "path": "src/Lion.AbpPro.BookManagement.HttpApi/Lion.AbpPro.BookManagement.HttpApi.abppkg.json",
+      "folder": "src"
+    },
+    "Lion.AbpPro.BookManagement.HttpApi.Client": {
+      "path": "src/Lion.AbpPro.BookManagement.HttpApi.Client/Lion.AbpPro.BookManagement.HttpApi.Client.abppkg.json",
+      "folder": "src"
+    },
+    "Lion.AbpPro.BookManagement.TestBase": {
+      "path": "test/Lion.AbpPro.BookManagement.TestBase/Lion.AbpPro.BookManagement.TestBase.abppkg.json",
+      "folder": "test"
+    },
+    "Lion.AbpPro.BookManagement.EntityFrameworkCore.Tests": {
+      "path": "test/Lion.AbpPro.BookManagement.EntityFrameworkCore.Tests/Lion.AbpPro.BookManagement.EntityFrameworkCore.Tests.abppkg.json",
+      "folder": "test"
+    },
+    "Lion.AbpPro.BookManagement.MongoDB.Tests": {
+      "path": "test/Lion.AbpPro.BookManagement.MongoDB.Tests/Lion.AbpPro.BookManagement.MongoDB.Tests.abppkg.json",
+      "folder": "test"
+    },
+    "Lion.AbpPro.BookManagement.Domain.Tests": {
+      "path": "test/Lion.AbpPro.BookManagement.Domain.Tests/Lion.AbpPro.BookManagement.Domain.Tests.abppkg.json",
+      "folder": "test"
+    },
+    "Lion.AbpPro.BookManagement.Application.Tests": {
+      "path": "test/Lion.AbpPro.BookManagement.Application.Tests/Lion.AbpPro.BookManagement.Application.Tests.abppkg.json",
+      "folder": "test"
+    },
+    "Lion.AbpPro.BookManagement.HttpApi.Host": {
+      "path": "host/Lion.AbpPro.BookManagement.HttpApi.Host/Lion.AbpPro.BookManagement.HttpApi.Host.abppkg.json",
+      "folder": "host"
+    },
+    "Lion.AbpPro.BookManagement.Web": {
+      "path": "src/Lion.AbpPro.BookManagement.Web/Lion.AbpPro.BookManagement.Web.abppkg.json",
+      "folder": "src"
+    },
+    "Lion.AbpPro.BookManagement.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/Lion.AbpPro.BookManagement.HttpApi.Client.ConsoleTestApp/Lion.AbpPro.BookManagement.HttpApi.Client.ConsoleTestApp.abppkg.json",
+      "folder": "test"
+    },
+    "Lion.AbpPro.BookManagement.Web.Host": {
+      "path": "host/Lion.AbpPro.BookManagement.Web.Host/Lion.AbpPro.BookManagement.Web.Host.abppkg.json",
+      "folder": "host"
+    },
+    "Lion.AbpPro.BookManagement.IdentityServer": {
+      "path": "host/Lion.AbpPro.BookManagement.IdentityServer/Lion.AbpPro.BookManagement.IdentityServer.abppkg.json",
+      "folder": "host"
+    },
+    "Lion.AbpPro.BookManagement.Host.Shared": {
+      "path": "host/Lion.AbpPro.BookManagement.Host.Shared/Lion.AbpPro.BookManagement.Host.Shared.abppkg.json",
+      "folder": "host"
+    },
+    "Lion.AbpPro.BookManagement.Web.Unified": {
+      "path": "host/Lion.AbpPro.BookManagement.Web.Unified/Lion.AbpPro.BookManagement.Web.Unified.abppkg.json",
+      "folder": "host"
+    },
+    "Lion.AbpPro.BookManagement.Blazor": {
+      "path": "src/Lion.AbpPro.BookManagement.Blazor/Lion.AbpPro.BookManagement.Blazor.abppkg.json",
+      "folder": "src"
+    },
+    "Lion.AbpPro.BookManagement.Blazor.Host": {
+      "path": "host/Lion.AbpPro.BookManagement.Blazor.Host/Lion.AbpPro.BookManagement.Blazor.Host.abppkg.json",
+      "folder": "host"
+    },
+    "Lion.AbpPro.BookManagement.Blazor.Server": {
+      "path": "src/Lion.AbpPro.BookManagement.Blazor.Server/Lion.AbpPro.BookManagement.Blazor.Server.abppkg.json",
+      "folder": "src"
+    },
+    "Lion.AbpPro.BookManagement.Blazor.WebAssembly": {
+      "path": "src/Lion.AbpPro.BookManagement.Blazor.WebAssembly/Lion.AbpPro.BookManagement.Blazor.WebAssembly.abppkg.json",
+      "folder": "src"
+    },
+    "Lion.AbpPro.BookManagement.Blazor.Server.Host": {
+      "path": "host/Lion.AbpPro.BookManagement.Blazor.Server.Host/Lion.AbpPro.BookManagement.Blazor.Server.Host.abppkg.json",
+      "folder": "host"
+    }
+  }
+}

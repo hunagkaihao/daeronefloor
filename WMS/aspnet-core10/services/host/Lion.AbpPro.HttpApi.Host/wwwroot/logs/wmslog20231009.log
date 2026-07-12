@@ -1,0 +1,1132 @@
+2023-10-09 15:33:28.971 +08:00 [INF] Starting default Dispatcher
+2023-10-09 15:33:29.056 +08:00 [INF] Starting the processing server.
+2023-10-09 15:33:29.058 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleEto.Deleted
+2023-10-09 15:33:29.059 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleNameChangedEto
+2023-10-09 15:33:29.060 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 MyApp.StockTask.Completed
+2023-10-09 15:33:29.061 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Lion.AbpPro.NotificationManagement.Notifications.DistributedEvents.CreatedNotificationDistributedEvent
+2023-10-09 15:33:29.098 +08:00 [INF] ### CAP started!
+2023-10-09 15:33:29.144 +08:00 [INF] Loaded ABP modules:
+2023-10-09 15:33:29.145 +08:00 [INF] - Lion.AbpPro.AbpProHttpApiHostModule
+2023-10-09 15:33:29.147 +08:00 [INF]   - Lion.AbpPro.AbpProHttpApiModule
+2023-10-09 15:33:29.148 +08:00 [INF]     - Lion.AbpPro.AbpProApplicationContractsModule
+2023-10-09 15:33:29.150 +08:00 [INF]       - Lion.AbpPro.AbpProDomainSharedModule
+2023-10-09 15:33:29.151 +08:00 [INF]         - Volo.Abp.AuditLogging.AbpAuditLoggingDomainSharedModule
+2023-10-09 15:33:29.152 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainSharedModule
+2023-10-09 15:33:29.152 +08:00 [INF]         - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainSharedModule
+2023-10-09 15:33:29.153 +08:00 [INF]           - Volo.Abp.Validation.AbpValidationModule
+2023-10-09 15:33:29.153 +08:00 [INF]             - Volo.Abp.Validation.AbpValidationAbstractionsModule
+2023-10-09 15:33:29.154 +08:00 [INF]             - Volo.Abp.Localization.AbpLocalizationModule
+2023-10-09 15:33:29.154 +08:00 [INF]               - Volo.Abp.VirtualFileSystem.AbpVirtualFileSystemModule
+2023-10-09 15:33:29.155 +08:00 [INF]               - Volo.Abp.Settings.AbpSettingsModule
+2023-10-09 15:33:29.156 +08:00 [INF]                 - Volo.Abp.Localization.AbpLocalizationAbstractionsModule
+2023-10-09 15:33:29.156 +08:00 [INF]                 - Volo.Abp.Security.AbpSecurityModule
+2023-10-09 15:33:29.157 +08:00 [INF]                 - Volo.Abp.MultiTenancy.AbpMultiTenancyModule
+2023-10-09 15:33:29.157 +08:00 [INF]                   - Volo.Abp.Data.AbpDataModule
+2023-10-09 15:33:29.158 +08:00 [INF]                     - Volo.Abp.ObjectExtending.AbpObjectExtendingModule
+2023-10-09 15:33:29.158 +08:00 [INF]                     - Volo.Abp.Uow.AbpUnitOfWorkModule
+2023-10-09 15:33:29.159 +08:00 [INF]                     - Volo.Abp.EventBus.Abstractions.AbpEventBusAbstractionsModule
+2023-10-09 15:33:29.160 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityDomainSharedModule
+2023-10-09 15:33:29.161 +08:00 [INF]           - Volo.Abp.Users.AbpUsersDomainSharedModule
+2023-10-09 15:33:29.162 +08:00 [INF]           - Volo.Abp.Features.AbpFeaturesModule
+2023-10-09 15:33:29.163 +08:00 [INF]             - Volo.Abp.Authorization.AbpAuthorizationAbstractionsModule
+2023-10-09 15:33:29.163 +08:00 [INF]         - Volo.Abp.IdentityServer.AbpIdentityServerDomainSharedModule
+2023-10-09 15:33:29.164 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainSharedModule
+2023-10-09 15:33:29.165 +08:00 [INF]         - Volo.Abp.SettingManagement.AbpSettingManagementDomainSharedModule
+2023-10-09 15:33:29.165 +08:00 [INF]         - Volo.Abp.TenantManagement.AbpTenantManagementDomainSharedModule
+2023-10-09 15:33:29.166 +08:00 [INF]         - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainSharedModule
+2023-10-09 15:33:29.167 +08:00 [INF]         - Lion.AbpPro.FileManagement.FileManagementDomainSharedModule
+2023-10-09 15:33:29.167 +08:00 [INF]         - Lion.AbpPro.BookManagement.BookManagementDomainSharedModule
+2023-10-09 15:33:29.168 +08:00 [INF]         - WarehouseManagement.WarehouseManagementDomainSharedModule
+2023-10-09 15:33:29.169 +08:00 [INF]       - Volo.Abp.Account.AbpAccountApplicationContractsModule
+2023-10-09 15:33:29.170 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityApplicationContractsModule
+2023-10-09 15:33:29.170 +08:00 [INF]           - Volo.Abp.Users.AbpUsersAbstractionModule
+2023-10-09 15:33:29.171 +08:00 [INF]             - Volo.Abp.EventBus.AbpEventBusModule
+2023-10-09 15:33:29.172 +08:00 [INF]               - Volo.Abp.Json.AbpJsonModule
+2023-10-09 15:33:29.172 +08:00 [INF]                 - Volo.Abp.Timing.AbpTimingModule
+2023-10-09 15:33:29.173 +08:00 [INF]               - Volo.Abp.Guids.AbpGuidsModule
+2023-10-09 15:33:29.173 +08:00 [INF]               - Volo.Abp.BackgroundWorkers.AbpBackgroundWorkersModule
+2023-10-09 15:33:29.174 +08:00 [INF]                 - Volo.Abp.Threading.AbpThreadingModule
+2023-10-09 15:33:29.175 +08:00 [INF]               - Volo.Abp.DistributedLocking.AbpDistributedLockingAbstractionsModule
+2023-10-09 15:33:29.175 +08:00 [INF]           - Volo.Abp.Authorization.AbpAuthorizationModule
+2023-10-09 15:33:29.176 +08:00 [INF]           - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationContractsModule
+2023-10-09 15:33:29.177 +08:00 [INF]             - Volo.Abp.Application.AbpDddApplicationContractsModule
+2023-10-09 15:33:29.178 +08:00 [INF]               - Volo.Abp.Auditing.AbpAuditingContractsModule
+2023-10-09 15:33:29.179 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationContractsModule
+2023-10-09 15:33:29.180 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementApplicationContractsModule
+2023-10-09 15:33:29.180 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementApplicationContractsModule
+2023-10-09 15:33:29.182 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationContractsModule
+2023-10-09 15:33:29.182 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementApplicationContractsModule
+2023-10-09 15:33:29.183 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementApplicationContractsModule
+2023-10-09 15:33:29.184 +08:00 [INF]       - WarehouseManagement.WarehouseManagementApplicationContractsModule
+2023-10-09 15:33:29.185 +08:00 [INF]     - Volo.Abp.Account.AbpAccountHttpApiModule
+2023-10-09 15:33:29.185 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityHttpApiModule
+2023-10-09 15:33:29.186 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcModule
+2023-10-09 15:33:29.187 +08:00 [INF]           - Volo.Abp.AspNetCore.AbpAspNetCoreModule
+2023-10-09 15:33:29.187 +08:00 [INF]             - Volo.Abp.Auditing.AbpAuditingModule
+2023-10-09 15:33:29.188 +08:00 [INF]             - Volo.Abp.Http.AbpHttpModule
+2023-10-09 15:33:29.189 +08:00 [INF]               - Volo.Abp.Http.AbpHttpAbstractionsModule
+2023-10-09 15:33:29.189 +08:00 [INF]               - Volo.Abp.Minify.AbpMinifyModule
+2023-10-09 15:33:29.190 +08:00 [INF]             - Volo.Abp.ExceptionHandling.AbpExceptionHandlingModule
+2023-10-09 15:33:29.191 +08:00 [INF]           - Volo.Abp.ApiVersioning.AbpApiVersioningAbstractionsModule
+2023-10-09 15:33:29.192 +08:00 [INF]           - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcContractsModule
+2023-10-09 15:33:29.192 +08:00 [INF]           - Volo.Abp.UI.Navigation.AbpUiNavigationModule
+2023-10-09 15:33:29.193 +08:00 [INF]             - Volo.Abp.UI.AbpUiModule
+2023-10-09 15:33:29.194 +08:00 [INF]           - Volo.Abp.GlobalFeatures.AbpGlobalFeaturesModule
+2023-10-09 15:33:29.195 +08:00 [INF]           - Volo.Abp.Application.AbpDddApplicationModule
+2023-10-09 15:33:29.196 +08:00 [INF]             - Volo.Abp.Domain.AbpDddDomainModule
+2023-10-09 15:33:29.196 +08:00 [INF]               - Volo.Abp.ObjectMapping.AbpObjectMappingModule
+2023-10-09 15:33:29.197 +08:00 [INF]               - Volo.Abp.Specifications.AbpSpecificationsModule
+2023-10-09 15:33:29.198 +08:00 [INF]     - Volo.Abp.PermissionManagement.HttpApi.AbpPermissionManagementHttpApiModule
+2023-10-09 15:33:29.199 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementHttpApiModule
+2023-10-09 15:33:29.201 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementHttpApiModule
+2023-10-09 15:33:29.201 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementHttpApiModule
+2023-10-09 15:33:29.202 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementHttpApiModule
+2023-10-09 15:33:29.203 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementHttpApiModule
+2023-10-09 15:33:29.203 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationContractsModule
+2023-10-09 15:33:29.204 +08:00 [INF]         - Lion.AbpPro.NotificationManagement.NotificationManagementDomainSharedModule
+2023-10-09 15:33:29.204 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementHttpApiModule
+2023-10-09 15:33:29.205 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementHttpApiModule
+2023-10-09 15:33:29.205 +08:00 [INF]     - WarehouseManagement.WarehouseManagementHttpApiModule
+2023-10-09 15:33:29.208 +08:00 [INF]   - Lion.AbpPro.Shared.Hosting.Microservices.SharedHostingMicroserviceModule
+2023-10-09 15:33:29.208 +08:00 [INF]     - Volo.Abp.Swashbuckle.AbpSwashbuckleModule
+2023-10-09 15:33:29.209 +08:00 [INF]     - Volo.Abp.Autofac.AbpAutofacModule
+2023-10-09 15:33:29.210 +08:00 [INF]       - Volo.Abp.Castle.AbpCastleCoreModule
+2023-10-09 15:33:29.210 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.MultiTenancy.AbpAspNetCoreMvcUiMultiTenancyModule
+2023-10-09 15:33:29.211 +08:00 [INF]     - Volo.Abp.AspNetCore.Mvc.UI.Theme.Shared.AbpAspNetCoreMvcUiThemeSharedModule
+2023-10-09 15:33:29.212 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Bootstrap.AbpAspNetCoreMvcUiBootstrapModule
+2023-10-09 15:33:29.213 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.AbpAspNetCoreMvcUiModule
+2023-10-09 15:33:29.214 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Packages.AbpAspNetCoreMvcUiPackagesModule
+2023-10-09 15:33:29.215 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingAbstractionsModule
+2023-10-09 15:33:29.215 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Widgets.AbpAspNetCoreMvcUiWidgetsModule
+2023-10-09 15:33:29.216 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingModule
+2023-10-09 15:33:29.217 +08:00 [INF]     - Volo.Abp.AspNetCore.MultiTenancy.AbpAspNetCoreMultiTenancyModule
+2023-10-09 15:33:29.218 +08:00 [INF]   - Lion.AbpPro.EntityFrameworkCore.AbpProEntityFrameworkCoreModule
+2023-10-09 15:33:29.218 +08:00 [INF]     - Lion.AbpPro.AbpProDomainModule
+2023-10-09 15:33:29.219 +08:00 [INF]       - Volo.Abp.AuditLogging.AbpAuditLoggingDomainModule
+2023-10-09 15:33:29.219 +08:00 [INF]       - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainModule
+2023-10-09 15:33:29.220 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsModule
+2023-10-09 15:33:29.221 +08:00 [INF]           - Volo.Abp.BackgroundJobs.AbpBackgroundJobsAbstractionsModule
+2023-10-09 15:33:29.221 +08:00 [INF]         - Volo.Abp.AutoMapper.AbpAutoMapperModule
+2023-10-09 15:33:29.222 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainModule
+2023-10-09 15:33:29.223 +08:00 [INF]         - Volo.Abp.Caching.AbpCachingModule
+2023-10-09 15:33:29.224 +08:00 [INF]           - Volo.Abp.Serialization.AbpSerializationModule
+2023-10-09 15:33:29.224 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityDomainModule
+2023-10-09 15:33:29.225 +08:00 [INF]         - Volo.Abp.Users.AbpUsersDomainModule
+2023-10-09 15:33:29.226 +08:00 [INF]       - Volo.Abp.PermissionManagement.Identity.AbpPermissionManagementDomainIdentityModule
+2023-10-09 15:33:29.227 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainModule
+2023-10-09 15:33:29.227 +08:00 [INF]       - Volo.Abp.IdentityServer.AbpIdentityServerDomainModule
+2023-10-09 15:33:29.228 +08:00 [INF]       - Volo.Abp.PermissionManagement.IdentityServer.AbpPermissionManagementDomainIdentityServerModule
+2023-10-09 15:33:29.230 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementDomainModule
+2023-10-09 15:33:29.230 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementDomainModule
+2023-10-09 15:33:29.231 +08:00 [INF]       - Volo.Abp.Emailing.AbpEmailingModule
+2023-10-09 15:33:29.232 +08:00 [INF]         - Volo.Abp.TextTemplating.AbpTextTemplatingModule
+2023-10-09 15:33:29.233 +08:00 [INF]           - Volo.Abp.TextTemplating.Scriban.AbpTextTemplatingScribanModule
+2023-10-09 15:33:29.233 +08:00 [INF]             - Volo.Abp.TextTemplating.AbpTextTemplatingCoreModule
+2023-10-09 15:33:29.234 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainModule
+2023-10-09 15:33:29.234 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementDomainModule
+2023-10-09 15:33:29.235 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementDomainModule
+2023-10-09 15:33:29.235 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementDomainModule
+2023-10-09 15:33:29.236 +08:00 [INF]       - WarehouseManagement.WarehouseManagementDomainModule
+2023-10-09 15:33:29.236 +08:00 [INF]     - Volo.Abp.Identity.EntityFrameworkCore.AbpIdentityEntityFrameworkCoreModule
+2023-10-09 15:33:29.238 +08:00 [INF]       - Volo.Abp.Users.EntityFrameworkCore.AbpUsersEntityFrameworkCoreModule
+2023-10-09 15:33:29.239 +08:00 [INF]         - Volo.Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule
+2023-10-09 15:33:29.239 +08:00 [INF]     - Volo.Abp.IdentityServer.EntityFrameworkCore.AbpIdentityServerEntityFrameworkCoreModule
+2023-10-09 15:33:29.240 +08:00 [INF]     - Volo.Abp.PermissionManagement.EntityFrameworkCore.AbpPermissionManagementEntityFrameworkCoreModule
+2023-10-09 15:33:29.241 +08:00 [INF]     - Volo.Abp.SettingManagement.EntityFrameworkCore.AbpSettingManagementEntityFrameworkCoreModule
+2023-10-09 15:33:29.241 +08:00 [INF]     - Volo.Abp.EntityFrameworkCore.MySQL.AbpEntityFrameworkCoreMySQLModule
+2023-10-09 15:33:29.242 +08:00 [INF]     - Volo.Abp.BackgroundJobs.EntityFrameworkCore.AbpBackgroundJobsEntityFrameworkCoreModule
+2023-10-09 15:33:29.243 +08:00 [INF]     - Volo.Abp.AuditLogging.EntityFrameworkCore.AbpAuditLoggingEntityFrameworkCoreModule
+2023-10-09 15:33:29.243 +08:00 [INF]     - Volo.Abp.TenantManagement.EntityFrameworkCore.AbpTenantManagementEntityFrameworkCoreModule
+2023-10-09 15:33:29.244 +08:00 [INF]     - Volo.Abp.FeatureManagement.EntityFrameworkCore.AbpFeatureManagementEntityFrameworkCoreModule
+2023-10-09 15:33:29.245 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.EntityFrameworkCore.DataDictionaryManagementEntityFrameworkCoreModule
+2023-10-09 15:33:29.246 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.EntityFrameworkCore.NotificationManagementEntityFrameworkCoreModule
+2023-10-09 15:33:29.247 +08:00 [INF]     - Lion.AbpPro.FileManagement.EntityFrameworkCore.FileManagementEntityFrameworkCoreModule
+2023-10-09 15:33:29.247 +08:00 [INF]     - Lion.AbpPro.BookManagement.EntityFrameworkCore.BookManagementEntityFrameworkCoreModule
+2023-10-09 15:33:29.248 +08:00 [INF]     - WarehouseManagement.EntityFrameworkCore.WarehouseManagementEntityFrameworkCoreModule
+2023-10-09 15:33:29.248 +08:00 [INF]   - Volo.Abp.AspNetCore.Authentication.JwtBearer.AbpAspNetCoreAuthenticationJwtBearerModule
+2023-10-09 15:33:29.249 +08:00 [INF]   - Volo.Abp.AspNetCore.Serilog.AbpAspNetCoreSerilogModule
+2023-10-09 15:33:29.249 +08:00 [INF]   - Volo.Abp.Account.Web.AbpAccountWebModule
+2023-10-09 15:33:29.250 +08:00 [INF]     - Volo.Abp.Identity.AspNetCore.AbpIdentityAspNetCoreModule
+2023-10-09 15:33:29.251 +08:00 [INF]   - Volo.Abp.BackgroundJobs.Hangfire.AbpBackgroundJobsHangfireModule
+2023-10-09 15:33:29.251 +08:00 [INF]     - Volo.Abp.Hangfire.AbpHangfireModule
+2023-10-09 15:33:29.252 +08:00 [INF]   - Lion.AbpPro.AbpProApplicationModule
+2023-10-09 15:33:29.252 +08:00 [INF]     - Volo.Abp.Account.AbpAccountApplicationModule
+2023-10-09 15:33:29.253 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityApplicationModule
+2023-10-09 15:33:29.254 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationModule
+2023-10-09 15:33:29.255 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementApplicationModule
+2023-10-09 15:33:29.256 +08:00 [INF]     - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationModule
+2023-10-09 15:33:29.257 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementApplicationModule
+2023-10-09 15:33:29.258 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationModule
+2023-10-09 15:33:29.258 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationModule
+2023-10-09 15:33:29.259 +08:00 [INF]       - Volo.Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule
+2023-10-09 15:33:29.260 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementApplicationModule
+2023-10-09 15:33:29.261 +08:00 [INF]       - Volo.Abp.BlobStoring.Aliyun.AbpBlobStoringAliyunModule
+2023-10-09 15:33:29.263 +08:00 [INF]         - Volo.Abp.BlobStoring.AbpBlobStoringModule
+2023-10-09 15:33:29.264 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementApplicationModule
+2023-10-09 15:33:29.264 +08:00 [INF]     - WarehouseManagement.WarehouseManagementApplicationModule
+2023-10-09 15:33:29.265 +08:00 [INF]   - Lion.AbpPro.CAP.AbpProAbpCapModule
+2023-10-09 15:33:29.266 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.Theme.Basic.AbpAspNetCoreMvcUiBasicThemeModule
+2023-10-09 15:33:29.266 +08:00 [INF]   - Volo.Abp.Caching.StackExchangeRedis.AbpCachingStackExchangeRedisModule
+2023-10-09 15:33:29.767 +08:00 [INF] DB tables already exist. Exit install
+2023-10-09 15:33:29.801 +08:00 [INF] Starting Hangfire Server using job storage: 'Server: localhost@dwwms'
+2023-10-09 15:33:29.803 +08:00 [INF] Using the following options for SQL Server job storage:
+2023-10-09 15:33:29.804 +08:00 [INF]     Queue poll interval: 00:00:15.
+2023-10-09 15:33:29.806 +08:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2023-10-09 15:33:30.188 +08:00 [INF] Server laptop-1bo4k28d:33120:f225f7e3 successfully announced in 334.9099 ms
+2023-10-09 15:33:30.201 +08:00 [INF] Server laptop-1bo4k28d:33120:f225f7e3 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2023-10-09 15:33:30.236 +08:00 [INF] 1 servers were removed due to timeout
+2023-10-09 15:33:30.557 +08:00 [INF] Server laptop-1bo4k28d:33120:f225f7e3 all the dispatchers started
+2023-10-09 15:33:30.835 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: LAPTOP-1BO4K28D_15085cfed297455cb2eb592f783096f2
+2023-10-09 15:33:30.898 +08:00 [INF] Connected to Redis.
+2023-10-09 15:33:30.902 +08:00 [INF] Initialized all ABP modules.
+2023-10-09 15:33:31.010 +08:00 [INF] Now listening on: http://[::]:5000
+2023-10-09 15:33:31.014 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2023-10-09 15:33:31.014 +08:00 [INF] Hosting environment: Development
+2023-10-09 15:33:31.015 +08:00 [INF] Content root path: D:\Project\daer\host\aspnet-core\services\host\Lion.AbpPro.HttpApi.Host
+2023-10-09 16:09:03.824 +08:00 [INF] Starting default Dispatcher
+2023-10-09 16:09:03.923 +08:00 [INF] Starting the processing server.
+2023-10-09 16:09:03.926 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleEto.Deleted
+2023-10-09 16:09:03.927 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleNameChangedEto
+2023-10-09 16:09:03.928 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 MyApp.StockTask.Completed
+2023-10-09 16:09:03.928 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Lion.AbpPro.NotificationManagement.Notifications.DistributedEvents.CreatedNotificationDistributedEvent
+2023-10-09 16:09:03.949 +08:00 [INF] ### CAP started!
+2023-10-09 16:09:03.980 +08:00 [INF] Loaded ABP modules:
+2023-10-09 16:09:03.981 +08:00 [INF] - Lion.AbpPro.AbpProHttpApiHostModule
+2023-10-09 16:09:03.981 +08:00 [INF]   - Lion.AbpPro.AbpProHttpApiModule
+2023-10-09 16:09:03.982 +08:00 [INF]     - Lion.AbpPro.AbpProApplicationContractsModule
+2023-10-09 16:09:03.982 +08:00 [INF]       - Lion.AbpPro.AbpProDomainSharedModule
+2023-10-09 16:09:03.982 +08:00 [INF]         - Volo.Abp.AuditLogging.AbpAuditLoggingDomainSharedModule
+2023-10-09 16:09:03.983 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainSharedModule
+2023-10-09 16:09:03.983 +08:00 [INF]         - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainSharedModule
+2023-10-09 16:09:03.984 +08:00 [INF]           - Volo.Abp.Validation.AbpValidationModule
+2023-10-09 16:09:03.984 +08:00 [INF]             - Volo.Abp.Validation.AbpValidationAbstractionsModule
+2023-10-09 16:09:03.985 +08:00 [INF]             - Volo.Abp.Localization.AbpLocalizationModule
+2023-10-09 16:09:03.985 +08:00 [INF]               - Volo.Abp.VirtualFileSystem.AbpVirtualFileSystemModule
+2023-10-09 16:09:03.986 +08:00 [INF]               - Volo.Abp.Settings.AbpSettingsModule
+2023-10-09 16:09:03.986 +08:00 [INF]                 - Volo.Abp.Localization.AbpLocalizationAbstractionsModule
+2023-10-09 16:09:03.987 +08:00 [INF]                 - Volo.Abp.Security.AbpSecurityModule
+2023-10-09 16:09:03.987 +08:00 [INF]                 - Volo.Abp.MultiTenancy.AbpMultiTenancyModule
+2023-10-09 16:09:03.988 +08:00 [INF]                   - Volo.Abp.Data.AbpDataModule
+2023-10-09 16:09:03.988 +08:00 [INF]                     - Volo.Abp.ObjectExtending.AbpObjectExtendingModule
+2023-10-09 16:09:03.988 +08:00 [INF]                     - Volo.Abp.Uow.AbpUnitOfWorkModule
+2023-10-09 16:09:03.989 +08:00 [INF]                     - Volo.Abp.EventBus.Abstractions.AbpEventBusAbstractionsModule
+2023-10-09 16:09:03.990 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityDomainSharedModule
+2023-10-09 16:09:03.991 +08:00 [INF]           - Volo.Abp.Users.AbpUsersDomainSharedModule
+2023-10-09 16:09:03.991 +08:00 [INF]           - Volo.Abp.Features.AbpFeaturesModule
+2023-10-09 16:09:03.992 +08:00 [INF]             - Volo.Abp.Authorization.AbpAuthorizationAbstractionsModule
+2023-10-09 16:09:03.992 +08:00 [INF]         - Volo.Abp.IdentityServer.AbpIdentityServerDomainSharedModule
+2023-10-09 16:09:03.993 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainSharedModule
+2023-10-09 16:09:03.993 +08:00 [INF]         - Volo.Abp.SettingManagement.AbpSettingManagementDomainSharedModule
+2023-10-09 16:09:03.993 +08:00 [INF]         - Volo.Abp.TenantManagement.AbpTenantManagementDomainSharedModule
+2023-10-09 16:09:03.994 +08:00 [INF]         - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainSharedModule
+2023-10-09 16:09:03.995 +08:00 [INF]         - Lion.AbpPro.FileManagement.FileManagementDomainSharedModule
+2023-10-09 16:09:03.995 +08:00 [INF]         - Lion.AbpPro.BookManagement.BookManagementDomainSharedModule
+2023-10-09 16:09:03.995 +08:00 [INF]         - WarehouseManagement.WarehouseManagementDomainSharedModule
+2023-10-09 16:09:03.996 +08:00 [INF]       - Volo.Abp.Account.AbpAccountApplicationContractsModule
+2023-10-09 16:09:03.996 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityApplicationContractsModule
+2023-10-09 16:09:03.997 +08:00 [INF]           - Volo.Abp.Users.AbpUsersAbstractionModule
+2023-10-09 16:09:03.997 +08:00 [INF]             - Volo.Abp.EventBus.AbpEventBusModule
+2023-10-09 16:09:03.998 +08:00 [INF]               - Volo.Abp.Json.AbpJsonModule
+2023-10-09 16:09:03.998 +08:00 [INF]                 - Volo.Abp.Timing.AbpTimingModule
+2023-10-09 16:09:03.999 +08:00 [INF]               - Volo.Abp.Guids.AbpGuidsModule
+2023-10-09 16:09:03.999 +08:00 [INF]               - Volo.Abp.BackgroundWorkers.AbpBackgroundWorkersModule
+2023-10-09 16:09:04.000 +08:00 [INF]                 - Volo.Abp.Threading.AbpThreadingModule
+2023-10-09 16:09:04.000 +08:00 [INF]               - Volo.Abp.DistributedLocking.AbpDistributedLockingAbstractionsModule
+2023-10-09 16:09:04.001 +08:00 [INF]           - Volo.Abp.Authorization.AbpAuthorizationModule
+2023-10-09 16:09:04.001 +08:00 [INF]           - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationContractsModule
+2023-10-09 16:09:04.002 +08:00 [INF]             - Volo.Abp.Application.AbpDddApplicationContractsModule
+2023-10-09 16:09:04.002 +08:00 [INF]               - Volo.Abp.Auditing.AbpAuditingContractsModule
+2023-10-09 16:09:04.003 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationContractsModule
+2023-10-09 16:09:04.003 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementApplicationContractsModule
+2023-10-09 16:09:04.004 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementApplicationContractsModule
+2023-10-09 16:09:04.004 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationContractsModule
+2023-10-09 16:09:04.004 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementApplicationContractsModule
+2023-10-09 16:09:04.005 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementApplicationContractsModule
+2023-10-09 16:09:04.005 +08:00 [INF]       - WarehouseManagement.WarehouseManagementApplicationContractsModule
+2023-10-09 16:09:04.006 +08:00 [INF]     - Volo.Abp.Account.AbpAccountHttpApiModule
+2023-10-09 16:09:04.007 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityHttpApiModule
+2023-10-09 16:09:04.007 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcModule
+2023-10-09 16:09:04.007 +08:00 [INF]           - Volo.Abp.AspNetCore.AbpAspNetCoreModule
+2023-10-09 16:09:04.008 +08:00 [INF]             - Volo.Abp.Auditing.AbpAuditingModule
+2023-10-09 16:09:04.008 +08:00 [INF]             - Volo.Abp.Http.AbpHttpModule
+2023-10-09 16:09:04.009 +08:00 [INF]               - Volo.Abp.Http.AbpHttpAbstractionsModule
+2023-10-09 16:09:04.009 +08:00 [INF]               - Volo.Abp.Minify.AbpMinifyModule
+2023-10-09 16:09:04.010 +08:00 [INF]             - Volo.Abp.ExceptionHandling.AbpExceptionHandlingModule
+2023-10-09 16:09:04.011 +08:00 [INF]           - Volo.Abp.ApiVersioning.AbpApiVersioningAbstractionsModule
+2023-10-09 16:09:04.011 +08:00 [INF]           - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcContractsModule
+2023-10-09 16:09:04.012 +08:00 [INF]           - Volo.Abp.UI.Navigation.AbpUiNavigationModule
+2023-10-09 16:09:04.013 +08:00 [INF]             - Volo.Abp.UI.AbpUiModule
+2023-10-09 16:09:04.013 +08:00 [INF]           - Volo.Abp.GlobalFeatures.AbpGlobalFeaturesModule
+2023-10-09 16:09:04.014 +08:00 [INF]           - Volo.Abp.Application.AbpDddApplicationModule
+2023-10-09 16:09:04.014 +08:00 [INF]             - Volo.Abp.Domain.AbpDddDomainModule
+2023-10-09 16:09:04.015 +08:00 [INF]               - Volo.Abp.ObjectMapping.AbpObjectMappingModule
+2023-10-09 16:09:04.015 +08:00 [INF]               - Volo.Abp.Specifications.AbpSpecificationsModule
+2023-10-09 16:09:04.016 +08:00 [INF]     - Volo.Abp.PermissionManagement.HttpApi.AbpPermissionManagementHttpApiModule
+2023-10-09 16:09:04.016 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementHttpApiModule
+2023-10-09 16:09:04.017 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementHttpApiModule
+2023-10-09 16:09:04.017 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementHttpApiModule
+2023-10-09 16:09:04.018 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementHttpApiModule
+2023-10-09 16:09:04.018 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementHttpApiModule
+2023-10-09 16:09:04.019 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationContractsModule
+2023-10-09 16:09:04.019 +08:00 [INF]         - Lion.AbpPro.NotificationManagement.NotificationManagementDomainSharedModule
+2023-10-09 16:09:04.019 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementHttpApiModule
+2023-10-09 16:09:04.020 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementHttpApiModule
+2023-10-09 16:09:04.020 +08:00 [INF]     - WarehouseManagement.WarehouseManagementHttpApiModule
+2023-10-09 16:09:04.021 +08:00 [INF]   - Lion.AbpPro.Shared.Hosting.Microservices.SharedHostingMicroserviceModule
+2023-10-09 16:09:04.021 +08:00 [INF]     - Volo.Abp.Swashbuckle.AbpSwashbuckleModule
+2023-10-09 16:09:04.022 +08:00 [INF]     - Volo.Abp.Autofac.AbpAutofacModule
+2023-10-09 16:09:04.022 +08:00 [INF]       - Volo.Abp.Castle.AbpCastleCoreModule
+2023-10-09 16:09:04.023 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.MultiTenancy.AbpAspNetCoreMvcUiMultiTenancyModule
+2023-10-09 16:09:04.024 +08:00 [INF]     - Volo.Abp.AspNetCore.Mvc.UI.Theme.Shared.AbpAspNetCoreMvcUiThemeSharedModule
+2023-10-09 16:09:04.024 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Bootstrap.AbpAspNetCoreMvcUiBootstrapModule
+2023-10-09 16:09:04.025 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.AbpAspNetCoreMvcUiModule
+2023-10-09 16:09:04.025 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Packages.AbpAspNetCoreMvcUiPackagesModule
+2023-10-09 16:09:04.026 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingAbstractionsModule
+2023-10-09 16:09:04.026 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Widgets.AbpAspNetCoreMvcUiWidgetsModule
+2023-10-09 16:09:04.027 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingModule
+2023-10-09 16:09:04.027 +08:00 [INF]     - Volo.Abp.AspNetCore.MultiTenancy.AbpAspNetCoreMultiTenancyModule
+2023-10-09 16:09:04.028 +08:00 [INF]   - Lion.AbpPro.EntityFrameworkCore.AbpProEntityFrameworkCoreModule
+2023-10-09 16:09:04.028 +08:00 [INF]     - Lion.AbpPro.AbpProDomainModule
+2023-10-09 16:09:04.029 +08:00 [INF]       - Volo.Abp.AuditLogging.AbpAuditLoggingDomainModule
+2023-10-09 16:09:04.029 +08:00 [INF]       - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainModule
+2023-10-09 16:09:04.030 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsModule
+2023-10-09 16:09:04.030 +08:00 [INF]           - Volo.Abp.BackgroundJobs.AbpBackgroundJobsAbstractionsModule
+2023-10-09 16:09:04.031 +08:00 [INF]         - Volo.Abp.AutoMapper.AbpAutoMapperModule
+2023-10-09 16:09:04.031 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainModule
+2023-10-09 16:09:04.032 +08:00 [INF]         - Volo.Abp.Caching.AbpCachingModule
+2023-10-09 16:09:04.032 +08:00 [INF]           - Volo.Abp.Serialization.AbpSerializationModule
+2023-10-09 16:09:04.032 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityDomainModule
+2023-10-09 16:09:04.033 +08:00 [INF]         - Volo.Abp.Users.AbpUsersDomainModule
+2023-10-09 16:09:04.033 +08:00 [INF]       - Volo.Abp.PermissionManagement.Identity.AbpPermissionManagementDomainIdentityModule
+2023-10-09 16:09:04.034 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainModule
+2023-10-09 16:09:04.034 +08:00 [INF]       - Volo.Abp.IdentityServer.AbpIdentityServerDomainModule
+2023-10-09 16:09:04.035 +08:00 [INF]       - Volo.Abp.PermissionManagement.IdentityServer.AbpPermissionManagementDomainIdentityServerModule
+2023-10-09 16:09:04.035 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementDomainModule
+2023-10-09 16:09:04.036 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementDomainModule
+2023-10-09 16:09:04.036 +08:00 [INF]       - Volo.Abp.Emailing.AbpEmailingModule
+2023-10-09 16:09:04.037 +08:00 [INF]         - Volo.Abp.TextTemplating.AbpTextTemplatingModule
+2023-10-09 16:09:04.037 +08:00 [INF]           - Volo.Abp.TextTemplating.Scriban.AbpTextTemplatingScribanModule
+2023-10-09 16:09:04.038 +08:00 [INF]             - Volo.Abp.TextTemplating.AbpTextTemplatingCoreModule
+2023-10-09 16:09:04.038 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainModule
+2023-10-09 16:09:04.039 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementDomainModule
+2023-10-09 16:09:04.039 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementDomainModule
+2023-10-09 16:09:04.040 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementDomainModule
+2023-10-09 16:09:04.041 +08:00 [INF]       - WarehouseManagement.WarehouseManagementDomainModule
+2023-10-09 16:09:04.041 +08:00 [INF]     - Volo.Abp.Identity.EntityFrameworkCore.AbpIdentityEntityFrameworkCoreModule
+2023-10-09 16:09:04.042 +08:00 [INF]       - Volo.Abp.Users.EntityFrameworkCore.AbpUsersEntityFrameworkCoreModule
+2023-10-09 16:09:04.042 +08:00 [INF]         - Volo.Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule
+2023-10-09 16:09:04.043 +08:00 [INF]     - Volo.Abp.IdentityServer.EntityFrameworkCore.AbpIdentityServerEntityFrameworkCoreModule
+2023-10-09 16:09:04.043 +08:00 [INF]     - Volo.Abp.PermissionManagement.EntityFrameworkCore.AbpPermissionManagementEntityFrameworkCoreModule
+2023-10-09 16:09:04.044 +08:00 [INF]     - Volo.Abp.SettingManagement.EntityFrameworkCore.AbpSettingManagementEntityFrameworkCoreModule
+2023-10-09 16:09:04.044 +08:00 [INF]     - Volo.Abp.EntityFrameworkCore.MySQL.AbpEntityFrameworkCoreMySQLModule
+2023-10-09 16:09:04.045 +08:00 [INF]     - Volo.Abp.BackgroundJobs.EntityFrameworkCore.AbpBackgroundJobsEntityFrameworkCoreModule
+2023-10-09 16:09:04.045 +08:00 [INF]     - Volo.Abp.AuditLogging.EntityFrameworkCore.AbpAuditLoggingEntityFrameworkCoreModule
+2023-10-09 16:09:04.045 +08:00 [INF]     - Volo.Abp.TenantManagement.EntityFrameworkCore.AbpTenantManagementEntityFrameworkCoreModule
+2023-10-09 16:09:04.046 +08:00 [INF]     - Volo.Abp.FeatureManagement.EntityFrameworkCore.AbpFeatureManagementEntityFrameworkCoreModule
+2023-10-09 16:09:04.046 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.EntityFrameworkCore.DataDictionaryManagementEntityFrameworkCoreModule
+2023-10-09 16:09:04.047 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.EntityFrameworkCore.NotificationManagementEntityFrameworkCoreModule
+2023-10-09 16:09:04.047 +08:00 [INF]     - Lion.AbpPro.FileManagement.EntityFrameworkCore.FileManagementEntityFrameworkCoreModule
+2023-10-09 16:09:04.048 +08:00 [INF]     - Lion.AbpPro.BookManagement.EntityFrameworkCore.BookManagementEntityFrameworkCoreModule
+2023-10-09 16:09:04.048 +08:00 [INF]     - WarehouseManagement.EntityFrameworkCore.WarehouseManagementEntityFrameworkCoreModule
+2023-10-09 16:09:04.049 +08:00 [INF]   - Volo.Abp.AspNetCore.Authentication.JwtBearer.AbpAspNetCoreAuthenticationJwtBearerModule
+2023-10-09 16:09:04.049 +08:00 [INF]   - Volo.Abp.AspNetCore.Serilog.AbpAspNetCoreSerilogModule
+2023-10-09 16:09:04.050 +08:00 [INF]   - Volo.Abp.Account.Web.AbpAccountWebModule
+2023-10-09 16:09:04.050 +08:00 [INF]     - Volo.Abp.Identity.AspNetCore.AbpIdentityAspNetCoreModule
+2023-10-09 16:09:04.051 +08:00 [INF]   - Volo.Abp.BackgroundJobs.Hangfire.AbpBackgroundJobsHangfireModule
+2023-10-09 16:09:04.051 +08:00 [INF]     - Volo.Abp.Hangfire.AbpHangfireModule
+2023-10-09 16:09:04.052 +08:00 [INF]   - Lion.AbpPro.AbpProApplicationModule
+2023-10-09 16:09:04.052 +08:00 [INF]     - Volo.Abp.Account.AbpAccountApplicationModule
+2023-10-09 16:09:04.053 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityApplicationModule
+2023-10-09 16:09:04.053 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationModule
+2023-10-09 16:09:04.054 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementApplicationModule
+2023-10-09 16:09:04.054 +08:00 [INF]     - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationModule
+2023-10-09 16:09:04.055 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementApplicationModule
+2023-10-09 16:09:04.055 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationModule
+2023-10-09 16:09:04.056 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationModule
+2023-10-09 16:09:04.056 +08:00 [INF]       - Volo.Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule
+2023-10-09 16:09:04.057 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementApplicationModule
+2023-10-09 16:09:04.057 +08:00 [INF]       - Volo.Abp.BlobStoring.Aliyun.AbpBlobStoringAliyunModule
+2023-10-09 16:09:04.058 +08:00 [INF]         - Volo.Abp.BlobStoring.AbpBlobStoringModule
+2023-10-09 16:09:04.058 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementApplicationModule
+2023-10-09 16:09:04.059 +08:00 [INF]     - WarehouseManagement.WarehouseManagementApplicationModule
+2023-10-09 16:09:04.059 +08:00 [INF]   - Lion.AbpPro.CAP.AbpProAbpCapModule
+2023-10-09 16:09:04.060 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.Theme.Basic.AbpAspNetCoreMvcUiBasicThemeModule
+2023-10-09 16:09:04.060 +08:00 [INF]   - Volo.Abp.Caching.StackExchangeRedis.AbpCachingStackExchangeRedisModule
+2023-10-09 16:09:04.371 +08:00 [INF] DB tables already exist. Exit install
+2023-10-09 16:09:04.398 +08:00 [INF] Starting Hangfire Server using job storage: 'Server: localhost@dwwms'
+2023-10-09 16:09:04.401 +08:00 [INF] Using the following options for SQL Server job storage:
+2023-10-09 16:09:04.402 +08:00 [INF]     Queue poll interval: 00:00:15.
+2023-10-09 16:09:04.403 +08:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2023-10-09 16:09:04.620 +08:00 [INF] Server laptop-1bo4k28d:32716:3cb3c5b5 successfully announced in 186.6102 ms
+2023-10-09 16:09:04.627 +08:00 [INF] Server laptop-1bo4k28d:32716:3cb3c5b5 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2023-10-09 16:09:04.749 +08:00 [INF] Server laptop-1bo4k28d:32716:3cb3c5b5 all the dispatchers started
+2023-10-09 16:09:04.905 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: LAPTOP-1BO4K28D_fd4c18d035bb467ba66f4dc8341b89f2
+2023-10-09 16:09:04.961 +08:00 [INF] Initialized all ABP modules.
+2023-10-09 16:09:04.962 +08:00 [INF] Connected to Redis.
+2023-10-09 16:09:05.036 +08:00 [INF] Now listening on: http://[::]:5000
+2023-10-09 16:09:05.040 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2023-10-09 16:09:05.041 +08:00 [INF] Hosting environment: Development
+2023-10-09 16:09:05.041 +08:00 [INF] Content root path: D:\Project\daer\host\aspnet-core\services\host\Lion.AbpPro.HttpApi.Host
+2023-10-09 16:14:04.673 +08:00 [INF] 1 servers were removed due to timeout
+2023-10-09 16:22:47.889 +08:00 [INF] Starting default Dispatcher
+2023-10-09 16:22:47.955 +08:00 [INF] Starting the processing server.
+2023-10-09 16:22:47.957 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleEto.Deleted
+2023-10-09 16:22:47.958 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleNameChangedEto
+2023-10-09 16:22:47.958 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 MyApp.StockTask.Completed
+2023-10-09 16:22:47.959 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Lion.AbpPro.NotificationManagement.Notifications.DistributedEvents.CreatedNotificationDistributedEvent
+2023-10-09 16:22:47.979 +08:00 [INF] ### CAP started!
+2023-10-09 16:22:48.009 +08:00 [INF] Loaded ABP modules:
+2023-10-09 16:22:48.010 +08:00 [INF] - Lion.AbpPro.AbpProHttpApiHostModule
+2023-10-09 16:22:48.011 +08:00 [INF]   - Lion.AbpPro.AbpProHttpApiModule
+2023-10-09 16:22:48.011 +08:00 [INF]     - Lion.AbpPro.AbpProApplicationContractsModule
+2023-10-09 16:22:48.012 +08:00 [INF]       - Lion.AbpPro.AbpProDomainSharedModule
+2023-10-09 16:22:48.013 +08:00 [INF]         - Volo.Abp.AuditLogging.AbpAuditLoggingDomainSharedModule
+2023-10-09 16:22:48.013 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainSharedModule
+2023-10-09 16:22:48.014 +08:00 [INF]         - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainSharedModule
+2023-10-09 16:22:48.014 +08:00 [INF]           - Volo.Abp.Validation.AbpValidationModule
+2023-10-09 16:22:48.015 +08:00 [INF]             - Volo.Abp.Validation.AbpValidationAbstractionsModule
+2023-10-09 16:22:48.015 +08:00 [INF]             - Volo.Abp.Localization.AbpLocalizationModule
+2023-10-09 16:22:48.015 +08:00 [INF]               - Volo.Abp.VirtualFileSystem.AbpVirtualFileSystemModule
+2023-10-09 16:22:48.016 +08:00 [INF]               - Volo.Abp.Settings.AbpSettingsModule
+2023-10-09 16:22:48.016 +08:00 [INF]                 - Volo.Abp.Localization.AbpLocalizationAbstractionsModule
+2023-10-09 16:22:48.017 +08:00 [INF]                 - Volo.Abp.Security.AbpSecurityModule
+2023-10-09 16:22:48.017 +08:00 [INF]                 - Volo.Abp.MultiTenancy.AbpMultiTenancyModule
+2023-10-09 16:22:48.018 +08:00 [INF]                   - Volo.Abp.Data.AbpDataModule
+2023-10-09 16:22:48.018 +08:00 [INF]                     - Volo.Abp.ObjectExtending.AbpObjectExtendingModule
+2023-10-09 16:22:48.019 +08:00 [INF]                     - Volo.Abp.Uow.AbpUnitOfWorkModule
+2023-10-09 16:22:48.019 +08:00 [INF]                     - Volo.Abp.EventBus.Abstractions.AbpEventBusAbstractionsModule
+2023-10-09 16:22:48.020 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityDomainSharedModule
+2023-10-09 16:22:48.020 +08:00 [INF]           - Volo.Abp.Users.AbpUsersDomainSharedModule
+2023-10-09 16:22:48.020 +08:00 [INF]           - Volo.Abp.Features.AbpFeaturesModule
+2023-10-09 16:22:48.021 +08:00 [INF]             - Volo.Abp.Authorization.AbpAuthorizationAbstractionsModule
+2023-10-09 16:22:48.021 +08:00 [INF]         - Volo.Abp.IdentityServer.AbpIdentityServerDomainSharedModule
+2023-10-09 16:22:48.022 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainSharedModule
+2023-10-09 16:22:48.022 +08:00 [INF]         - Volo.Abp.SettingManagement.AbpSettingManagementDomainSharedModule
+2023-10-09 16:22:48.023 +08:00 [INF]         - Volo.Abp.TenantManagement.AbpTenantManagementDomainSharedModule
+2023-10-09 16:22:48.023 +08:00 [INF]         - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainSharedModule
+2023-10-09 16:22:48.024 +08:00 [INF]         - Lion.AbpPro.FileManagement.FileManagementDomainSharedModule
+2023-10-09 16:22:48.024 +08:00 [INF]         - Lion.AbpPro.BookManagement.BookManagementDomainSharedModule
+2023-10-09 16:22:48.025 +08:00 [INF]         - WarehouseManagement.WarehouseManagementDomainSharedModule
+2023-10-09 16:22:48.025 +08:00 [INF]       - Volo.Abp.Account.AbpAccountApplicationContractsModule
+2023-10-09 16:22:48.026 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityApplicationContractsModule
+2023-10-09 16:22:48.026 +08:00 [INF]           - Volo.Abp.Users.AbpUsersAbstractionModule
+2023-10-09 16:22:48.026 +08:00 [INF]             - Volo.Abp.EventBus.AbpEventBusModule
+2023-10-09 16:22:48.027 +08:00 [INF]               - Volo.Abp.Json.AbpJsonModule
+2023-10-09 16:22:48.027 +08:00 [INF]                 - Volo.Abp.Timing.AbpTimingModule
+2023-10-09 16:22:48.028 +08:00 [INF]               - Volo.Abp.Guids.AbpGuidsModule
+2023-10-09 16:22:48.028 +08:00 [INF]               - Volo.Abp.BackgroundWorkers.AbpBackgroundWorkersModule
+2023-10-09 16:22:48.029 +08:00 [INF]                 - Volo.Abp.Threading.AbpThreadingModule
+2023-10-09 16:22:48.029 +08:00 [INF]               - Volo.Abp.DistributedLocking.AbpDistributedLockingAbstractionsModule
+2023-10-09 16:22:48.030 +08:00 [INF]           - Volo.Abp.Authorization.AbpAuthorizationModule
+2023-10-09 16:22:48.030 +08:00 [INF]           - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationContractsModule
+2023-10-09 16:22:48.030 +08:00 [INF]             - Volo.Abp.Application.AbpDddApplicationContractsModule
+2023-10-09 16:22:48.031 +08:00 [INF]               - Volo.Abp.Auditing.AbpAuditingContractsModule
+2023-10-09 16:22:48.031 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationContractsModule
+2023-10-09 16:22:48.032 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementApplicationContractsModule
+2023-10-09 16:22:48.032 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementApplicationContractsModule
+2023-10-09 16:22:48.033 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationContractsModule
+2023-10-09 16:22:48.033 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementApplicationContractsModule
+2023-10-09 16:22:48.034 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementApplicationContractsModule
+2023-10-09 16:22:48.034 +08:00 [INF]       - WarehouseManagement.WarehouseManagementApplicationContractsModule
+2023-10-09 16:22:48.034 +08:00 [INF]     - Volo.Abp.Account.AbpAccountHttpApiModule
+2023-10-09 16:22:48.035 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityHttpApiModule
+2023-10-09 16:22:48.035 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcModule
+2023-10-09 16:22:48.036 +08:00 [INF]           - Volo.Abp.AspNetCore.AbpAspNetCoreModule
+2023-10-09 16:22:48.036 +08:00 [INF]             - Volo.Abp.Auditing.AbpAuditingModule
+2023-10-09 16:22:48.037 +08:00 [INF]             - Volo.Abp.Http.AbpHttpModule
+2023-10-09 16:22:48.037 +08:00 [INF]               - Volo.Abp.Http.AbpHttpAbstractionsModule
+2023-10-09 16:22:48.038 +08:00 [INF]               - Volo.Abp.Minify.AbpMinifyModule
+2023-10-09 16:22:48.038 +08:00 [INF]             - Volo.Abp.ExceptionHandling.AbpExceptionHandlingModule
+2023-10-09 16:22:48.038 +08:00 [INF]           - Volo.Abp.ApiVersioning.AbpApiVersioningAbstractionsModule
+2023-10-09 16:22:48.039 +08:00 [INF]           - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcContractsModule
+2023-10-09 16:22:48.039 +08:00 [INF]           - Volo.Abp.UI.Navigation.AbpUiNavigationModule
+2023-10-09 16:22:48.040 +08:00 [INF]             - Volo.Abp.UI.AbpUiModule
+2023-10-09 16:22:48.040 +08:00 [INF]           - Volo.Abp.GlobalFeatures.AbpGlobalFeaturesModule
+2023-10-09 16:22:48.041 +08:00 [INF]           - Volo.Abp.Application.AbpDddApplicationModule
+2023-10-09 16:22:48.041 +08:00 [INF]             - Volo.Abp.Domain.AbpDddDomainModule
+2023-10-09 16:22:48.042 +08:00 [INF]               - Volo.Abp.ObjectMapping.AbpObjectMappingModule
+2023-10-09 16:22:48.042 +08:00 [INF]               - Volo.Abp.Specifications.AbpSpecificationsModule
+2023-10-09 16:22:48.043 +08:00 [INF]     - Volo.Abp.PermissionManagement.HttpApi.AbpPermissionManagementHttpApiModule
+2023-10-09 16:22:48.043 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementHttpApiModule
+2023-10-09 16:22:48.044 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementHttpApiModule
+2023-10-09 16:22:48.044 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementHttpApiModule
+2023-10-09 16:22:48.044 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementHttpApiModule
+2023-10-09 16:22:48.045 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementHttpApiModule
+2023-10-09 16:22:48.045 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationContractsModule
+2023-10-09 16:22:48.046 +08:00 [INF]         - Lion.AbpPro.NotificationManagement.NotificationManagementDomainSharedModule
+2023-10-09 16:22:48.046 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementHttpApiModule
+2023-10-09 16:22:48.047 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementHttpApiModule
+2023-10-09 16:22:48.047 +08:00 [INF]     - WarehouseManagement.WarehouseManagementHttpApiModule
+2023-10-09 16:22:48.048 +08:00 [INF]   - Lion.AbpPro.Shared.Hosting.Microservices.SharedHostingMicroserviceModule
+2023-10-09 16:22:48.048 +08:00 [INF]     - Volo.Abp.Swashbuckle.AbpSwashbuckleModule
+2023-10-09 16:22:48.048 +08:00 [INF]     - Volo.Abp.Autofac.AbpAutofacModule
+2023-10-09 16:22:48.049 +08:00 [INF]       - Volo.Abp.Castle.AbpCastleCoreModule
+2023-10-09 16:22:48.049 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.MultiTenancy.AbpAspNetCoreMvcUiMultiTenancyModule
+2023-10-09 16:22:48.050 +08:00 [INF]     - Volo.Abp.AspNetCore.Mvc.UI.Theme.Shared.AbpAspNetCoreMvcUiThemeSharedModule
+2023-10-09 16:22:48.050 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Bootstrap.AbpAspNetCoreMvcUiBootstrapModule
+2023-10-09 16:22:48.051 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.AbpAspNetCoreMvcUiModule
+2023-10-09 16:22:48.051 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Packages.AbpAspNetCoreMvcUiPackagesModule
+2023-10-09 16:22:48.051 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingAbstractionsModule
+2023-10-09 16:22:48.052 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Widgets.AbpAspNetCoreMvcUiWidgetsModule
+2023-10-09 16:22:48.052 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingModule
+2023-10-09 16:22:48.053 +08:00 [INF]     - Volo.Abp.AspNetCore.MultiTenancy.AbpAspNetCoreMultiTenancyModule
+2023-10-09 16:22:48.053 +08:00 [INF]   - Lion.AbpPro.EntityFrameworkCore.AbpProEntityFrameworkCoreModule
+2023-10-09 16:22:48.054 +08:00 [INF]     - Lion.AbpPro.AbpProDomainModule
+2023-10-09 16:22:48.054 +08:00 [INF]       - Volo.Abp.AuditLogging.AbpAuditLoggingDomainModule
+2023-10-09 16:22:48.054 +08:00 [INF]       - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainModule
+2023-10-09 16:22:48.055 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsModule
+2023-10-09 16:22:48.055 +08:00 [INF]           - Volo.Abp.BackgroundJobs.AbpBackgroundJobsAbstractionsModule
+2023-10-09 16:22:48.056 +08:00 [INF]         - Volo.Abp.AutoMapper.AbpAutoMapperModule
+2023-10-09 16:22:48.056 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainModule
+2023-10-09 16:22:48.057 +08:00 [INF]         - Volo.Abp.Caching.AbpCachingModule
+2023-10-09 16:22:48.058 +08:00 [INF]           - Volo.Abp.Serialization.AbpSerializationModule
+2023-10-09 16:22:48.058 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityDomainModule
+2023-10-09 16:22:48.059 +08:00 [INF]         - Volo.Abp.Users.AbpUsersDomainModule
+2023-10-09 16:22:48.059 +08:00 [INF]       - Volo.Abp.PermissionManagement.Identity.AbpPermissionManagementDomainIdentityModule
+2023-10-09 16:22:48.059 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainModule
+2023-10-09 16:22:48.060 +08:00 [INF]       - Volo.Abp.IdentityServer.AbpIdentityServerDomainModule
+2023-10-09 16:22:48.060 +08:00 [INF]       - Volo.Abp.PermissionManagement.IdentityServer.AbpPermissionManagementDomainIdentityServerModule
+2023-10-09 16:22:48.061 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementDomainModule
+2023-10-09 16:22:48.061 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementDomainModule
+2023-10-09 16:22:48.062 +08:00 [INF]       - Volo.Abp.Emailing.AbpEmailingModule
+2023-10-09 16:22:48.062 +08:00 [INF]         - Volo.Abp.TextTemplating.AbpTextTemplatingModule
+2023-10-09 16:22:48.062 +08:00 [INF]           - Volo.Abp.TextTemplating.Scriban.AbpTextTemplatingScribanModule
+2023-10-09 16:22:48.063 +08:00 [INF]             - Volo.Abp.TextTemplating.AbpTextTemplatingCoreModule
+2023-10-09 16:22:48.063 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainModule
+2023-10-09 16:22:48.064 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementDomainModule
+2023-10-09 16:22:48.064 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementDomainModule
+2023-10-09 16:22:48.065 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementDomainModule
+2023-10-09 16:22:48.065 +08:00 [INF]       - WarehouseManagement.WarehouseManagementDomainModule
+2023-10-09 16:22:48.066 +08:00 [INF]     - Volo.Abp.Identity.EntityFrameworkCore.AbpIdentityEntityFrameworkCoreModule
+2023-10-09 16:22:48.066 +08:00 [INF]       - Volo.Abp.Users.EntityFrameworkCore.AbpUsersEntityFrameworkCoreModule
+2023-10-09 16:22:48.066 +08:00 [INF]         - Volo.Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule
+2023-10-09 16:22:48.067 +08:00 [INF]     - Volo.Abp.IdentityServer.EntityFrameworkCore.AbpIdentityServerEntityFrameworkCoreModule
+2023-10-09 16:22:48.067 +08:00 [INF]     - Volo.Abp.PermissionManagement.EntityFrameworkCore.AbpPermissionManagementEntityFrameworkCoreModule
+2023-10-09 16:22:48.068 +08:00 [INF]     - Volo.Abp.SettingManagement.EntityFrameworkCore.AbpSettingManagementEntityFrameworkCoreModule
+2023-10-09 16:22:48.068 +08:00 [INF]     - Volo.Abp.EntityFrameworkCore.MySQL.AbpEntityFrameworkCoreMySQLModule
+2023-10-09 16:22:48.069 +08:00 [INF]     - Volo.Abp.BackgroundJobs.EntityFrameworkCore.AbpBackgroundJobsEntityFrameworkCoreModule
+2023-10-09 16:22:48.069 +08:00 [INF]     - Volo.Abp.AuditLogging.EntityFrameworkCore.AbpAuditLoggingEntityFrameworkCoreModule
+2023-10-09 16:22:48.069 +08:00 [INF]     - Volo.Abp.TenantManagement.EntityFrameworkCore.AbpTenantManagementEntityFrameworkCoreModule
+2023-10-09 16:22:48.070 +08:00 [INF]     - Volo.Abp.FeatureManagement.EntityFrameworkCore.AbpFeatureManagementEntityFrameworkCoreModule
+2023-10-09 16:22:48.070 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.EntityFrameworkCore.DataDictionaryManagementEntityFrameworkCoreModule
+2023-10-09 16:22:48.071 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.EntityFrameworkCore.NotificationManagementEntityFrameworkCoreModule
+2023-10-09 16:22:48.071 +08:00 [INF]     - Lion.AbpPro.FileManagement.EntityFrameworkCore.FileManagementEntityFrameworkCoreModule
+2023-10-09 16:22:48.072 +08:00 [INF]     - Lion.AbpPro.BookManagement.EntityFrameworkCore.BookManagementEntityFrameworkCoreModule
+2023-10-09 16:22:48.072 +08:00 [INF]     - WarehouseManagement.EntityFrameworkCore.WarehouseManagementEntityFrameworkCoreModule
+2023-10-09 16:22:48.073 +08:00 [INF]   - Volo.Abp.AspNetCore.Authentication.JwtBearer.AbpAspNetCoreAuthenticationJwtBearerModule
+2023-10-09 16:22:48.073 +08:00 [INF]   - Volo.Abp.AspNetCore.Serilog.AbpAspNetCoreSerilogModule
+2023-10-09 16:22:48.074 +08:00 [INF]   - Volo.Abp.Account.Web.AbpAccountWebModule
+2023-10-09 16:22:48.074 +08:00 [INF]     - Volo.Abp.Identity.AspNetCore.AbpIdentityAspNetCoreModule
+2023-10-09 16:22:48.075 +08:00 [INF]   - Volo.Abp.BackgroundJobs.Hangfire.AbpBackgroundJobsHangfireModule
+2023-10-09 16:22:48.075 +08:00 [INF]     - Volo.Abp.Hangfire.AbpHangfireModule
+2023-10-09 16:22:48.075 +08:00 [INF]   - Lion.AbpPro.AbpProApplicationModule
+2023-10-09 16:22:48.076 +08:00 [INF]     - Volo.Abp.Account.AbpAccountApplicationModule
+2023-10-09 16:22:48.076 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityApplicationModule
+2023-10-09 16:22:48.077 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationModule
+2023-10-09 16:22:48.077 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementApplicationModule
+2023-10-09 16:22:48.078 +08:00 [INF]     - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationModule
+2023-10-09 16:22:48.078 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementApplicationModule
+2023-10-09 16:22:48.079 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationModule
+2023-10-09 16:22:48.079 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationModule
+2023-10-09 16:22:48.080 +08:00 [INF]       - Volo.Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule
+2023-10-09 16:22:48.080 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementApplicationModule
+2023-10-09 16:22:48.080 +08:00 [INF]       - Volo.Abp.BlobStoring.Aliyun.AbpBlobStoringAliyunModule
+2023-10-09 16:22:48.081 +08:00 [INF]         - Volo.Abp.BlobStoring.AbpBlobStoringModule
+2023-10-09 16:22:48.081 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementApplicationModule
+2023-10-09 16:22:48.082 +08:00 [INF]     - WarehouseManagement.WarehouseManagementApplicationModule
+2023-10-09 16:22:48.082 +08:00 [INF]   - Lion.AbpPro.CAP.AbpProAbpCapModule
+2023-10-09 16:22:48.083 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.Theme.Basic.AbpAspNetCoreMvcUiBasicThemeModule
+2023-10-09 16:22:48.083 +08:00 [INF]   - Volo.Abp.Caching.StackExchangeRedis.AbpCachingStackExchangeRedisModule
+2023-10-09 16:22:48.394 +08:00 [INF] DB tables already exist. Exit install
+2023-10-09 16:22:48.418 +08:00 [INF] Starting Hangfire Server using job storage: 'Server: localhost@dwwms'
+2023-10-09 16:22:48.420 +08:00 [INF] Using the following options for SQL Server job storage:
+2023-10-09 16:22:48.421 +08:00 [INF]     Queue poll interval: 00:00:15.
+2023-10-09 16:22:48.422 +08:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2023-10-09 16:22:48.625 +08:00 [INF] Server laptop-1bo4k28d:26456:077e8466 successfully announced in 176.3274 ms
+2023-10-09 16:22:48.631 +08:00 [INF] Server laptop-1bo4k28d:26456:077e8466 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2023-10-09 16:22:48.737 +08:00 [INF] Server laptop-1bo4k28d:26456:077e8466 all the dispatchers started
+2023-10-09 16:22:48.887 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: LAPTOP-1BO4K28D_896a03efad294ceea2d057b9b120d0f7
+2023-10-09 16:22:48.930 +08:00 [INF] Connected to Redis.
+2023-10-09 16:22:48.936 +08:00 [INF] Initialized all ABP modules.
+2023-10-09 16:22:49.004 +08:00 [INF] Now listening on: http://[::]:5000
+2023-10-09 16:22:49.009 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2023-10-09 16:22:49.009 +08:00 [INF] Hosting environment: Development
+2023-10-09 16:22:49.010 +08:00 [INF] Content root path: D:\Project\daer\host\aspnet-core\services\host\Lion.AbpPro.HttpApi.Host
+2023-10-09 16:27:48.681 +08:00 [INF] 1 servers were removed due to timeout
+2023-10-09 16:29:03.091 +08:00 [INF] Starting default Dispatcher
+2023-10-09 16:29:03.162 +08:00 [INF] Starting the processing server.
+2023-10-09 16:29:03.164 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleEto.Deleted
+2023-10-09 16:29:03.164 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleNameChangedEto
+2023-10-09 16:29:03.165 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 MyApp.StockTask.Completed
+2023-10-09 16:29:03.165 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Lion.AbpPro.NotificationManagement.Notifications.DistributedEvents.CreatedNotificationDistributedEvent
+2023-10-09 16:29:03.187 +08:00 [INF] ### CAP started!
+2023-10-09 16:29:03.220 +08:00 [INF] Loaded ABP modules:
+2023-10-09 16:29:03.221 +08:00 [INF] - Lion.AbpPro.AbpProHttpApiHostModule
+2023-10-09 16:29:03.222 +08:00 [INF]   - Lion.AbpPro.AbpProHttpApiModule
+2023-10-09 16:29:03.222 +08:00 [INF]     - Lion.AbpPro.AbpProApplicationContractsModule
+2023-10-09 16:29:03.223 +08:00 [INF]       - Lion.AbpPro.AbpProDomainSharedModule
+2023-10-09 16:29:03.223 +08:00 [INF]         - Volo.Abp.AuditLogging.AbpAuditLoggingDomainSharedModule
+2023-10-09 16:29:03.224 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainSharedModule
+2023-10-09 16:29:03.224 +08:00 [INF]         - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainSharedModule
+2023-10-09 16:29:03.225 +08:00 [INF]           - Volo.Abp.Validation.AbpValidationModule
+2023-10-09 16:29:03.225 +08:00 [INF]             - Volo.Abp.Validation.AbpValidationAbstractionsModule
+2023-10-09 16:29:03.226 +08:00 [INF]             - Volo.Abp.Localization.AbpLocalizationModule
+2023-10-09 16:29:03.226 +08:00 [INF]               - Volo.Abp.VirtualFileSystem.AbpVirtualFileSystemModule
+2023-10-09 16:29:03.227 +08:00 [INF]               - Volo.Abp.Settings.AbpSettingsModule
+2023-10-09 16:29:03.227 +08:00 [INF]                 - Volo.Abp.Localization.AbpLocalizationAbstractionsModule
+2023-10-09 16:29:03.228 +08:00 [INF]                 - Volo.Abp.Security.AbpSecurityModule
+2023-10-09 16:29:03.228 +08:00 [INF]                 - Volo.Abp.MultiTenancy.AbpMultiTenancyModule
+2023-10-09 16:29:03.229 +08:00 [INF]                   - Volo.Abp.Data.AbpDataModule
+2023-10-09 16:29:03.229 +08:00 [INF]                     - Volo.Abp.ObjectExtending.AbpObjectExtendingModule
+2023-10-09 16:29:03.229 +08:00 [INF]                     - Volo.Abp.Uow.AbpUnitOfWorkModule
+2023-10-09 16:29:03.230 +08:00 [INF]                     - Volo.Abp.EventBus.Abstractions.AbpEventBusAbstractionsModule
+2023-10-09 16:29:03.230 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityDomainSharedModule
+2023-10-09 16:29:03.231 +08:00 [INF]           - Volo.Abp.Users.AbpUsersDomainSharedModule
+2023-10-09 16:29:03.231 +08:00 [INF]           - Volo.Abp.Features.AbpFeaturesModule
+2023-10-09 16:29:03.232 +08:00 [INF]             - Volo.Abp.Authorization.AbpAuthorizationAbstractionsModule
+2023-10-09 16:29:03.232 +08:00 [INF]         - Volo.Abp.IdentityServer.AbpIdentityServerDomainSharedModule
+2023-10-09 16:29:03.232 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainSharedModule
+2023-10-09 16:29:03.233 +08:00 [INF]         - Volo.Abp.SettingManagement.AbpSettingManagementDomainSharedModule
+2023-10-09 16:29:03.234 +08:00 [INF]         - Volo.Abp.TenantManagement.AbpTenantManagementDomainSharedModule
+2023-10-09 16:29:03.234 +08:00 [INF]         - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainSharedModule
+2023-10-09 16:29:03.235 +08:00 [INF]         - Lion.AbpPro.FileManagement.FileManagementDomainSharedModule
+2023-10-09 16:29:03.235 +08:00 [INF]         - Lion.AbpPro.BookManagement.BookManagementDomainSharedModule
+2023-10-09 16:29:03.236 +08:00 [INF]         - WarehouseManagement.WarehouseManagementDomainSharedModule
+2023-10-09 16:29:03.236 +08:00 [INF]       - Volo.Abp.Account.AbpAccountApplicationContractsModule
+2023-10-09 16:29:03.237 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityApplicationContractsModule
+2023-10-09 16:29:03.237 +08:00 [INF]           - Volo.Abp.Users.AbpUsersAbstractionModule
+2023-10-09 16:29:03.237 +08:00 [INF]             - Volo.Abp.EventBus.AbpEventBusModule
+2023-10-09 16:29:03.238 +08:00 [INF]               - Volo.Abp.Json.AbpJsonModule
+2023-10-09 16:29:03.238 +08:00 [INF]                 - Volo.Abp.Timing.AbpTimingModule
+2023-10-09 16:29:03.239 +08:00 [INF]               - Volo.Abp.Guids.AbpGuidsModule
+2023-10-09 16:29:03.239 +08:00 [INF]               - Volo.Abp.BackgroundWorkers.AbpBackgroundWorkersModule
+2023-10-09 16:29:03.240 +08:00 [INF]                 - Volo.Abp.Threading.AbpThreadingModule
+2023-10-09 16:29:03.240 +08:00 [INF]               - Volo.Abp.DistributedLocking.AbpDistributedLockingAbstractionsModule
+2023-10-09 16:29:03.240 +08:00 [INF]           - Volo.Abp.Authorization.AbpAuthorizationModule
+2023-10-09 16:29:03.241 +08:00 [INF]           - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationContractsModule
+2023-10-09 16:29:03.241 +08:00 [INF]             - Volo.Abp.Application.AbpDddApplicationContractsModule
+2023-10-09 16:29:03.242 +08:00 [INF]               - Volo.Abp.Auditing.AbpAuditingContractsModule
+2023-10-09 16:29:03.242 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationContractsModule
+2023-10-09 16:29:03.242 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementApplicationContractsModule
+2023-10-09 16:29:03.243 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementApplicationContractsModule
+2023-10-09 16:29:03.243 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationContractsModule
+2023-10-09 16:29:03.244 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementApplicationContractsModule
+2023-10-09 16:29:03.244 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementApplicationContractsModule
+2023-10-09 16:29:03.244 +08:00 [INF]       - WarehouseManagement.WarehouseManagementApplicationContractsModule
+2023-10-09 16:29:03.245 +08:00 [INF]     - Volo.Abp.Account.AbpAccountHttpApiModule
+2023-10-09 16:29:03.245 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityHttpApiModule
+2023-10-09 16:29:03.246 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcModule
+2023-10-09 16:29:03.246 +08:00 [INF]           - Volo.Abp.AspNetCore.AbpAspNetCoreModule
+2023-10-09 16:29:03.246 +08:00 [INF]             - Volo.Abp.Auditing.AbpAuditingModule
+2023-10-09 16:29:03.247 +08:00 [INF]             - Volo.Abp.Http.AbpHttpModule
+2023-10-09 16:29:03.247 +08:00 [INF]               - Volo.Abp.Http.AbpHttpAbstractionsModule
+2023-10-09 16:29:03.248 +08:00 [INF]               - Volo.Abp.Minify.AbpMinifyModule
+2023-10-09 16:29:03.248 +08:00 [INF]             - Volo.Abp.ExceptionHandling.AbpExceptionHandlingModule
+2023-10-09 16:29:03.249 +08:00 [INF]           - Volo.Abp.ApiVersioning.AbpApiVersioningAbstractionsModule
+2023-10-09 16:29:03.249 +08:00 [INF]           - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcContractsModule
+2023-10-09 16:29:03.250 +08:00 [INF]           - Volo.Abp.UI.Navigation.AbpUiNavigationModule
+2023-10-09 16:29:03.250 +08:00 [INF]             - Volo.Abp.UI.AbpUiModule
+2023-10-09 16:29:03.250 +08:00 [INF]           - Volo.Abp.GlobalFeatures.AbpGlobalFeaturesModule
+2023-10-09 16:29:03.251 +08:00 [INF]           - Volo.Abp.Application.AbpDddApplicationModule
+2023-10-09 16:29:03.252 +08:00 [INF]             - Volo.Abp.Domain.AbpDddDomainModule
+2023-10-09 16:29:03.252 +08:00 [INF]               - Volo.Abp.ObjectMapping.AbpObjectMappingModule
+2023-10-09 16:29:03.252 +08:00 [INF]               - Volo.Abp.Specifications.AbpSpecificationsModule
+2023-10-09 16:29:03.253 +08:00 [INF]     - Volo.Abp.PermissionManagement.HttpApi.AbpPermissionManagementHttpApiModule
+2023-10-09 16:29:03.253 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementHttpApiModule
+2023-10-09 16:29:03.254 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementHttpApiModule
+2023-10-09 16:29:03.254 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementHttpApiModule
+2023-10-09 16:29:03.255 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementHttpApiModule
+2023-10-09 16:29:03.255 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementHttpApiModule
+2023-10-09 16:29:03.256 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationContractsModule
+2023-10-09 16:29:03.256 +08:00 [INF]         - Lion.AbpPro.NotificationManagement.NotificationManagementDomainSharedModule
+2023-10-09 16:29:03.257 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementHttpApiModule
+2023-10-09 16:29:03.257 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementHttpApiModule
+2023-10-09 16:29:03.258 +08:00 [INF]     - WarehouseManagement.WarehouseManagementHttpApiModule
+2023-10-09 16:29:03.258 +08:00 [INF]   - Lion.AbpPro.Shared.Hosting.Microservices.SharedHostingMicroserviceModule
+2023-10-09 16:29:03.259 +08:00 [INF]     - Volo.Abp.Swashbuckle.AbpSwashbuckleModule
+2023-10-09 16:29:03.259 +08:00 [INF]     - Volo.Abp.Autofac.AbpAutofacModule
+2023-10-09 16:29:03.259 +08:00 [INF]       - Volo.Abp.Castle.AbpCastleCoreModule
+2023-10-09 16:29:03.260 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.MultiTenancy.AbpAspNetCoreMvcUiMultiTenancyModule
+2023-10-09 16:29:03.260 +08:00 [INF]     - Volo.Abp.AspNetCore.Mvc.UI.Theme.Shared.AbpAspNetCoreMvcUiThemeSharedModule
+2023-10-09 16:29:03.261 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Bootstrap.AbpAspNetCoreMvcUiBootstrapModule
+2023-10-09 16:29:03.261 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.AbpAspNetCoreMvcUiModule
+2023-10-09 16:29:03.262 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Packages.AbpAspNetCoreMvcUiPackagesModule
+2023-10-09 16:29:03.262 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingAbstractionsModule
+2023-10-09 16:29:03.263 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Widgets.AbpAspNetCoreMvcUiWidgetsModule
+2023-10-09 16:29:03.263 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingModule
+2023-10-09 16:29:03.264 +08:00 [INF]     - Volo.Abp.AspNetCore.MultiTenancy.AbpAspNetCoreMultiTenancyModule
+2023-10-09 16:29:03.264 +08:00 [INF]   - Lion.AbpPro.EntityFrameworkCore.AbpProEntityFrameworkCoreModule
+2023-10-09 16:29:03.265 +08:00 [INF]     - Lion.AbpPro.AbpProDomainModule
+2023-10-09 16:29:03.265 +08:00 [INF]       - Volo.Abp.AuditLogging.AbpAuditLoggingDomainModule
+2023-10-09 16:29:03.266 +08:00 [INF]       - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainModule
+2023-10-09 16:29:03.266 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsModule
+2023-10-09 16:29:03.267 +08:00 [INF]           - Volo.Abp.BackgroundJobs.AbpBackgroundJobsAbstractionsModule
+2023-10-09 16:29:03.268 +08:00 [INF]         - Volo.Abp.AutoMapper.AbpAutoMapperModule
+2023-10-09 16:29:03.268 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainModule
+2023-10-09 16:29:03.269 +08:00 [INF]         - Volo.Abp.Caching.AbpCachingModule
+2023-10-09 16:29:03.269 +08:00 [INF]           - Volo.Abp.Serialization.AbpSerializationModule
+2023-10-09 16:29:03.270 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityDomainModule
+2023-10-09 16:29:03.270 +08:00 [INF]         - Volo.Abp.Users.AbpUsersDomainModule
+2023-10-09 16:29:03.270 +08:00 [INF]       - Volo.Abp.PermissionManagement.Identity.AbpPermissionManagementDomainIdentityModule
+2023-10-09 16:29:03.271 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainModule
+2023-10-09 16:29:03.271 +08:00 [INF]       - Volo.Abp.IdentityServer.AbpIdentityServerDomainModule
+2023-10-09 16:29:03.272 +08:00 [INF]       - Volo.Abp.PermissionManagement.IdentityServer.AbpPermissionManagementDomainIdentityServerModule
+2023-10-09 16:29:03.272 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementDomainModule
+2023-10-09 16:29:03.272 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementDomainModule
+2023-10-09 16:29:03.273 +08:00 [INF]       - Volo.Abp.Emailing.AbpEmailingModule
+2023-10-09 16:29:03.273 +08:00 [INF]         - Volo.Abp.TextTemplating.AbpTextTemplatingModule
+2023-10-09 16:29:03.274 +08:00 [INF]           - Volo.Abp.TextTemplating.Scriban.AbpTextTemplatingScribanModule
+2023-10-09 16:29:03.274 +08:00 [INF]             - Volo.Abp.TextTemplating.AbpTextTemplatingCoreModule
+2023-10-09 16:29:03.275 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainModule
+2023-10-09 16:29:03.275 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementDomainModule
+2023-10-09 16:29:03.275 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementDomainModule
+2023-10-09 16:29:03.276 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementDomainModule
+2023-10-09 16:29:03.276 +08:00 [INF]       - WarehouseManagement.WarehouseManagementDomainModule
+2023-10-09 16:29:03.277 +08:00 [INF]     - Volo.Abp.Identity.EntityFrameworkCore.AbpIdentityEntityFrameworkCoreModule
+2023-10-09 16:29:03.277 +08:00 [INF]       - Volo.Abp.Users.EntityFrameworkCore.AbpUsersEntityFrameworkCoreModule
+2023-10-09 16:29:03.278 +08:00 [INF]         - Volo.Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule
+2023-10-09 16:29:03.278 +08:00 [INF]     - Volo.Abp.IdentityServer.EntityFrameworkCore.AbpIdentityServerEntityFrameworkCoreModule
+2023-10-09 16:29:03.279 +08:00 [INF]     - Volo.Abp.PermissionManagement.EntityFrameworkCore.AbpPermissionManagementEntityFrameworkCoreModule
+2023-10-09 16:29:03.279 +08:00 [INF]     - Volo.Abp.SettingManagement.EntityFrameworkCore.AbpSettingManagementEntityFrameworkCoreModule
+2023-10-09 16:29:03.280 +08:00 [INF]     - Volo.Abp.EntityFrameworkCore.MySQL.AbpEntityFrameworkCoreMySQLModule
+2023-10-09 16:29:03.280 +08:00 [INF]     - Volo.Abp.BackgroundJobs.EntityFrameworkCore.AbpBackgroundJobsEntityFrameworkCoreModule
+2023-10-09 16:29:03.281 +08:00 [INF]     - Volo.Abp.AuditLogging.EntityFrameworkCore.AbpAuditLoggingEntityFrameworkCoreModule
+2023-10-09 16:29:03.281 +08:00 [INF]     - Volo.Abp.TenantManagement.EntityFrameworkCore.AbpTenantManagementEntityFrameworkCoreModule
+2023-10-09 16:29:03.282 +08:00 [INF]     - Volo.Abp.FeatureManagement.EntityFrameworkCore.AbpFeatureManagementEntityFrameworkCoreModule
+2023-10-09 16:29:03.282 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.EntityFrameworkCore.DataDictionaryManagementEntityFrameworkCoreModule
+2023-10-09 16:29:03.283 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.EntityFrameworkCore.NotificationManagementEntityFrameworkCoreModule
+2023-10-09 16:29:03.283 +08:00 [INF]     - Lion.AbpPro.FileManagement.EntityFrameworkCore.FileManagementEntityFrameworkCoreModule
+2023-10-09 16:29:03.283 +08:00 [INF]     - Lion.AbpPro.BookManagement.EntityFrameworkCore.BookManagementEntityFrameworkCoreModule
+2023-10-09 16:29:03.284 +08:00 [INF]     - WarehouseManagement.EntityFrameworkCore.WarehouseManagementEntityFrameworkCoreModule
+2023-10-09 16:29:03.284 +08:00 [INF]   - Volo.Abp.AspNetCore.Authentication.JwtBearer.AbpAspNetCoreAuthenticationJwtBearerModule
+2023-10-09 16:29:03.285 +08:00 [INF]   - Volo.Abp.AspNetCore.Serilog.AbpAspNetCoreSerilogModule
+2023-10-09 16:29:03.285 +08:00 [INF]   - Volo.Abp.Account.Web.AbpAccountWebModule
+2023-10-09 16:29:03.286 +08:00 [INF]     - Volo.Abp.Identity.AspNetCore.AbpIdentityAspNetCoreModule
+2023-10-09 16:29:03.286 +08:00 [INF]   - Volo.Abp.BackgroundJobs.Hangfire.AbpBackgroundJobsHangfireModule
+2023-10-09 16:29:03.287 +08:00 [INF]     - Volo.Abp.Hangfire.AbpHangfireModule
+2023-10-09 16:29:03.287 +08:00 [INF]   - Lion.AbpPro.AbpProApplicationModule
+2023-10-09 16:29:03.288 +08:00 [INF]     - Volo.Abp.Account.AbpAccountApplicationModule
+2023-10-09 16:29:03.288 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityApplicationModule
+2023-10-09 16:29:03.289 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationModule
+2023-10-09 16:29:03.289 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementApplicationModule
+2023-10-09 16:29:03.290 +08:00 [INF]     - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationModule
+2023-10-09 16:29:03.290 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementApplicationModule
+2023-10-09 16:29:03.291 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationModule
+2023-10-09 16:29:03.291 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationModule
+2023-10-09 16:29:03.291 +08:00 [INF]       - Volo.Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule
+2023-10-09 16:29:03.292 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementApplicationModule
+2023-10-09 16:29:03.292 +08:00 [INF]       - Volo.Abp.BlobStoring.Aliyun.AbpBlobStoringAliyunModule
+2023-10-09 16:29:03.293 +08:00 [INF]         - Volo.Abp.BlobStoring.AbpBlobStoringModule
+2023-10-09 16:29:03.293 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementApplicationModule
+2023-10-09 16:29:03.294 +08:00 [INF]     - WarehouseManagement.WarehouseManagementApplicationModule
+2023-10-09 16:29:03.294 +08:00 [INF]   - Lion.AbpPro.CAP.AbpProAbpCapModule
+2023-10-09 16:29:03.295 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.Theme.Basic.AbpAspNetCoreMvcUiBasicThemeModule
+2023-10-09 16:29:03.295 +08:00 [INF]   - Volo.Abp.Caching.StackExchangeRedis.AbpCachingStackExchangeRedisModule
+2023-10-09 16:29:03.641 +08:00 [INF] DB tables already exist. Exit install
+2023-10-09 16:29:03.667 +08:00 [INF] Starting Hangfire Server using job storage: 'Server: localhost@dwwms'
+2023-10-09 16:29:03.669 +08:00 [INF] Using the following options for SQL Server job storage:
+2023-10-09 16:29:03.671 +08:00 [INF]     Queue poll interval: 00:00:15.
+2023-10-09 16:29:03.672 +08:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2023-10-09 16:29:03.905 +08:00 [INF] Server laptop-1bo4k28d:16852:70fa0a17 successfully announced in 179.7824 ms
+2023-10-09 16:29:03.911 +08:00 [INF] Server laptop-1bo4k28d:16852:70fa0a17 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2023-10-09 16:29:04.053 +08:00 [INF] Server laptop-1bo4k28d:16852:70fa0a17 all the dispatchers started
+2023-10-09 16:29:04.228 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: LAPTOP-1BO4K28D_4c71531bf3094202a4b07e9705860eed
+2023-10-09 16:29:04.274 +08:00 [INF] Connected to Redis.
+2023-10-09 16:29:04.279 +08:00 [INF] Initialized all ABP modules.
+2023-10-09 16:29:04.357 +08:00 [INF] Now listening on: http://[::]:5000
+2023-10-09 16:29:04.360 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2023-10-09 16:29:04.361 +08:00 [INF] Hosting environment: Development
+2023-10-09 16:29:04.361 +08:00 [INF] Content root path: D:\Project\daer\host\aspnet-core\services\host\Lion.AbpPro.HttpApi.Host
+2023-10-09 16:32:56.813 +08:00 [INF] Starting default Dispatcher
+2023-10-09 16:32:56.883 +08:00 [INF] Starting the processing server.
+2023-10-09 16:32:56.885 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleEto.Deleted
+2023-10-09 16:32:56.886 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleNameChangedEto
+2023-10-09 16:32:56.886 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 MyApp.StockTask.Completed
+2023-10-09 16:32:56.886 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Lion.AbpPro.NotificationManagement.Notifications.DistributedEvents.CreatedNotificationDistributedEvent
+2023-10-09 16:32:56.908 +08:00 [INF] ### CAP started!
+2023-10-09 16:32:56.937 +08:00 [INF] Loaded ABP modules:
+2023-10-09 16:32:56.938 +08:00 [INF] - Lion.AbpPro.AbpProHttpApiHostModule
+2023-10-09 16:32:56.939 +08:00 [INF]   - Lion.AbpPro.AbpProHttpApiModule
+2023-10-09 16:32:56.939 +08:00 [INF]     - Lion.AbpPro.AbpProApplicationContractsModule
+2023-10-09 16:32:56.940 +08:00 [INF]       - Lion.AbpPro.AbpProDomainSharedModule
+2023-10-09 16:32:56.940 +08:00 [INF]         - Volo.Abp.AuditLogging.AbpAuditLoggingDomainSharedModule
+2023-10-09 16:32:56.941 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainSharedModule
+2023-10-09 16:32:56.941 +08:00 [INF]         - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainSharedModule
+2023-10-09 16:32:56.942 +08:00 [INF]           - Volo.Abp.Validation.AbpValidationModule
+2023-10-09 16:32:56.942 +08:00 [INF]             - Volo.Abp.Validation.AbpValidationAbstractionsModule
+2023-10-09 16:32:56.943 +08:00 [INF]             - Volo.Abp.Localization.AbpLocalizationModule
+2023-10-09 16:32:56.943 +08:00 [INF]               - Volo.Abp.VirtualFileSystem.AbpVirtualFileSystemModule
+2023-10-09 16:32:56.944 +08:00 [INF]               - Volo.Abp.Settings.AbpSettingsModule
+2023-10-09 16:32:56.944 +08:00 [INF]                 - Volo.Abp.Localization.AbpLocalizationAbstractionsModule
+2023-10-09 16:32:56.945 +08:00 [INF]                 - Volo.Abp.Security.AbpSecurityModule
+2023-10-09 16:32:56.945 +08:00 [INF]                 - Volo.Abp.MultiTenancy.AbpMultiTenancyModule
+2023-10-09 16:32:56.946 +08:00 [INF]                   - Volo.Abp.Data.AbpDataModule
+2023-10-09 16:32:56.947 +08:00 [INF]                     - Volo.Abp.ObjectExtending.AbpObjectExtendingModule
+2023-10-09 16:32:56.947 +08:00 [INF]                     - Volo.Abp.Uow.AbpUnitOfWorkModule
+2023-10-09 16:32:56.948 +08:00 [INF]                     - Volo.Abp.EventBus.Abstractions.AbpEventBusAbstractionsModule
+2023-10-09 16:32:56.948 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityDomainSharedModule
+2023-10-09 16:32:56.949 +08:00 [INF]           - Volo.Abp.Users.AbpUsersDomainSharedModule
+2023-10-09 16:32:56.949 +08:00 [INF]           - Volo.Abp.Features.AbpFeaturesModule
+2023-10-09 16:32:56.950 +08:00 [INF]             - Volo.Abp.Authorization.AbpAuthorizationAbstractionsModule
+2023-10-09 16:32:56.950 +08:00 [INF]         - Volo.Abp.IdentityServer.AbpIdentityServerDomainSharedModule
+2023-10-09 16:32:56.951 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainSharedModule
+2023-10-09 16:32:56.951 +08:00 [INF]         - Volo.Abp.SettingManagement.AbpSettingManagementDomainSharedModule
+2023-10-09 16:32:56.952 +08:00 [INF]         - Volo.Abp.TenantManagement.AbpTenantManagementDomainSharedModule
+2023-10-09 16:32:56.952 +08:00 [INF]         - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainSharedModule
+2023-10-09 16:32:56.953 +08:00 [INF]         - Lion.AbpPro.FileManagement.FileManagementDomainSharedModule
+2023-10-09 16:32:56.953 +08:00 [INF]         - Lion.AbpPro.BookManagement.BookManagementDomainSharedModule
+2023-10-09 16:32:56.954 +08:00 [INF]         - WarehouseManagement.WarehouseManagementDomainSharedModule
+2023-10-09 16:32:56.954 +08:00 [INF]       - Volo.Abp.Account.AbpAccountApplicationContractsModule
+2023-10-09 16:32:56.954 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityApplicationContractsModule
+2023-10-09 16:32:56.955 +08:00 [INF]           - Volo.Abp.Users.AbpUsersAbstractionModule
+2023-10-09 16:32:56.955 +08:00 [INF]             - Volo.Abp.EventBus.AbpEventBusModule
+2023-10-09 16:32:56.956 +08:00 [INF]               - Volo.Abp.Json.AbpJsonModule
+2023-10-09 16:32:56.956 +08:00 [INF]                 - Volo.Abp.Timing.AbpTimingModule
+2023-10-09 16:32:56.957 +08:00 [INF]               - Volo.Abp.Guids.AbpGuidsModule
+2023-10-09 16:32:56.957 +08:00 [INF]               - Volo.Abp.BackgroundWorkers.AbpBackgroundWorkersModule
+2023-10-09 16:32:56.958 +08:00 [INF]                 - Volo.Abp.Threading.AbpThreadingModule
+2023-10-09 16:32:56.958 +08:00 [INF]               - Volo.Abp.DistributedLocking.AbpDistributedLockingAbstractionsModule
+2023-10-09 16:32:56.959 +08:00 [INF]           - Volo.Abp.Authorization.AbpAuthorizationModule
+2023-10-09 16:32:56.959 +08:00 [INF]           - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationContractsModule
+2023-10-09 16:32:56.960 +08:00 [INF]             - Volo.Abp.Application.AbpDddApplicationContractsModule
+2023-10-09 16:32:56.960 +08:00 [INF]               - Volo.Abp.Auditing.AbpAuditingContractsModule
+2023-10-09 16:32:56.961 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationContractsModule
+2023-10-09 16:32:56.961 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementApplicationContractsModule
+2023-10-09 16:32:56.962 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementApplicationContractsModule
+2023-10-09 16:32:56.962 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationContractsModule
+2023-10-09 16:32:56.963 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementApplicationContractsModule
+2023-10-09 16:32:56.963 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementApplicationContractsModule
+2023-10-09 16:32:56.964 +08:00 [INF]       - WarehouseManagement.WarehouseManagementApplicationContractsModule
+2023-10-09 16:32:56.964 +08:00 [INF]     - Volo.Abp.Account.AbpAccountHttpApiModule
+2023-10-09 16:32:56.964 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityHttpApiModule
+2023-10-09 16:32:56.965 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcModule
+2023-10-09 16:32:56.965 +08:00 [INF]           - Volo.Abp.AspNetCore.AbpAspNetCoreModule
+2023-10-09 16:32:56.966 +08:00 [INF]             - Volo.Abp.Auditing.AbpAuditingModule
+2023-10-09 16:32:56.966 +08:00 [INF]             - Volo.Abp.Http.AbpHttpModule
+2023-10-09 16:32:56.967 +08:00 [INF]               - Volo.Abp.Http.AbpHttpAbstractionsModule
+2023-10-09 16:32:56.967 +08:00 [INF]               - Volo.Abp.Minify.AbpMinifyModule
+2023-10-09 16:32:56.968 +08:00 [INF]             - Volo.Abp.ExceptionHandling.AbpExceptionHandlingModule
+2023-10-09 16:32:56.968 +08:00 [INF]           - Volo.Abp.ApiVersioning.AbpApiVersioningAbstractionsModule
+2023-10-09 16:32:56.969 +08:00 [INF]           - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcContractsModule
+2023-10-09 16:32:56.969 +08:00 [INF]           - Volo.Abp.UI.Navigation.AbpUiNavigationModule
+2023-10-09 16:32:56.970 +08:00 [INF]             - Volo.Abp.UI.AbpUiModule
+2023-10-09 16:32:56.970 +08:00 [INF]           - Volo.Abp.GlobalFeatures.AbpGlobalFeaturesModule
+2023-10-09 16:32:56.971 +08:00 [INF]           - Volo.Abp.Application.AbpDddApplicationModule
+2023-10-09 16:32:56.971 +08:00 [INF]             - Volo.Abp.Domain.AbpDddDomainModule
+2023-10-09 16:32:56.972 +08:00 [INF]               - Volo.Abp.ObjectMapping.AbpObjectMappingModule
+2023-10-09 16:32:56.973 +08:00 [INF]               - Volo.Abp.Specifications.AbpSpecificationsModule
+2023-10-09 16:32:56.973 +08:00 [INF]     - Volo.Abp.PermissionManagement.HttpApi.AbpPermissionManagementHttpApiModule
+2023-10-09 16:32:56.974 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementHttpApiModule
+2023-10-09 16:32:56.974 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementHttpApiModule
+2023-10-09 16:32:56.975 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementHttpApiModule
+2023-10-09 16:32:56.976 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementHttpApiModule
+2023-10-09 16:32:56.976 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementHttpApiModule
+2023-10-09 16:32:56.977 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationContractsModule
+2023-10-09 16:32:56.977 +08:00 [INF]         - Lion.AbpPro.NotificationManagement.NotificationManagementDomainSharedModule
+2023-10-09 16:32:56.978 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementHttpApiModule
+2023-10-09 16:32:56.978 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementHttpApiModule
+2023-10-09 16:32:56.978 +08:00 [INF]     - WarehouseManagement.WarehouseManagementHttpApiModule
+2023-10-09 16:32:56.979 +08:00 [INF]   - Lion.AbpPro.Shared.Hosting.Microservices.SharedHostingMicroserviceModule
+2023-10-09 16:32:56.979 +08:00 [INF]     - Volo.Abp.Swashbuckle.AbpSwashbuckleModule
+2023-10-09 16:32:56.980 +08:00 [INF]     - Volo.Abp.Autofac.AbpAutofacModule
+2023-10-09 16:32:56.980 +08:00 [INF]       - Volo.Abp.Castle.AbpCastleCoreModule
+2023-10-09 16:32:56.981 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.MultiTenancy.AbpAspNetCoreMvcUiMultiTenancyModule
+2023-10-09 16:32:56.981 +08:00 [INF]     - Volo.Abp.AspNetCore.Mvc.UI.Theme.Shared.AbpAspNetCoreMvcUiThemeSharedModule
+2023-10-09 16:32:56.982 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Bootstrap.AbpAspNetCoreMvcUiBootstrapModule
+2023-10-09 16:32:56.982 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.AbpAspNetCoreMvcUiModule
+2023-10-09 16:32:56.983 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Packages.AbpAspNetCoreMvcUiPackagesModule
+2023-10-09 16:32:56.983 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingAbstractionsModule
+2023-10-09 16:32:56.984 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Widgets.AbpAspNetCoreMvcUiWidgetsModule
+2023-10-09 16:32:56.984 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingModule
+2023-10-09 16:32:56.985 +08:00 [INF]     - Volo.Abp.AspNetCore.MultiTenancy.AbpAspNetCoreMultiTenancyModule
+2023-10-09 16:32:56.985 +08:00 [INF]   - Lion.AbpPro.EntityFrameworkCore.AbpProEntityFrameworkCoreModule
+2023-10-09 16:32:56.985 +08:00 [INF]     - Lion.AbpPro.AbpProDomainModule
+2023-10-09 16:32:56.986 +08:00 [INF]       - Volo.Abp.AuditLogging.AbpAuditLoggingDomainModule
+2023-10-09 16:32:56.986 +08:00 [INF]       - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainModule
+2023-10-09 16:32:56.987 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsModule
+2023-10-09 16:32:56.988 +08:00 [INF]           - Volo.Abp.BackgroundJobs.AbpBackgroundJobsAbstractionsModule
+2023-10-09 16:32:56.988 +08:00 [INF]         - Volo.Abp.AutoMapper.AbpAutoMapperModule
+2023-10-09 16:32:56.989 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainModule
+2023-10-09 16:32:56.989 +08:00 [INF]         - Volo.Abp.Caching.AbpCachingModule
+2023-10-09 16:32:56.990 +08:00 [INF]           - Volo.Abp.Serialization.AbpSerializationModule
+2023-10-09 16:32:56.990 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityDomainModule
+2023-10-09 16:32:56.991 +08:00 [INF]         - Volo.Abp.Users.AbpUsersDomainModule
+2023-10-09 16:32:56.992 +08:00 [INF]       - Volo.Abp.PermissionManagement.Identity.AbpPermissionManagementDomainIdentityModule
+2023-10-09 16:32:56.992 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainModule
+2023-10-09 16:32:56.993 +08:00 [INF]       - Volo.Abp.IdentityServer.AbpIdentityServerDomainModule
+2023-10-09 16:32:56.993 +08:00 [INF]       - Volo.Abp.PermissionManagement.IdentityServer.AbpPermissionManagementDomainIdentityServerModule
+2023-10-09 16:32:56.993 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementDomainModule
+2023-10-09 16:32:56.994 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementDomainModule
+2023-10-09 16:32:56.994 +08:00 [INF]       - Volo.Abp.Emailing.AbpEmailingModule
+2023-10-09 16:32:56.995 +08:00 [INF]         - Volo.Abp.TextTemplating.AbpTextTemplatingModule
+2023-10-09 16:32:56.995 +08:00 [INF]           - Volo.Abp.TextTemplating.Scriban.AbpTextTemplatingScribanModule
+2023-10-09 16:32:56.996 +08:00 [INF]             - Volo.Abp.TextTemplating.AbpTextTemplatingCoreModule
+2023-10-09 16:32:56.996 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainModule
+2023-10-09 16:32:56.997 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementDomainModule
+2023-10-09 16:32:56.997 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementDomainModule
+2023-10-09 16:32:56.997 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementDomainModule
+2023-10-09 16:32:56.998 +08:00 [INF]       - WarehouseManagement.WarehouseManagementDomainModule
+2023-10-09 16:32:56.998 +08:00 [INF]     - Volo.Abp.Identity.EntityFrameworkCore.AbpIdentityEntityFrameworkCoreModule
+2023-10-09 16:32:56.999 +08:00 [INF]       - Volo.Abp.Users.EntityFrameworkCore.AbpUsersEntityFrameworkCoreModule
+2023-10-09 16:32:56.999 +08:00 [INF]         - Volo.Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule
+2023-10-09 16:32:57.000 +08:00 [INF]     - Volo.Abp.IdentityServer.EntityFrameworkCore.AbpIdentityServerEntityFrameworkCoreModule
+2023-10-09 16:32:57.000 +08:00 [INF]     - Volo.Abp.PermissionManagement.EntityFrameworkCore.AbpPermissionManagementEntityFrameworkCoreModule
+2023-10-09 16:32:57.001 +08:00 [INF]     - Volo.Abp.SettingManagement.EntityFrameworkCore.AbpSettingManagementEntityFrameworkCoreModule
+2023-10-09 16:32:57.001 +08:00 [INF]     - Volo.Abp.EntityFrameworkCore.MySQL.AbpEntityFrameworkCoreMySQLModule
+2023-10-09 16:32:57.001 +08:00 [INF]     - Volo.Abp.BackgroundJobs.EntityFrameworkCore.AbpBackgroundJobsEntityFrameworkCoreModule
+2023-10-09 16:32:57.003 +08:00 [INF]     - Volo.Abp.AuditLogging.EntityFrameworkCore.AbpAuditLoggingEntityFrameworkCoreModule
+2023-10-09 16:32:57.003 +08:00 [INF]     - Volo.Abp.TenantManagement.EntityFrameworkCore.AbpTenantManagementEntityFrameworkCoreModule
+2023-10-09 16:32:57.004 +08:00 [INF]     - Volo.Abp.FeatureManagement.EntityFrameworkCore.AbpFeatureManagementEntityFrameworkCoreModule
+2023-10-09 16:32:57.004 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.EntityFrameworkCore.DataDictionaryManagementEntityFrameworkCoreModule
+2023-10-09 16:32:57.005 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.EntityFrameworkCore.NotificationManagementEntityFrameworkCoreModule
+2023-10-09 16:32:57.005 +08:00 [INF]     - Lion.AbpPro.FileManagement.EntityFrameworkCore.FileManagementEntityFrameworkCoreModule
+2023-10-09 16:32:57.005 +08:00 [INF]     - Lion.AbpPro.BookManagement.EntityFrameworkCore.BookManagementEntityFrameworkCoreModule
+2023-10-09 16:32:57.006 +08:00 [INF]     - WarehouseManagement.EntityFrameworkCore.WarehouseManagementEntityFrameworkCoreModule
+2023-10-09 16:32:57.006 +08:00 [INF]   - Volo.Abp.AspNetCore.Authentication.JwtBearer.AbpAspNetCoreAuthenticationJwtBearerModule
+2023-10-09 16:32:57.007 +08:00 [INF]   - Volo.Abp.AspNetCore.Serilog.AbpAspNetCoreSerilogModule
+2023-10-09 16:32:57.008 +08:00 [INF]   - Volo.Abp.Account.Web.AbpAccountWebModule
+2023-10-09 16:32:57.008 +08:00 [INF]     - Volo.Abp.Identity.AspNetCore.AbpIdentityAspNetCoreModule
+2023-10-09 16:32:57.009 +08:00 [INF]   - Volo.Abp.BackgroundJobs.Hangfire.AbpBackgroundJobsHangfireModule
+2023-10-09 16:32:57.009 +08:00 [INF]     - Volo.Abp.Hangfire.AbpHangfireModule
+2023-10-09 16:32:57.010 +08:00 [INF]   - Lion.AbpPro.AbpProApplicationModule
+2023-10-09 16:32:57.010 +08:00 [INF]     - Volo.Abp.Account.AbpAccountApplicationModule
+2023-10-09 16:32:57.011 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityApplicationModule
+2023-10-09 16:32:57.011 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationModule
+2023-10-09 16:32:57.012 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementApplicationModule
+2023-10-09 16:32:57.012 +08:00 [INF]     - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationModule
+2023-10-09 16:32:57.013 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementApplicationModule
+2023-10-09 16:32:57.013 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationModule
+2023-10-09 16:32:57.014 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationModule
+2023-10-09 16:32:57.014 +08:00 [INF]       - Volo.Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule
+2023-10-09 16:32:57.015 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementApplicationModule
+2023-10-09 16:32:57.015 +08:00 [INF]       - Volo.Abp.BlobStoring.Aliyun.AbpBlobStoringAliyunModule
+2023-10-09 16:32:57.016 +08:00 [INF]         - Volo.Abp.BlobStoring.AbpBlobStoringModule
+2023-10-09 16:32:57.016 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementApplicationModule
+2023-10-09 16:32:57.017 +08:00 [INF]     - WarehouseManagement.WarehouseManagementApplicationModule
+2023-10-09 16:32:57.017 +08:00 [INF]   - Lion.AbpPro.CAP.AbpProAbpCapModule
+2023-10-09 16:32:57.018 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.Theme.Basic.AbpAspNetCoreMvcUiBasicThemeModule
+2023-10-09 16:32:57.018 +08:00 [INF]   - Volo.Abp.Caching.StackExchangeRedis.AbpCachingStackExchangeRedisModule
+2023-10-09 16:32:57.324 +08:00 [INF] DB tables already exist. Exit install
+2023-10-09 16:32:57.350 +08:00 [INF] Starting Hangfire Server using job storage: 'Server: localhost@dwwms'
+2023-10-09 16:32:57.353 +08:00 [INF] Using the following options for SQL Server job storage:
+2023-10-09 16:32:57.353 +08:00 [INF]     Queue poll interval: 00:00:15.
+2023-10-09 16:32:57.354 +08:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2023-10-09 16:32:57.563 +08:00 [INF] Server laptop-1bo4k28d:12176:230b75e8 successfully announced in 180.7019 ms
+2023-10-09 16:32:57.571 +08:00 [INF] Server laptop-1bo4k28d:12176:230b75e8 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2023-10-09 16:32:57.680 +08:00 [INF] Server laptop-1bo4k28d:12176:230b75e8 all the dispatchers started
+2023-10-09 16:32:57.829 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: LAPTOP-1BO4K28D_59eb5357f4034cb98a27f61e5caf4b81
+2023-10-09 16:32:57.874 +08:00 [INF] Connected to Redis.
+2023-10-09 16:32:57.876 +08:00 [INF] Initialized all ABP modules.
+2023-10-09 16:32:57.950 +08:00 [INF] Now listening on: http://[::]:5000
+2023-10-09 16:32:57.954 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2023-10-09 16:32:57.955 +08:00 [INF] Hosting environment: Development
+2023-10-09 16:32:57.956 +08:00 [INF] Content root path: D:\Project\daer\host\aspnet-core\services\host\Lion.AbpPro.HttpApi.Host
+2023-10-09 16:37:57.602 +08:00 [INF] 2 servers were removed due to timeout
+2023-10-09 17:09:37.953 +08:00 [INF] Starting default Dispatcher
+2023-10-09 17:09:38.022 +08:00 [INF] Starting the processing server.
+2023-10-09 17:09:38.024 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleEto.Deleted
+2023-10-09 17:09:38.026 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleNameChangedEto
+2023-10-09 17:09:38.027 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 MyApp.StockTask.Completed
+2023-10-09 17:09:38.028 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Lion.AbpPro.NotificationManagement.Notifications.DistributedEvents.CreatedNotificationDistributedEvent
+2023-10-09 17:09:38.052 +08:00 [INF] ### CAP started!
+2023-10-09 17:09:38.086 +08:00 [INF] Loaded ABP modules:
+2023-10-09 17:09:38.089 +08:00 [INF] - Lion.AbpPro.AbpProHttpApiHostModule
+2023-10-09 17:09:38.091 +08:00 [INF]   - Lion.AbpPro.AbpProHttpApiModule
+2023-10-09 17:09:38.094 +08:00 [INF]     - Lion.AbpPro.AbpProApplicationContractsModule
+2023-10-09 17:09:38.094 +08:00 [INF]       - Lion.AbpPro.AbpProDomainSharedModule
+2023-10-09 17:09:38.095 +08:00 [INF]         - Volo.Abp.AuditLogging.AbpAuditLoggingDomainSharedModule
+2023-10-09 17:09:38.095 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainSharedModule
+2023-10-09 17:09:38.096 +08:00 [INF]         - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainSharedModule
+2023-10-09 17:09:38.096 +08:00 [INF]           - Volo.Abp.Validation.AbpValidationModule
+2023-10-09 17:09:38.097 +08:00 [INF]             - Volo.Abp.Validation.AbpValidationAbstractionsModule
+2023-10-09 17:09:38.097 +08:00 [INF]             - Volo.Abp.Localization.AbpLocalizationModule
+2023-10-09 17:09:38.098 +08:00 [INF]               - Volo.Abp.VirtualFileSystem.AbpVirtualFileSystemModule
+2023-10-09 17:09:38.098 +08:00 [INF]               - Volo.Abp.Settings.AbpSettingsModule
+2023-10-09 17:09:38.099 +08:00 [INF]                 - Volo.Abp.Localization.AbpLocalizationAbstractionsModule
+2023-10-09 17:09:38.099 +08:00 [INF]                 - Volo.Abp.Security.AbpSecurityModule
+2023-10-09 17:09:38.099 +08:00 [INF]                 - Volo.Abp.MultiTenancy.AbpMultiTenancyModule
+2023-10-09 17:09:38.100 +08:00 [INF]                   - Volo.Abp.Data.AbpDataModule
+2023-10-09 17:09:38.100 +08:00 [INF]                     - Volo.Abp.ObjectExtending.AbpObjectExtendingModule
+2023-10-09 17:09:38.101 +08:00 [INF]                     - Volo.Abp.Uow.AbpUnitOfWorkModule
+2023-10-09 17:09:38.101 +08:00 [INF]                     - Volo.Abp.EventBus.Abstractions.AbpEventBusAbstractionsModule
+2023-10-09 17:09:38.102 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityDomainSharedModule
+2023-10-09 17:09:38.102 +08:00 [INF]           - Volo.Abp.Users.AbpUsersDomainSharedModule
+2023-10-09 17:09:38.103 +08:00 [INF]           - Volo.Abp.Features.AbpFeaturesModule
+2023-10-09 17:09:38.103 +08:00 [INF]             - Volo.Abp.Authorization.AbpAuthorizationAbstractionsModule
+2023-10-09 17:09:38.104 +08:00 [INF]         - Volo.Abp.IdentityServer.AbpIdentityServerDomainSharedModule
+2023-10-09 17:09:38.105 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainSharedModule
+2023-10-09 17:09:38.105 +08:00 [INF]         - Volo.Abp.SettingManagement.AbpSettingManagementDomainSharedModule
+2023-10-09 17:09:38.106 +08:00 [INF]         - Volo.Abp.TenantManagement.AbpTenantManagementDomainSharedModule
+2023-10-09 17:09:38.106 +08:00 [INF]         - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainSharedModule
+2023-10-09 17:09:38.107 +08:00 [INF]         - Lion.AbpPro.FileManagement.FileManagementDomainSharedModule
+2023-10-09 17:09:38.107 +08:00 [INF]         - Lion.AbpPro.BookManagement.BookManagementDomainSharedModule
+2023-10-09 17:09:38.108 +08:00 [INF]         - WarehouseManagement.WarehouseManagementDomainSharedModule
+2023-10-09 17:09:38.108 +08:00 [INF]       - Volo.Abp.Account.AbpAccountApplicationContractsModule
+2023-10-09 17:09:38.109 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityApplicationContractsModule
+2023-10-09 17:09:38.109 +08:00 [INF]           - Volo.Abp.Users.AbpUsersAbstractionModule
+2023-10-09 17:09:38.110 +08:00 [INF]             - Volo.Abp.EventBus.AbpEventBusModule
+2023-10-09 17:09:38.110 +08:00 [INF]               - Volo.Abp.Json.AbpJsonModule
+2023-10-09 17:09:38.111 +08:00 [INF]                 - Volo.Abp.Timing.AbpTimingModule
+2023-10-09 17:09:38.111 +08:00 [INF]               - Volo.Abp.Guids.AbpGuidsModule
+2023-10-09 17:09:38.112 +08:00 [INF]               - Volo.Abp.BackgroundWorkers.AbpBackgroundWorkersModule
+2023-10-09 17:09:38.112 +08:00 [INF]                 - Volo.Abp.Threading.AbpThreadingModule
+2023-10-09 17:09:38.113 +08:00 [INF]               - Volo.Abp.DistributedLocking.AbpDistributedLockingAbstractionsModule
+2023-10-09 17:09:38.113 +08:00 [INF]           - Volo.Abp.Authorization.AbpAuthorizationModule
+2023-10-09 17:09:38.114 +08:00 [INF]           - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationContractsModule
+2023-10-09 17:09:38.114 +08:00 [INF]             - Volo.Abp.Application.AbpDddApplicationContractsModule
+2023-10-09 17:09:38.115 +08:00 [INF]               - Volo.Abp.Auditing.AbpAuditingContractsModule
+2023-10-09 17:09:38.115 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationContractsModule
+2023-10-09 17:09:38.116 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementApplicationContractsModule
+2023-10-09 17:09:38.116 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementApplicationContractsModule
+2023-10-09 17:09:38.117 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationContractsModule
+2023-10-09 17:09:38.117 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementApplicationContractsModule
+2023-10-09 17:09:38.118 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementApplicationContractsModule
+2023-10-09 17:09:38.119 +08:00 [INF]       - WarehouseManagement.WarehouseManagementApplicationContractsModule
+2023-10-09 17:09:38.120 +08:00 [INF]     - Volo.Abp.Account.AbpAccountHttpApiModule
+2023-10-09 17:09:38.120 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityHttpApiModule
+2023-10-09 17:09:38.121 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcModule
+2023-10-09 17:09:38.121 +08:00 [INF]           - Volo.Abp.AspNetCore.AbpAspNetCoreModule
+2023-10-09 17:09:38.122 +08:00 [INF]             - Volo.Abp.Auditing.AbpAuditingModule
+2023-10-09 17:09:38.122 +08:00 [INF]             - Volo.Abp.Http.AbpHttpModule
+2023-10-09 17:09:38.123 +08:00 [INF]               - Volo.Abp.Http.AbpHttpAbstractionsModule
+2023-10-09 17:09:38.124 +08:00 [INF]               - Volo.Abp.Minify.AbpMinifyModule
+2023-10-09 17:09:38.124 +08:00 [INF]             - Volo.Abp.ExceptionHandling.AbpExceptionHandlingModule
+2023-10-09 17:09:38.125 +08:00 [INF]           - Volo.Abp.ApiVersioning.AbpApiVersioningAbstractionsModule
+2023-10-09 17:09:38.125 +08:00 [INF]           - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcContractsModule
+2023-10-09 17:09:38.126 +08:00 [INF]           - Volo.Abp.UI.Navigation.AbpUiNavigationModule
+2023-10-09 17:09:38.126 +08:00 [INF]             - Volo.Abp.UI.AbpUiModule
+2023-10-09 17:09:38.127 +08:00 [INF]           - Volo.Abp.GlobalFeatures.AbpGlobalFeaturesModule
+2023-10-09 17:09:38.127 +08:00 [INF]           - Volo.Abp.Application.AbpDddApplicationModule
+2023-10-09 17:09:38.128 +08:00 [INF]             - Volo.Abp.Domain.AbpDddDomainModule
+2023-10-09 17:09:38.129 +08:00 [INF]               - Volo.Abp.ObjectMapping.AbpObjectMappingModule
+2023-10-09 17:09:38.129 +08:00 [INF]               - Volo.Abp.Specifications.AbpSpecificationsModule
+2023-10-09 17:09:38.130 +08:00 [INF]     - Volo.Abp.PermissionManagement.HttpApi.AbpPermissionManagementHttpApiModule
+2023-10-09 17:09:38.130 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementHttpApiModule
+2023-10-09 17:09:38.130 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementHttpApiModule
+2023-10-09 17:09:38.131 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementHttpApiModule
+2023-10-09 17:09:38.131 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementHttpApiModule
+2023-10-09 17:09:38.132 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementHttpApiModule
+2023-10-09 17:09:38.132 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationContractsModule
+2023-10-09 17:09:38.133 +08:00 [INF]         - Lion.AbpPro.NotificationManagement.NotificationManagementDomainSharedModule
+2023-10-09 17:09:38.134 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementHttpApiModule
+2023-10-09 17:09:38.134 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementHttpApiModule
+2023-10-09 17:09:38.135 +08:00 [INF]     - WarehouseManagement.WarehouseManagementHttpApiModule
+2023-10-09 17:09:38.136 +08:00 [INF]   - Lion.AbpPro.Shared.Hosting.Microservices.SharedHostingMicroserviceModule
+2023-10-09 17:09:38.136 +08:00 [INF]     - Volo.Abp.Swashbuckle.AbpSwashbuckleModule
+2023-10-09 17:09:38.137 +08:00 [INF]     - Volo.Abp.Autofac.AbpAutofacModule
+2023-10-09 17:09:38.137 +08:00 [INF]       - Volo.Abp.Castle.AbpCastleCoreModule
+2023-10-09 17:09:38.138 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.MultiTenancy.AbpAspNetCoreMvcUiMultiTenancyModule
+2023-10-09 17:09:38.138 +08:00 [INF]     - Volo.Abp.AspNetCore.Mvc.UI.Theme.Shared.AbpAspNetCoreMvcUiThemeSharedModule
+2023-10-09 17:09:38.139 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Bootstrap.AbpAspNetCoreMvcUiBootstrapModule
+2023-10-09 17:09:38.139 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.AbpAspNetCoreMvcUiModule
+2023-10-09 17:09:38.140 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Packages.AbpAspNetCoreMvcUiPackagesModule
+2023-10-09 17:09:38.140 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingAbstractionsModule
+2023-10-09 17:09:38.140 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Widgets.AbpAspNetCoreMvcUiWidgetsModule
+2023-10-09 17:09:38.141 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingModule
+2023-10-09 17:09:38.141 +08:00 [INF]     - Volo.Abp.AspNetCore.MultiTenancy.AbpAspNetCoreMultiTenancyModule
+2023-10-09 17:09:38.142 +08:00 [INF]   - Lion.AbpPro.EntityFrameworkCore.AbpProEntityFrameworkCoreModule
+2023-10-09 17:09:38.142 +08:00 [INF]     - Lion.AbpPro.AbpProDomainModule
+2023-10-09 17:09:38.143 +08:00 [INF]       - Volo.Abp.AuditLogging.AbpAuditLoggingDomainModule
+2023-10-09 17:09:38.143 +08:00 [INF]       - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainModule
+2023-10-09 17:09:38.143 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsModule
+2023-10-09 17:09:38.144 +08:00 [INF]           - Volo.Abp.BackgroundJobs.AbpBackgroundJobsAbstractionsModule
+2023-10-09 17:09:38.144 +08:00 [INF]         - Volo.Abp.AutoMapper.AbpAutoMapperModule
+2023-10-09 17:09:38.145 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainModule
+2023-10-09 17:09:38.145 +08:00 [INF]         - Volo.Abp.Caching.AbpCachingModule
+2023-10-09 17:09:38.146 +08:00 [INF]           - Volo.Abp.Serialization.AbpSerializationModule
+2023-10-09 17:09:38.146 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityDomainModule
+2023-10-09 17:09:38.147 +08:00 [INF]         - Volo.Abp.Users.AbpUsersDomainModule
+2023-10-09 17:09:38.147 +08:00 [INF]       - Volo.Abp.PermissionManagement.Identity.AbpPermissionManagementDomainIdentityModule
+2023-10-09 17:09:38.148 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainModule
+2023-10-09 17:09:38.149 +08:00 [INF]       - Volo.Abp.IdentityServer.AbpIdentityServerDomainModule
+2023-10-09 17:09:38.149 +08:00 [INF]       - Volo.Abp.PermissionManagement.IdentityServer.AbpPermissionManagementDomainIdentityServerModule
+2023-10-09 17:09:38.150 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementDomainModule
+2023-10-09 17:09:38.150 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementDomainModule
+2023-10-09 17:09:38.151 +08:00 [INF]       - Volo.Abp.Emailing.AbpEmailingModule
+2023-10-09 17:09:38.151 +08:00 [INF]         - Volo.Abp.TextTemplating.AbpTextTemplatingModule
+2023-10-09 17:09:38.152 +08:00 [INF]           - Volo.Abp.TextTemplating.Scriban.AbpTextTemplatingScribanModule
+2023-10-09 17:09:38.153 +08:00 [INF]             - Volo.Abp.TextTemplating.AbpTextTemplatingCoreModule
+2023-10-09 17:09:38.153 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainModule
+2023-10-09 17:09:38.154 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementDomainModule
+2023-10-09 17:09:38.154 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementDomainModule
+2023-10-09 17:09:38.155 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementDomainModule
+2023-10-09 17:09:38.155 +08:00 [INF]       - WarehouseManagement.WarehouseManagementDomainModule
+2023-10-09 17:09:38.156 +08:00 [INF]     - Volo.Abp.Identity.EntityFrameworkCore.AbpIdentityEntityFrameworkCoreModule
+2023-10-09 17:09:38.156 +08:00 [INF]       - Volo.Abp.Users.EntityFrameworkCore.AbpUsersEntityFrameworkCoreModule
+2023-10-09 17:09:38.157 +08:00 [INF]         - Volo.Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule
+2023-10-09 17:09:38.157 +08:00 [INF]     - Volo.Abp.IdentityServer.EntityFrameworkCore.AbpIdentityServerEntityFrameworkCoreModule
+2023-10-09 17:09:38.157 +08:00 [INF]     - Volo.Abp.PermissionManagement.EntityFrameworkCore.AbpPermissionManagementEntityFrameworkCoreModule
+2023-10-09 17:09:38.158 +08:00 [INF]     - Volo.Abp.SettingManagement.EntityFrameworkCore.AbpSettingManagementEntityFrameworkCoreModule
+2023-10-09 17:09:38.158 +08:00 [INF]     - Volo.Abp.EntityFrameworkCore.MySQL.AbpEntityFrameworkCoreMySQLModule
+2023-10-09 17:09:38.159 +08:00 [INF]     - Volo.Abp.BackgroundJobs.EntityFrameworkCore.AbpBackgroundJobsEntityFrameworkCoreModule
+2023-10-09 17:09:38.159 +08:00 [INF]     - Volo.Abp.AuditLogging.EntityFrameworkCore.AbpAuditLoggingEntityFrameworkCoreModule
+2023-10-09 17:09:38.160 +08:00 [INF]     - Volo.Abp.TenantManagement.EntityFrameworkCore.AbpTenantManagementEntityFrameworkCoreModule
+2023-10-09 17:09:38.160 +08:00 [INF]     - Volo.Abp.FeatureManagement.EntityFrameworkCore.AbpFeatureManagementEntityFrameworkCoreModule
+2023-10-09 17:09:38.161 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.EntityFrameworkCore.DataDictionaryManagementEntityFrameworkCoreModule
+2023-10-09 17:09:38.161 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.EntityFrameworkCore.NotificationManagementEntityFrameworkCoreModule
+2023-10-09 17:09:38.162 +08:00 [INF]     - Lion.AbpPro.FileManagement.EntityFrameworkCore.FileManagementEntityFrameworkCoreModule
+2023-10-09 17:09:38.162 +08:00 [INF]     - Lion.AbpPro.BookManagement.EntityFrameworkCore.BookManagementEntityFrameworkCoreModule
+2023-10-09 17:09:38.162 +08:00 [INF]     - WarehouseManagement.EntityFrameworkCore.WarehouseManagementEntityFrameworkCoreModule
+2023-10-09 17:09:38.163 +08:00 [INF]   - Volo.Abp.AspNetCore.Authentication.JwtBearer.AbpAspNetCoreAuthenticationJwtBearerModule
+2023-10-09 17:09:38.163 +08:00 [INF]   - Volo.Abp.AspNetCore.Serilog.AbpAspNetCoreSerilogModule
+2023-10-09 17:09:38.164 +08:00 [INF]   - Volo.Abp.Account.Web.AbpAccountWebModule
+2023-10-09 17:09:38.165 +08:00 [INF]     - Volo.Abp.Identity.AspNetCore.AbpIdentityAspNetCoreModule
+2023-10-09 17:09:38.165 +08:00 [INF]   - Volo.Abp.BackgroundJobs.Hangfire.AbpBackgroundJobsHangfireModule
+2023-10-09 17:09:38.166 +08:00 [INF]     - Volo.Abp.Hangfire.AbpHangfireModule
+2023-10-09 17:09:38.166 +08:00 [INF]   - Lion.AbpPro.AbpProApplicationModule
+2023-10-09 17:09:38.167 +08:00 [INF]     - Volo.Abp.Account.AbpAccountApplicationModule
+2023-10-09 17:09:38.167 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityApplicationModule
+2023-10-09 17:09:38.168 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationModule
+2023-10-09 17:09:38.168 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementApplicationModule
+2023-10-09 17:09:38.169 +08:00 [INF]     - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationModule
+2023-10-09 17:09:38.169 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementApplicationModule
+2023-10-09 17:09:38.170 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationModule
+2023-10-09 17:09:38.170 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationModule
+2023-10-09 17:09:38.171 +08:00 [INF]       - Volo.Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule
+2023-10-09 17:09:38.171 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementApplicationModule
+2023-10-09 17:09:38.172 +08:00 [INF]       - Volo.Abp.BlobStoring.Aliyun.AbpBlobStoringAliyunModule
+2023-10-09 17:09:38.172 +08:00 [INF]         - Volo.Abp.BlobStoring.AbpBlobStoringModule
+2023-10-09 17:09:38.172 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementApplicationModule
+2023-10-09 17:09:38.173 +08:00 [INF]     - WarehouseManagement.WarehouseManagementApplicationModule
+2023-10-09 17:09:38.173 +08:00 [INF]   - Lion.AbpPro.CAP.AbpProAbpCapModule
+2023-10-09 17:09:38.174 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.Theme.Basic.AbpAspNetCoreMvcUiBasicThemeModule
+2023-10-09 17:09:38.174 +08:00 [INF]   - Volo.Abp.Caching.StackExchangeRedis.AbpCachingStackExchangeRedisModule
+2023-10-09 17:09:38.498 +08:00 [INF] DB tables already exist. Exit install
+2023-10-09 17:09:38.525 +08:00 [INF] Starting Hangfire Server using job storage: 'Server: localhost@dwwms'
+2023-10-09 17:09:38.528 +08:00 [INF] Using the following options for SQL Server job storage:
+2023-10-09 17:09:38.529 +08:00 [INF]     Queue poll interval: 00:00:15.
+2023-10-09 17:09:38.529 +08:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2023-10-09 17:09:38.749 +08:00 [INF] Server laptop-1bo4k28d:22248:8883ae7d successfully announced in 187.8661 ms
+2023-10-09 17:09:38.757 +08:00 [INF] Server laptop-1bo4k28d:22248:8883ae7d is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2023-10-09 17:09:38.871 +08:00 [INF] Server laptop-1bo4k28d:22248:8883ae7d all the dispatchers started
+2023-10-09 17:09:39.043 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: LAPTOP-1BO4K28D_bcd8d43ddf5241db850e97df6053db02
+2023-10-09 17:09:39.096 +08:00 [INF] Connected to Redis.
+2023-10-09 17:09:39.096 +08:00 [INF] Initialized all ABP modules.
+2023-10-09 17:09:39.181 +08:00 [INF] Now listening on: http://[::]:5000
+2023-10-09 17:09:39.185 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2023-10-09 17:09:39.186 +08:00 [INF] Hosting environment: Development
+2023-10-09 17:09:39.187 +08:00 [INF] Content root path: D:\Project\daer\host\aspnet-core\services\host\Lion.AbpPro.HttpApi.Host

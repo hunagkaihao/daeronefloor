@@ -1,0 +1,1110 @@
+2023-12-26 05:00:52.819 +08:00 [ERR] Execution Worker is in the Failed state now due to an exception, execution will be retried no more than in 00:00:16
+MySqlConnector.MySqlException (0x80004005): SSL Authentication Error
+ ---> System.Security.Authentication.AuthenticationException: Authentication failed because the remote party sent a TLS alert: 'IllegalParameter'.
+ ---> System.ComponentModel.Win32Exception (0x80090326): 接收到的消息异常，或格式不正确。
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](TIOAdapter adapter, Boolean receiveFirst, Byte[] reAuthenticationData, Boolean isApm)
+   at System.Net.Security.SslStream.AuthenticateAsClient(SslClientAuthenticationOptions sslClientAuthenticationOptions)
+   at MySqlConnector.Core.ServerSession.InitSslAsync(ProtocolCapabilities serverCapabilities, ConnectionSettings cs, MySqlConnection connection, SslProtocols sslProtocols, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 1429
+   at MySqlConnector.Core.ServerSession.InitSslAsync(ProtocolCapabilities serverCapabilities, ConnectionSettings cs, MySqlConnection connection, SslProtocols sslProtocols, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 1461
+   at MySqlConnector.Core.ServerSession.ConnectAsync(ConnectionSettings cs, MySqlConnection connection, Int32 startTickCount, ILoadBalancer loadBalancer, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 485
+   at MySqlConnector.Core.ConnectionPool.ConnectSessionAsync(MySqlConnection connection, String logMessage, Int32 startTickCount, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 363
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int32 startTickCount, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 94
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int32 startTickCount, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 124
+   at MySqlConnector.MySqlConnection.CreateSessionAsync(ConnectionPool pool, Int32 startTickCount, Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 911
+   at MySqlConnector.MySqlConnection.OpenAsync(Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 405
+   at MySqlConnector.MySqlConnection.Open() in /_/src/MySqlConnector/MySqlConnection.cs:line 369
+   at Hangfire.MySql.JobQueue.MySqlJobQueue.Dequeue(String[] queues, CancellationToken cancellationToken)
+   at Hangfire.MySql.MySqlStorageConnection.FetchNextJob(String[] queues, CancellationToken cancellationToken)
+   at Hangfire.Server.Worker.Execute(BackgroundProcessContext context)
+   at Hangfire.Server.BackgroundProcessDispatcherBuilder.ExecuteProcess(Guid executionId, Object state)
+   at Hangfire.Processing.BackgroundExecution.Run(Action`2 callback, Object state)
+2023-12-26 09:09:52.228 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 09:09:52.231 +08:00 [INF] CORS policy execution successful.
+2023-12-26 09:09:52.234 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 6.4675ms
+2023-12-26 09:09:52.236 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 09:09:52.237 +08:00 [INF] CORS policy execution successful.
+2023-12-26 09:09:52.240 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 09:09:52.244 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 09:09:52.302 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 09:09:52.385 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 09:09:52.406 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 09:09:52.425 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 119.6375ms.
+2023-12-26 09:09:52.429 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 09:09:52.431 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 183.7721ms
+2023-12-26 09:09:52.432 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 09:09:52.494 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 257.9950ms
+2023-12-26 14:17:35.981 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:17:35.987 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:17:35.989 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 7.8336ms
+2023-12-26 14:17:35.990 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:17:35.991 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:17:35.999 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:17:36.002 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:17:36.027 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:17:36.075 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:17:36.109 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:17:36.127 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 96.8045ms.
+2023-12-26 14:17:36.134 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:17:36.136 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 131.5599ms
+2023-12-26 14:17:36.137 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:17:36.169 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 179.0092ms
+2023-12-26 14:17:42.039 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:17:42.041 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:17:42.042 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 3.2237ms
+2023-12-26 14:17:42.043 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:17:42.045 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:17:42.052 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:17:42.053 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:17:42.074 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:17:42.121 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:17:42.139 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:17:42.153 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 76.0357ms.
+2023-12-26 14:17:42.156 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:17:42.158 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 101.5457ms
+2023-12-26 14:17:42.159 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:17:42.186 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 142.9134ms
+2023-12-26 14:18:01.637 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:18:01.638 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:18:01.639 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 2.1544ms
+2023-12-26 14:18:01.640 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:18:01.641 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:18:01.644 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:18:01.647 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:18:01.662 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:18:01.700 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:18:01.743 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:18:01.758 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 93.1131ms.
+2023-12-26 14:18:01.762 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:18:01.764 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 114.9013ms
+2023-12-26 14:18:01.765 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:18:01.798 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 157.1816ms
+2023-12-26 14:18:46.424 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - -
+2023-12-26 14:18:46.428 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:18:46.429 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - - - 204 - - 4.8583ms
+2023-12-26 14:18:46.430 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64
+2023-12-26 14:18:46.435 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:18:46.438 +08:00 [INF] Executing endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:18:46.448 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Cells", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Cells.Dto.CellDto]] GetPagingListAsync(WarehouseManagement.Cells.Dto.PagingCellListInput) on controller WarehouseManagement.Cells.CellsController (WarehouseManagement.HttpApi).
+2023-12-26 14:18:46.536 +08:00 [INF] Executing action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:18:46.574 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:18:46.594 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:18:46.735 +08:00 [INF] Executed action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 196.7752ms.
+2023-12-26 14:18:46.756 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Cells.Dto.CellDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:18:46.764 +08:00 [INF] Executed action WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 313.9778ms
+2023-12-26 14:18:46.766 +08:00 [INF] Executed endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:18:46.798 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64 - 200 - application/json;+charset=utf-8 367.4048ms
+2023-12-26 14:18:47.822 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/page - -
+2023-12-26 14:18:47.824 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:18:47.826 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/page - - - 204 - - 3.8998ms
+2023-12-26 14:18:47.827 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 41
+2023-12-26 14:18:47.831 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:18:47.834 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:18:47.837 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto]] GetPagingListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxListInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-12-26 14:18:47.990 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:18:48.097 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 106.2983ms.
+2023-12-26 14:18:48.117 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:18:48.124 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 285.3584ms
+2023-12-26 14:18:48.125 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:18:48.163 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 41 - 200 - application/json;+charset=utf-8 335.8399ms
+2023-12-26 14:21:26.203 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:21:26.205 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:21:26.205 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 2.2918ms
+2023-12-26 14:21:26.206 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:21:26.207 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:21:26.209 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:21:26.209 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:21:26.225 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:21:26.285 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:21:26.306 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:21:26.319 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 91.622ms.
+2023-12-26 14:21:26.323 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:21:26.324 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 113.0186ms
+2023-12-26 14:21:26.325 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:21:26.355 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 148.5105ms
+2023-12-26 14:21:50.193 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:21:50.194 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:21:50.196 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 3.1419ms
+2023-12-26 14:21:50.197 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:21:50.198 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:21:50.200 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:21:50.201 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:21:50.214 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:21:50.245 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:21:50.261 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:21:50.273 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 56.9563ms.
+2023-12-26 14:21:50.275 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:21:50.277 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 74.4555ms
+2023-12-26 14:21:50.278 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:21:50.299 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 101.5814ms
+2023-12-26 14:22:12.192 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:22:12.193 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:22:12.194 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 2.0102ms
+2023-12-26 14:22:12.196 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:22:12.199 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:22:12.200 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:22:12.201 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:22:12.217 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:22:12.246 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:22:12.262 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:22:12.273 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 53.5323ms.
+2023-12-26 14:22:12.275 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:22:12.276 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 74.0769ms
+2023-12-26 14:22:12.277 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:22:12.297 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 101.4889ms
+2023-12-26 14:22:37.011 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:22:37.020 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:22:37.022 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 9.1786ms
+2023-12-26 14:22:37.023 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:22:37.024 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:22:37.028 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:22:37.029 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:22:37.085 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:22:37.150 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:22:37.178 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:22:37.195 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 108.8844ms.
+2023-12-26 14:22:37.199 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:22:37.200 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 169.1517ms
+2023-12-26 14:22:37.201 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:22:37.238 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 215.1458ms
+2023-12-26 14:22:48.201 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:22:48.202 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:22:48.203 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 2.4455ms
+2023-12-26 14:22:48.205 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:22:48.207 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:22:48.209 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:22:48.210 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:22:48.227 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:22:48.262 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:22:48.279 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:22:48.290 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 60.2276ms.
+2023-12-26 14:22:48.292 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:22:48.294 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 82.6139ms
+2023-12-26 14:22:48.295 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:22:48.316 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 111.2477ms
+2023-12-26 14:23:07.198 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:23:07.200 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:23:07.201 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 2.6782ms
+2023-12-26 14:23:07.202 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:23:07.205 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:23:07.206 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:23:07.207 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:23:07.224 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:23:07.284 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:23:07.306 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:23:07.322 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 97.1059ms.
+2023-12-26 14:23:07.325 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:23:07.326 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 117.8574ms
+2023-12-26 14:23:07.327 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:23:07.357 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 154.7066ms
+2023-12-26 14:23:32.189 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:23:32.190 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:23:32.192 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 3.5891ms
+2023-12-26 14:23:32.194 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:23:32.196 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:23:32.197 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:23:32.198 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:23:32.210 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:23:32.235 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:23:32.251 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:23:32.262 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 51.0432ms.
+2023-12-26 14:23:32.269 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:23:32.270 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 71.4742ms
+2023-12-26 14:23:32.271 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:23:32.292 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 98.6861ms
+2023-12-26 14:23:49.205 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:23:49.207 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:23:49.209 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 3.5746ms
+2023-12-26 14:23:49.210 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:23:49.211 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:23:49.214 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:23:49.216 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:23:49.229 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:23:49.258 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:23:49.284 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:23:49.297 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 66.703ms.
+2023-12-26 14:23:49.300 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:23:49.301 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 83.9449ms
+2023-12-26 14:23:49.301 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:23:49.333 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 123.2543ms
+2023-12-26 14:24:38.698 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:24:38.699 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:24:38.700 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 1.4363ms
+2023-12-26 14:24:38.701 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:24:38.702 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:24:38.704 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:24:38.705 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:24:38.719 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:24:38.759 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:24:38.776 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:24:38.788 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 66.8778ms.
+2023-12-26 14:24:38.792 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:24:38.793 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 86.6625ms
+2023-12-26 14:24:38.794 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:24:38.816 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 114.8552ms
+2023-12-26 14:25:17.956 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:25:17.957 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:25:17.960 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 3.6500ms
+2023-12-26 14:25:17.961 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:25:17.963 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:25:17.964 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:25:17.967 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:25:17.999 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:25:18.051 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:25:18.072 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:25:18.091 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 90.4624ms.
+2023-12-26 14:25:18.095 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:25:18.097 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 129.3513ms
+2023-12-26 14:25:18.098 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:25:18.132 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 170.8824ms
+2023-12-26 14:27:56.206 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:27:56.208 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:27:56.209 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 2.3536ms
+2023-12-26 14:27:56.210 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:27:56.211 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:27:56.213 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:27:56.214 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:27:56.229 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:27:56.288 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:27:56.308 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:27:56.320 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 88.0859ms.
+2023-12-26 14:27:56.322 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:27:56.323 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 107.8125ms
+2023-12-26 14:27:56.324 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:27:56.353 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 143.0995ms
+2023-12-26 14:28:44.208 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:28:44.210 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:28:44.211 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 2.5402ms
+2023-12-26 14:28:44.212 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:28:44.213 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:28:44.214 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:28:44.215 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:28:44.229 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:28:44.257 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:28:44.272 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:28:44.283 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 52.6872ms.
+2023-12-26 14:28:44.286 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:28:44.287 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 70.7906ms
+2023-12-26 14:28:44.288 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:28:44.315 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 103.0505ms
+2023-12-26 14:30:43.199 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:30:43.202 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:30:43.203 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 3.7288ms
+2023-12-26 14:30:43.204 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:30:43.205 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:30:43.206 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:30:43.207 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:30:43.222 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:30:43.249 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:30:43.264 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:30:43.276 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 52.1959ms.
+2023-12-26 14:30:43.278 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:30:43.279 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 71.1505ms
+2023-12-26 14:30:43.280 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:30:43.304 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 100.2728ms
+2023-12-26 14:30:53.212 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:30:53.213 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:30:53.214 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 2.6277ms
+2023-12-26 14:30:53.215 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:30:53.217 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:30:53.219 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:30:53.219 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:30:53.234 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:30:53.265 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:30:53.283 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:30:53.294 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 59.0248ms.
+2023-12-26 14:30:53.297 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:30:53.298 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 77.9666ms
+2023-12-26 14:30:53.299 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:30:53.320 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 105.0806ms
+2023-12-26 14:31:31.198 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:31:31.199 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:31:31.201 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 2.7866ms
+2023-12-26 14:31:31.202 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:31:31.204 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:31:31.206 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:31:31.209 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:31:31.223 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:31:31.284 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:31:31.304 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:31:31.315 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 88.9742ms.
+2023-12-26 14:31:31.318 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:31:31.319 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 108.9225ms
+2023-12-26 14:31:31.320 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:31:31.341 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 138.7880ms
+2023-12-26 14:32:07.069 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - -
+2023-12-26 14:32:07.070 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:32:07.072 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - - - 204 - - 3.0651ms
+2023-12-26 14:32:07.073 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64
+2023-12-26 14:32:07.074 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:32:07.075 +08:00 [INF] Executing endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:32:07.076 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Cells", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Cells.Dto.CellDto]] GetPagingListAsync(WarehouseManagement.Cells.Dto.PagingCellListInput) on controller WarehouseManagement.Cells.CellsController (WarehouseManagement.HttpApi).
+2023-12-26 14:32:07.091 +08:00 [INF] Executing action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:32:07.119 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:32:07.169 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:32:07.184 +08:00 [INF] Executed action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 91.7117ms.
+2023-12-26 14:32:07.188 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Cells.Dto.CellDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:32:07.189 +08:00 [INF] Executed action WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 112.1563ms
+2023-12-26 14:32:07.191 +08:00 [INF] Executed endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:32:07.214 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64 - 200 - application/json;+charset=utf-8 141.5304ms
+2023-12-26 14:32:28.302 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/TaskHiss/page - -
+2023-12-26 14:32:28.303 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:32:28.305 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/TaskHiss/page - - - 204 - - 3.5925ms
+2023-12-26 14:32:28.307 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/TaskHiss/page application/json 137
+2023-12-26 14:32:28.309 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:32:28.314 +08:00 [INF] Executing endpoint 'WarehouseManagement.TaskHiss.TaskHissController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:32:28.319 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "TaskHiss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.TaskHiss.Dto.TaskHisDto]] GetPagingListAsync(WarehouseManagement.TaskHiss.Dto.PagingTaskHisListInput) on controller WarehouseManagement.TaskHiss.TaskHissController (WarehouseManagement.HttpApi).
+2023-12-26 14:32:28.766 +08:00 [INF] Executing action method WarehouseManagement.TaskHiss.TaskHissController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:32:28.814 +08:00 [INF] Executed action method WarehouseManagement.TaskHiss.TaskHissController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 47.0527ms.
+2023-12-26 14:32:28.816 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.TaskHiss.Dto.TaskHisDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:32:28.818 +08:00 [INF] Executed action WarehouseManagement.TaskHiss.TaskHissController.GetPagingListAsync (WarehouseManagement.HttpApi) in 497.7913ms
+2023-12-26 14:32:28.820 +08:00 [INF] Executed endpoint 'WarehouseManagement.TaskHiss.TaskHissController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:32:28.841 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/TaskHiss/page application/json 137 - 200 - application/json;+charset=utf-8 533.8523ms
+2023-12-26 14:33:09.660 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:33:09.663 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:33:09.664 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 3.5660ms
+2023-12-26 14:33:09.665 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:33:09.666 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:33:09.667 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:33:09.668 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:33:09.681 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:33:09.722 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:33:09.739 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:33:09.752 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 69.465ms.
+2023-12-26 14:33:09.756 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:33:09.758 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 89.0397ms
+2023-12-26 14:33:09.759 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:33:09.789 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 124.4332ms
+2023-12-26 14:34:29.195 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:34:29.196 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:34:29.197 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 1.9281ms
+2023-12-26 14:34:29.198 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:34:29.199 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:34:29.200 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:34:29.201 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:34:29.215 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:34:29.241 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:34:29.281 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:34:29.297 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 80.6758ms.
+2023-12-26 14:34:29.300 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:34:29.301 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 98.861ms
+2023-12-26 14:34:29.302 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:34:29.329 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 130.2831ms
+2023-12-26 14:34:52.326 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:34:52.328 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:34:52.329 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 2.9404ms
+2023-12-26 14:34:52.331 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:34:52.332 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:34:52.335 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:34:52.337 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:34:52.351 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:34:52.385 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:34:52.403 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:34:52.416 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 64.6818ms.
+2023-12-26 14:34:52.419 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:34:52.420 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 81.1409ms
+2023-12-26 14:34:52.421 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:34:52.451 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 120.2718ms
+2023-12-26 14:34:54.170 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:34:54.172 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:34:54.173 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:34:54.174 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:34:54.191 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:34:54.223 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:34:54.240 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:34:54.253 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 61.0469ms.
+2023-12-26 14:34:54.256 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:34:54.257 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 81.927ms
+2023-12-26 14:34:54.258 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:34:54.284 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 113.9682ms
+2023-12-26 14:35:01.982 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:35:01.983 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:35:01.984 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 2.9990ms
+2023-12-26 14:35:01.986 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:35:01.987 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:35:01.989 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:35:01.991 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:35:02.023 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:35:02.072 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:35:02.168 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:35:02.184 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 159.6996ms.
+2023-12-26 14:35:02.189 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:35:02.190 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 197.6009ms
+2023-12-26 14:35:02.191 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:35:02.224 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 237.7138ms
+2023-12-26 14:35:04.052 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:35:04.055 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:35:04.056 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:35:04.058 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:35:04.071 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:35:04.115 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:35:04.151 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:35:04.167 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 94.8222ms.
+2023-12-26 14:35:04.170 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:35:04.172 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 113.1002ms
+2023-12-26 14:35:04.173 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:35:04.203 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 151.1746ms
+2023-12-26 14:35:05.295 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:35:05.298 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:35:05.300 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:35:05.301 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:35:05.318 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:35:05.359 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:35:05.380 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:35:05.393 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 73.4124ms.
+2023-12-26 14:35:05.397 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:35:05.398 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 96.1771ms
+2023-12-26 14:35:05.399 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:35:05.424 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 129.0271ms
+2023-12-26 14:35:08.950 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:35:08.951 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:35:08.952 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 1.7171ms
+2023-12-26 14:35:08.953 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:35:08.954 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:35:08.955 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:35:08.956 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:35:08.982 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:35:09.081 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:35:09.103 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:35:09.120 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 135.9064ms.
+2023-12-26 14:35:09.124 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:35:09.126 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 168.7052ms
+2023-12-26 14:35:09.127 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:35:09.164 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 211.2251ms
+2023-12-26 14:35:11.634 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:35:11.636 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:35:11.637 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:35:11.638 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:35:11.659 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:35:11.695 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:35:11.714 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:35:11.730 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 68.5119ms.
+2023-12-26 14:35:11.733 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:35:11.734 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 94.1046ms
+2023-12-26 14:35:11.735 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:35:11.762 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 128.9397ms
+2023-12-26 14:42:37.235 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:42:37.236 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:42:37.237 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 2.3683ms
+2023-12-26 14:42:37.238 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:42:37.240 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:42:37.242 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:42:37.243 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:42:37.259 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:42:37.300 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:42:37.323 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:42:37.334 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 74.7614ms.
+2023-12-26 14:42:37.340 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:42:37.341 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 96.8465ms
+2023-12-26 14:42:37.342 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:42:37.376 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 137.8618ms
+2023-12-26 14:42:43.504 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/page - -
+2023-12-26 14:42:43.506 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:42:43.507 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/page - - - 204 - - 3.1638ms
+2023-12-26 14:42:43.508 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114
+2023-12-26 14:42:43.509 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:42:43.510 +08:00 [INF] Executing endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:42:43.511 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StockTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StockTasks.Dto.StockTaskDto]] GetPagingListAsync(WarehouseManagement.StockTasks.Dto.PagingStockTaskListInput) on controller WarehouseManagement.StockTasks.StockTasksController (WarehouseManagement.HttpApi).
+2023-12-26 14:42:43.556 +08:00 [INF] Executing action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:42:43.583 +08:00 [INF] Executed action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 25.6022ms.
+2023-12-26 14:42:43.585 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StockTasks.Dto.StockTaskDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:42:43.586 +08:00 [INF] Executed action WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) in 74.2985ms
+2023-12-26 14:42:43.587 +08:00 [INF] Executed endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:42:43.614 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114 - 200 - application/json;+charset=utf-8 105.3746ms
+2023-12-26 14:44:10.206 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/page - -
+2023-12-26 14:44:10.207 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:44:10.208 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/page - - - 204 - - 2.0026ms
+2023-12-26 14:44:10.209 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114
+2023-12-26 14:44:10.209 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:44:10.211 +08:00 [INF] Executing endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:44:10.212 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StockTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StockTasks.Dto.StockTaskDto]] GetPagingListAsync(WarehouseManagement.StockTasks.Dto.PagingStockTaskListInput) on controller WarehouseManagement.StockTasks.StockTasksController (WarehouseManagement.HttpApi).
+2023-12-26 14:44:10.240 +08:00 [INF] Executing action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:44:10.267 +08:00 [INF] Executed action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 25.1838ms.
+2023-12-26 14:44:10.268 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StockTasks.Dto.StockTaskDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:44:10.270 +08:00 [INF] Executed action WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) in 56.8982ms
+2023-12-26 14:44:10.271 +08:00 [INF] Executed endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:44:10.298 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114 - 200 - application/json;+charset=utf-8 89.1493ms
+2023-12-26 14:44:40.199 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/page - -
+2023-12-26 14:44:40.201 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:44:40.201 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/page - - - 204 - - 2.7971ms
+2023-12-26 14:44:40.203 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114
+2023-12-26 14:44:40.204 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:44:40.205 +08:00 [INF] Executing endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:44:40.206 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StockTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StockTasks.Dto.StockTaskDto]] GetPagingListAsync(WarehouseManagement.StockTasks.Dto.PagingStockTaskListInput) on controller WarehouseManagement.StockTasks.StockTasksController (WarehouseManagement.HttpApi).
+2023-12-26 14:44:40.231 +08:00 [INF] Executing action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:44:40.252 +08:00 [INF] Executed action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 20.3315ms.
+2023-12-26 14:44:40.255 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StockTasks.Dto.StockTaskDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:44:40.255 +08:00 [INF] Executed action WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) in 48.5843ms
+2023-12-26 14:44:40.257 +08:00 [INF] Executed endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:44:40.280 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114 - 200 - application/json;+charset=utf-8 77.8002ms
+2023-12-26 14:45:13.216 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/page - -
+2023-12-26 14:45:13.218 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:45:13.219 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/page - - - 204 - - 2.5750ms
+2023-12-26 14:45:13.220 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114
+2023-12-26 14:45:13.221 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:45:13.223 +08:00 [INF] Executing endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:45:13.224 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StockTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StockTasks.Dto.StockTaskDto]] GetPagingListAsync(WarehouseManagement.StockTasks.Dto.PagingStockTaskListInput) on controller WarehouseManagement.StockTasks.StockTasksController (WarehouseManagement.HttpApi).
+2023-12-26 14:45:13.260 +08:00 [INF] Executing action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:45:13.284 +08:00 [INF] Executed action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 22.3179ms.
+2023-12-26 14:45:13.285 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StockTasks.Dto.StockTaskDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:45:13.286 +08:00 [INF] Executed action WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) in 61.3383ms
+2023-12-26 14:45:13.287 +08:00 [INF] Executed endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:45:13.313 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114 - 200 - application/json;+charset=utf-8 92.5167ms
+2023-12-26 14:45:55.231 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/page - -
+2023-12-26 14:45:55.233 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:45:55.234 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/page - - - 204 - - 2.5170ms
+2023-12-26 14:45:55.237 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114
+2023-12-26 14:45:55.238 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:45:55.241 +08:00 [INF] Executing endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:45:55.242 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StockTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StockTasks.Dto.StockTaskDto]] GetPagingListAsync(WarehouseManagement.StockTasks.Dto.PagingStockTaskListInput) on controller WarehouseManagement.StockTasks.StockTasksController (WarehouseManagement.HttpApi).
+2023-12-26 14:45:55.285 +08:00 [INF] Executing action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:45:55.329 +08:00 [INF] Executed action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 37.5469ms.
+2023-12-26 14:45:55.332 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StockTasks.Dto.StockTaskDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:45:55.333 +08:00 [INF] Executed action WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) in 88.0321ms
+2023-12-26 14:45:55.334 +08:00 [INF] Executed endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:45:55.367 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114 - 200 - application/json;+charset=utf-8 130.3414ms
+2023-12-26 14:46:18.224 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/page - -
+2023-12-26 14:46:18.225 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:46:18.226 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/page - - - 204 - - 2.3178ms
+2023-12-26 14:46:18.227 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114
+2023-12-26 14:46:18.228 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:46:18.230 +08:00 [INF] Executing endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:46:18.231 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StockTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StockTasks.Dto.StockTaskDto]] GetPagingListAsync(WarehouseManagement.StockTasks.Dto.PagingStockTaskListInput) on controller WarehouseManagement.StockTasks.StockTasksController (WarehouseManagement.HttpApi).
+2023-12-26 14:46:18.259 +08:00 [INF] Executing action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:46:18.287 +08:00 [INF] Executed action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 27.5105ms.
+2023-12-26 14:46:18.290 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StockTasks.Dto.StockTaskDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:46:18.291 +08:00 [INF] Executed action WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) in 59.3724ms
+2023-12-26 14:46:18.292 +08:00 [INF] Executed endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:46:18.315 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114 - 200 - application/json;+charset=utf-8 87.1635ms
+2023-12-26 14:46:29.244 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/page - -
+2023-12-26 14:46:29.245 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:46:29.246 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/page - - - 204 - - 1.8083ms
+2023-12-26 14:46:29.247 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114
+2023-12-26 14:46:29.247 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:46:29.249 +08:00 [INF] Executing endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:46:29.249 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StockTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StockTasks.Dto.StockTaskDto]] GetPagingListAsync(WarehouseManagement.StockTasks.Dto.PagingStockTaskListInput) on controller WarehouseManagement.StockTasks.StockTasksController (WarehouseManagement.HttpApi).
+2023-12-26 14:46:29.276 +08:00 [INF] Executing action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:46:29.301 +08:00 [INF] Executed action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 24.0418ms.
+2023-12-26 14:46:29.303 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StockTasks.Dto.StockTaskDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:46:29.305 +08:00 [INF] Executed action WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) in 54.6408ms
+2023-12-26 14:46:29.306 +08:00 [INF] Executed endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:46:29.328 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114 - 200 - application/json;+charset=utf-8 81.2232ms
+2023-12-26 14:47:28.625 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:47:28.627 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:47:28.627 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 1.7381ms
+2023-12-26 14:47:28.628 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:47:28.629 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:47:28.631 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:47:28.632 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:47:28.656 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:47:28.846 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:47:28.878 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:47:28.893 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 236.2019ms.
+2023-12-26 14:47:28.895 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:47:28.896 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 263.7896ms
+2023-12-26 14:47:28.897 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:47:28.934 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 305.2970ms
+2023-12-26 14:48:45.190 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:48:45.191 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:48:45.192 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 2.1271ms
+2023-12-26 14:48:45.194 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:48:45.195 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:48:45.197 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:48:45.199 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:48:45.216 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:48:45.248 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:48:45.263 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:48:45.274 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 56.5399ms.
+2023-12-26 14:48:45.276 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:48:45.277 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 76.1478ms
+2023-12-26 14:48:45.278 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:48:45.298 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 103.9910ms
+2023-12-26 14:49:20.196 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:49:20.197 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:49:20.197 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 1.6991ms
+2023-12-26 14:49:20.199 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:49:20.199 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:49:20.201 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:49:20.201 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:49:20.217 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:49:20.281 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:49:20.300 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:49:20.315 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 96.7001ms.
+2023-12-26 14:49:20.317 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:49:20.318 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 115.821ms
+2023-12-26 14:49:20.319 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:49:20.343 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 144.3365ms
+2023-12-26 14:50:05.206 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:50:05.208 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:50:05.209 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 2.6180ms
+2023-12-26 14:50:05.210 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:50:05.211 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:50:05.213 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:50:05.214 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:50:05.244 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:50:05.336 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:50:05.404 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:50:05.421 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 175.6634ms.
+2023-12-26 14:50:05.425 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:50:05.426 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 211.2591ms
+2023-12-26 14:50:05.427 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:50:05.459 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 248.6472ms
+2023-12-26 14:51:37.180 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 14:51:37.182 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:51:37.183 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 2.7551ms
+2023-12-26 14:51:37.184 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 14:51:37.185 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:51:37.187 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:51:37.188 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 14:51:37.202 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:51:37.243 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:51:37.261 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:51:37.274 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 70.5744ms.
+2023-12-26 14:51:37.277 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:51:37.278 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 89.439ms
+2023-12-26 14:51:37.279 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:51:37.306 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 122.5684ms
+2023-12-26 14:51:41.791 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - -
+2023-12-26 14:51:41.793 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:51:41.795 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - - - 204 - - 4.1346ms
+2023-12-26 14:51:41.796 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64
+2023-12-26 14:51:41.797 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:51:41.798 +08:00 [INF] Executing endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:51:41.799 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Cells", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Cells.Dto.CellDto]] GetPagingListAsync(WarehouseManagement.Cells.Dto.PagingCellListInput) on controller WarehouseManagement.Cells.CellsController (WarehouseManagement.HttpApi).
+2023-12-26 14:51:41.814 +08:00 [INF] Executing action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:51:41.864 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:51:41.883 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:51:41.897 +08:00 [INF] Executed action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 81.6902ms.
+2023-12-26 14:51:41.899 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Cells.Dto.CellDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:51:41.901 +08:00 [INF] Executed action WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 99.7672ms
+2023-12-26 14:51:41.902 +08:00 [INF] Executed endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:51:41.926 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64 - 200 - application/json;+charset=utf-8 130.1750ms
+2023-12-26 14:54:24.207 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - -
+2023-12-26 14:54:24.209 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:54:24.212 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - - - 204 - - 4.3628ms
+2023-12-26 14:54:24.213 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64
+2023-12-26 14:54:24.213 +08:00 [INF] CORS policy execution successful.
+2023-12-26 14:54:24.215 +08:00 [INF] Executing endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:54:24.216 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Cells", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Cells.Dto.CellDto]] GetPagingListAsync(WarehouseManagement.Cells.Dto.PagingCellListInput) on controller WarehouseManagement.Cells.CellsController (WarehouseManagement.HttpApi).
+2023-12-26 14:54:24.228 +08:00 [INF] Executing action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 14:54:24.255 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:54:24.271 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 14:54:24.282 +08:00 [INF] Executed action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 53.0347ms.
+2023-12-26 14:54:24.285 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Cells.Dto.CellDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 14:54:24.286 +08:00 [INF] Executed action WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 69.4625ms
+2023-12-26 14:54:24.287 +08:00 [INF] Executed endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 14:54:24.310 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64 - 200 - application/json;+charset=utf-8 97.3876ms
+2023-12-26 15:02:07.785 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - -
+2023-12-26 15:02:07.786 +08:00 [INF] CORS policy execution successful.
+2023-12-26 15:02:07.787 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - - - 204 - - 1.8329ms
+2023-12-26 15:02:07.788 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64
+2023-12-26 15:02:07.789 +08:00 [INF] CORS policy execution successful.
+2023-12-26 15:02:07.793 +08:00 [INF] Executing endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 15:02:07.794 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Cells", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Cells.Dto.CellDto]] GetPagingListAsync(WarehouseManagement.Cells.Dto.PagingCellListInput) on controller WarehouseManagement.Cells.CellsController (WarehouseManagement.HttpApi).
+2023-12-26 15:02:07.828 +08:00 [INF] Executing action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 15:02:07.886 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 15:02:07.919 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 15:02:07.938 +08:00 [INF] Executed action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 108.4654ms.
+2023-12-26 15:02:07.944 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Cells.Dto.CellDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 15:02:07.946 +08:00 [INF] Executed action WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 150.9325ms
+2023-12-26 15:02:07.948 +08:00 [INF] Executed endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 15:02:07.996 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64 - 200 - application/json;+charset=utf-8 208.3098ms
+2023-12-26 15:06:57.888 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - -
+2023-12-26 15:06:57.890 +08:00 [INF] CORS policy execution successful.
+2023-12-26 15:06:57.891 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - - - 204 - - 2.7878ms
+2023-12-26 15:06:57.893 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64
+2023-12-26 15:06:57.895 +08:00 [INF] CORS policy execution successful.
+2023-12-26 15:06:57.896 +08:00 [INF] Executing endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 15:06:57.897 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Cells", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Cells.Dto.CellDto]] GetPagingListAsync(WarehouseManagement.Cells.Dto.PagingCellListInput) on controller WarehouseManagement.Cells.CellsController (WarehouseManagement.HttpApi).
+2023-12-26 15:06:57.922 +08:00 [INF] Executing action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 15:06:58.007 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 15:06:58.032 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 15:06:58.051 +08:00 [INF] Executed action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 127.3468ms.
+2023-12-26 15:06:58.055 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Cells.Dto.CellDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 15:06:58.056 +08:00 [INF] Executed action WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 157.2372ms
+2023-12-26 15:06:58.058 +08:00 [INF] Executed endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 15:06:58.090 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64 - 200 - application/json;+charset=utf-8 196.6599ms
+2023-12-26 15:07:09.495 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - -
+2023-12-26 15:07:09.510 +08:00 [INF] CORS policy execution successful.
+2023-12-26 15:07:09.511 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - - - 204 - - 16.5746ms
+2023-12-26 15:07:09.513 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64
+2023-12-26 15:07:09.514 +08:00 [INF] CORS policy execution successful.
+2023-12-26 15:07:09.519 +08:00 [INF] Executing endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 15:07:09.526 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Cells", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Cells.Dto.CellDto]] GetPagingListAsync(WarehouseManagement.Cells.Dto.PagingCellListInput) on controller WarehouseManagement.Cells.CellsController (WarehouseManagement.HttpApi).
+2023-12-26 15:07:09.567 +08:00 [INF] Executing action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 15:07:09.629 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 15:07:09.691 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 15:07:09.713 +08:00 [INF] Executed action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 145.228ms.
+2023-12-26 15:07:09.718 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Cells.Dto.CellDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 15:07:09.720 +08:00 [INF] Executed action WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 192.1606ms
+2023-12-26 15:07:09.722 +08:00 [INF] Executed endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 15:07:09.774 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64 - 200 - application/json;+charset=utf-8 260.6200ms
+2023-12-26 15:07:35.137 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - -
+2023-12-26 15:07:35.138 +08:00 [INF] CORS policy execution successful.
+2023-12-26 15:07:35.139 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - - - 204 - - 1.4005ms
+2023-12-26 15:07:35.140 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64
+2023-12-26 15:07:35.141 +08:00 [INF] CORS policy execution successful.
+2023-12-26 15:07:35.143 +08:00 [INF] Executing endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 15:07:35.144 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Cells", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Cells.Dto.CellDto]] GetPagingListAsync(WarehouseManagement.Cells.Dto.PagingCellListInput) on controller WarehouseManagement.Cells.CellsController (WarehouseManagement.HttpApi).
+2023-12-26 15:07:35.167 +08:00 [INF] Executing action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 15:07:35.203 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 15:07:35.223 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 15:07:35.236 +08:00 [INF] Executed action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 68.4339ms.
+2023-12-26 15:07:35.239 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Cells.Dto.CellDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 15:07:35.240 +08:00 [INF] Executed action WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 95.4283ms
+2023-12-26 15:07:35.241 +08:00 [INF] Executed endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 15:07:35.270 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64 - 200 - application/json;+charset=utf-8 130.6723ms
+2023-12-26 15:08:28.816 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - -
+2023-12-26 15:08:28.818 +08:00 [INF] CORS policy execution successful.
+2023-12-26 15:08:28.819 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - - - 204 - - 2.4537ms
+2023-12-26 15:08:28.820 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64
+2023-12-26 15:08:28.821 +08:00 [INF] CORS policy execution successful.
+2023-12-26 15:08:28.823 +08:00 [INF] Executing endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 15:08:28.824 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Cells", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Cells.Dto.CellDto]] GetPagingListAsync(WarehouseManagement.Cells.Dto.PagingCellListInput) on controller WarehouseManagement.Cells.CellsController (WarehouseManagement.HttpApi).
+2023-12-26 15:08:28.852 +08:00 [INF] Executing action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 15:08:29.071 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 15:08:29.114 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 15:08:29.128 +08:00 [INF] Executed action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 274.9493ms.
+2023-12-26 15:08:29.132 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Cells.Dto.CellDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 15:08:29.133 +08:00 [INF] Executed action WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 307.1677ms
+2023-12-26 15:08:29.133 +08:00 [INF] Executed endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 15:08:29.172 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64 - 200 - application/json;+charset=utf-8 351.6219ms
+2023-12-26 15:09:37.820 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - -
+2023-12-26 15:09:37.821 +08:00 [INF] CORS policy execution successful.
+2023-12-26 15:09:37.823 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - - - 204 - - 2.9895ms
+2023-12-26 15:09:37.825 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64
+2023-12-26 15:09:37.826 +08:00 [INF] CORS policy execution successful.
+2023-12-26 15:09:37.828 +08:00 [INF] Executing endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 15:09:37.829 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Cells", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Cells.Dto.CellDto]] GetPagingListAsync(WarehouseManagement.Cells.Dto.PagingCellListInput) on controller WarehouseManagement.Cells.CellsController (WarehouseManagement.HttpApi).
+2023-12-26 15:09:37.858 +08:00 [INF] Executing action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 15:09:37.917 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 15:09:38.006 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 15:09:38.023 +08:00 [INF] Executed action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 162.5658ms.
+2023-12-26 15:09:38.027 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Cells.Dto.CellDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 15:09:38.028 +08:00 [INF] Executed action WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 197.607ms
+2023-12-26 15:09:38.029 +08:00 [INF] Executed endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 15:09:38.078 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64 - 200 - application/json;+charset=utf-8 253.7547ms
+2023-12-26 15:09:49.772 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - -
+2023-12-26 15:09:49.790 +08:00 [INF] CORS policy execution successful.
+2023-12-26 15:09:49.791 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - - - 204 - - 19.2059ms
+2023-12-26 15:09:49.804 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64
+2023-12-26 15:09:49.806 +08:00 [INF] CORS policy execution successful.
+2023-12-26 15:09:49.810 +08:00 [INF] Executing endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 15:09:49.811 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Cells", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Cells.Dto.CellDto]] GetPagingListAsync(WarehouseManagement.Cells.Dto.PagingCellListInput) on controller WarehouseManagement.Cells.CellsController (WarehouseManagement.HttpApi).
+2023-12-26 15:09:49.836 +08:00 [INF] Executing action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 15:09:49.898 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 15:09:49.939 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 15:09:49.981 +08:00 [INF] Executed action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 143.9103ms.
+2023-12-26 15:09:49.987 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Cells.Dto.CellDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 15:09:49.989 +08:00 [INF] Executed action WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 176.7587ms
+2023-12-26 15:09:49.990 +08:00 [INF] Executed endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 15:09:50.043 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64 - 200 - application/json;+charset=utf-8 239.2403ms
+2023-12-26 15:09:53.929 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-12-26 15:09:53.931 +08:00 [INF] CORS policy execution successful.
+2023-12-26 15:09:53.932 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 3.1625ms
+2023-12-26 15:09:53.934 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 15:09:53.937 +08:00 [INF] CORS policy execution successful.
+2023-12-26 15:09:53.938 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 15:09:53.942 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 15:09:53.986 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 15:09:54.022 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 15:09:54.040 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 15:09:54.056 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 67.4421ms.
+2023-12-26 15:09:54.060 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 15:09:54.061 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 115.5589ms
+2023-12-26 15:09:54.062 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 15:09:54.088 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 153.2604ms
+2023-12-26 15:09:56.778 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82
+2023-12-26 15:09:56.780 +08:00 [INF] CORS policy execution successful.
+2023-12-26 15:09:56.784 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 15:09:56.787 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-12-26 15:09:56.824 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-12-26 15:09:56.896 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 15:09:56.930 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-12-26 15:09:56.949 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 110.1495ms.
+2023-12-26 15:09:56.953 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-12-26 15:09:56.954 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 166.4295ms
+2023-12-26 15:09:56.955 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-12-26 15:09:56.992 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 82 - 200 - application/json;+charset=utf-8 214.6161ms

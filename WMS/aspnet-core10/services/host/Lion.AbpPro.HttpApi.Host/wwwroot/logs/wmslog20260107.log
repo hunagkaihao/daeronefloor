@@ -1,0 +1,8 @@
+2026-01-07 14:50:17.120 +08:00 [INF] Starting default Dispatcher
+2026-01-07 14:50:17.192 +08:00 [INF] Starting the processing server.
+2026-01-07 14:50:17.194 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleEto.Deleted
+2026-01-07 14:50:17.196 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleNameChangedEto
+2026-01-07 14:50:17.196 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 MyApp.StockTask.Completed
+2026-01-07 14:50:17.197 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Lion.AbpPro.NotificationManagement.Notifications.DistributedEvents.CreatedNotificationDistributedEvent
+2026-01-07 14:50:17.217 +08:00 [INF] ### CAP started!
+2026-01-07 14:50:17.219 +08:00 [INF] PreCallTask后台服务已启动，每5秒检查一次库位92-3-1状态

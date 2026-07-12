@@ -1,0 +1,1481 @@
+2023-11-20 10:43:34.045 +08:00 [INF] Starting default Dispatcher
+2023-11-20 10:43:34.175 +08:00 [INF] Starting the processing server.
+2023-11-20 10:43:34.180 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleEto.Deleted
+2023-11-20 10:43:34.181 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleNameChangedEto
+2023-11-20 10:43:34.182 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 MyApp.StockTask.Completed
+2023-11-20 10:43:34.183 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Lion.AbpPro.NotificationManagement.Notifications.DistributedEvents.CreatedNotificationDistributedEvent
+2023-11-20 10:43:34.231 +08:00 [INF] ### CAP started!
+2023-11-20 10:43:34.316 +08:00 [INF] Loaded ABP modules:
+2023-11-20 10:43:34.321 +08:00 [INF] - Lion.AbpPro.AbpProHttpApiHostModule
+2023-11-20 10:43:34.323 +08:00 [INF]   - Lion.AbpPro.AbpProHttpApiModule
+2023-11-20 10:43:34.324 +08:00 [INF]     - Lion.AbpPro.AbpProApplicationContractsModule
+2023-11-20 10:43:34.325 +08:00 [INF]       - Lion.AbpPro.AbpProDomainSharedModule
+2023-11-20 10:43:34.327 +08:00 [INF]         - Volo.Abp.AuditLogging.AbpAuditLoggingDomainSharedModule
+2023-11-20 10:43:34.330 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainSharedModule
+2023-11-20 10:43:34.331 +08:00 [INF]         - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainSharedModule
+2023-11-20 10:43:34.332 +08:00 [INF]           - Volo.Abp.Validation.AbpValidationModule
+2023-11-20 10:43:34.332 +08:00 [INF]             - Volo.Abp.Validation.AbpValidationAbstractionsModule
+2023-11-20 10:43:34.333 +08:00 [INF]             - Volo.Abp.Localization.AbpLocalizationModule
+2023-11-20 10:43:34.334 +08:00 [INF]               - Volo.Abp.VirtualFileSystem.AbpVirtualFileSystemModule
+2023-11-20 10:43:34.335 +08:00 [INF]               - Volo.Abp.Settings.AbpSettingsModule
+2023-11-20 10:43:34.336 +08:00 [INF]                 - Volo.Abp.Localization.AbpLocalizationAbstractionsModule
+2023-11-20 10:43:34.337 +08:00 [INF]                 - Volo.Abp.Security.AbpSecurityModule
+2023-11-20 10:43:34.338 +08:00 [INF]                 - Volo.Abp.MultiTenancy.AbpMultiTenancyModule
+2023-11-20 10:43:34.340 +08:00 [INF]                   - Volo.Abp.Data.AbpDataModule
+2023-11-20 10:43:34.341 +08:00 [INF]                     - Volo.Abp.ObjectExtending.AbpObjectExtendingModule
+2023-11-20 10:43:34.342 +08:00 [INF]                     - Volo.Abp.Uow.AbpUnitOfWorkModule
+2023-11-20 10:43:34.343 +08:00 [INF]                     - Volo.Abp.EventBus.Abstractions.AbpEventBusAbstractionsModule
+2023-11-20 10:43:34.344 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityDomainSharedModule
+2023-11-20 10:43:34.344 +08:00 [INF]           - Volo.Abp.Users.AbpUsersDomainSharedModule
+2023-11-20 10:43:34.345 +08:00 [INF]           - Volo.Abp.Features.AbpFeaturesModule
+2023-11-20 10:43:34.346 +08:00 [INF]             - Volo.Abp.Authorization.AbpAuthorizationAbstractionsModule
+2023-11-20 10:43:34.347 +08:00 [INF]         - Volo.Abp.IdentityServer.AbpIdentityServerDomainSharedModule
+2023-11-20 10:43:34.348 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainSharedModule
+2023-11-20 10:43:34.349 +08:00 [INF]         - Volo.Abp.SettingManagement.AbpSettingManagementDomainSharedModule
+2023-11-20 10:43:34.350 +08:00 [INF]         - Volo.Abp.TenantManagement.AbpTenantManagementDomainSharedModule
+2023-11-20 10:43:34.351 +08:00 [INF]         - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainSharedModule
+2023-11-20 10:43:34.352 +08:00 [INF]         - Lion.AbpPro.FileManagement.FileManagementDomainSharedModule
+2023-11-20 10:43:34.353 +08:00 [INF]         - Lion.AbpPro.BookManagement.BookManagementDomainSharedModule
+2023-11-20 10:43:34.354 +08:00 [INF]         - WarehouseManagement.WarehouseManagementDomainSharedModule
+2023-11-20 10:43:34.355 +08:00 [INF]       - Volo.Abp.Account.AbpAccountApplicationContractsModule
+2023-11-20 10:43:34.356 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityApplicationContractsModule
+2023-11-20 10:43:34.357 +08:00 [INF]           - Volo.Abp.Users.AbpUsersAbstractionModule
+2023-11-20 10:43:34.358 +08:00 [INF]             - Volo.Abp.EventBus.AbpEventBusModule
+2023-11-20 10:43:34.359 +08:00 [INF]               - Volo.Abp.Json.AbpJsonModule
+2023-11-20 10:43:34.360 +08:00 [INF]                 - Volo.Abp.Timing.AbpTimingModule
+2023-11-20 10:43:34.361 +08:00 [INF]               - Volo.Abp.Guids.AbpGuidsModule
+2023-11-20 10:43:34.361 +08:00 [INF]               - Volo.Abp.BackgroundWorkers.AbpBackgroundWorkersModule
+2023-11-20 10:43:34.362 +08:00 [INF]                 - Volo.Abp.Threading.AbpThreadingModule
+2023-11-20 10:43:34.368 +08:00 [INF]               - Volo.Abp.DistributedLocking.AbpDistributedLockingAbstractionsModule
+2023-11-20 10:43:34.369 +08:00 [INF]           - Volo.Abp.Authorization.AbpAuthorizationModule
+2023-11-20 10:43:34.370 +08:00 [INF]           - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationContractsModule
+2023-11-20 10:43:34.372 +08:00 [INF]             - Volo.Abp.Application.AbpDddApplicationContractsModule
+2023-11-20 10:43:34.373 +08:00 [INF]               - Volo.Abp.Auditing.AbpAuditingContractsModule
+2023-11-20 10:43:34.449 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationContractsModule
+2023-11-20 10:43:34.451 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementApplicationContractsModule
+2023-11-20 10:43:34.452 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementApplicationContractsModule
+2023-11-20 10:43:34.588 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationContractsModule
+2023-11-20 10:43:34.612 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementApplicationContractsModule
+2023-11-20 10:43:34.613 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementApplicationContractsModule
+2023-11-20 10:43:34.614 +08:00 [INF]       - WarehouseManagement.WarehouseManagementApplicationContractsModule
+2023-11-20 10:43:34.614 +08:00 [INF]     - Volo.Abp.Account.AbpAccountHttpApiModule
+2023-11-20 10:43:34.615 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityHttpApiModule
+2023-11-20 10:43:34.617 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcModule
+2023-11-20 10:43:34.620 +08:00 [INF]           - Volo.Abp.AspNetCore.AbpAspNetCoreModule
+2023-11-20 10:43:34.623 +08:00 [INF]             - Volo.Abp.Auditing.AbpAuditingModule
+2023-11-20 10:43:34.625 +08:00 [INF]             - Volo.Abp.Http.AbpHttpModule
+2023-11-20 10:43:34.626 +08:00 [INF]               - Volo.Abp.Http.AbpHttpAbstractionsModule
+2023-11-20 10:43:34.627 +08:00 [INF]               - Volo.Abp.Minify.AbpMinifyModule
+2023-11-20 10:43:34.629 +08:00 [INF]             - Volo.Abp.ExceptionHandling.AbpExceptionHandlingModule
+2023-11-20 10:43:34.629 +08:00 [INF]           - Volo.Abp.ApiVersioning.AbpApiVersioningAbstractionsModule
+2023-11-20 10:43:34.630 +08:00 [INF]           - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcContractsModule
+2023-11-20 10:43:34.631 +08:00 [INF]           - Volo.Abp.UI.Navigation.AbpUiNavigationModule
+2023-11-20 10:43:34.631 +08:00 [INF]             - Volo.Abp.UI.AbpUiModule
+2023-11-20 10:43:34.632 +08:00 [INF]           - Volo.Abp.GlobalFeatures.AbpGlobalFeaturesModule
+2023-11-20 10:43:34.632 +08:00 [INF]           - Volo.Abp.Application.AbpDddApplicationModule
+2023-11-20 10:43:34.633 +08:00 [INF]             - Volo.Abp.Domain.AbpDddDomainModule
+2023-11-20 10:43:34.634 +08:00 [INF]               - Volo.Abp.ObjectMapping.AbpObjectMappingModule
+2023-11-20 10:43:34.634 +08:00 [INF]               - Volo.Abp.Specifications.AbpSpecificationsModule
+2023-11-20 10:43:34.635 +08:00 [INF]     - Volo.Abp.PermissionManagement.HttpApi.AbpPermissionManagementHttpApiModule
+2023-11-20 10:43:34.642 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementHttpApiModule
+2023-11-20 10:43:34.645 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementHttpApiModule
+2023-11-20 10:43:34.646 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementHttpApiModule
+2023-11-20 10:43:34.646 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementHttpApiModule
+2023-11-20 10:43:34.647 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementHttpApiModule
+2023-11-20 10:43:34.647 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationContractsModule
+2023-11-20 10:43:34.648 +08:00 [INF]         - Lion.AbpPro.NotificationManagement.NotificationManagementDomainSharedModule
+2023-11-20 10:43:34.648 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementHttpApiModule
+2023-11-20 10:43:34.649 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementHttpApiModule
+2023-11-20 10:43:34.649 +08:00 [INF]     - WarehouseManagement.WarehouseManagementHttpApiModule
+2023-11-20 10:43:34.650 +08:00 [INF]   - Lion.AbpPro.Shared.Hosting.Microservices.SharedHostingMicroserviceModule
+2023-11-20 10:43:34.650 +08:00 [INF]     - Volo.Abp.Swashbuckle.AbpSwashbuckleModule
+2023-11-20 10:43:34.651 +08:00 [INF]     - Volo.Abp.Autofac.AbpAutofacModule
+2023-11-20 10:43:34.652 +08:00 [INF]       - Volo.Abp.Castle.AbpCastleCoreModule
+2023-11-20 10:43:34.655 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.MultiTenancy.AbpAspNetCoreMvcUiMultiTenancyModule
+2023-11-20 10:43:34.656 +08:00 [INF]     - Volo.Abp.AspNetCore.Mvc.UI.Theme.Shared.AbpAspNetCoreMvcUiThemeSharedModule
+2023-11-20 10:43:34.656 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Bootstrap.AbpAspNetCoreMvcUiBootstrapModule
+2023-11-20 10:43:34.657 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.AbpAspNetCoreMvcUiModule
+2023-11-20 10:43:34.658 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Packages.AbpAspNetCoreMvcUiPackagesModule
+2023-11-20 10:43:34.658 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingAbstractionsModule
+2023-11-20 10:43:34.659 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Widgets.AbpAspNetCoreMvcUiWidgetsModule
+2023-11-20 10:43:34.660 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingModule
+2023-11-20 10:43:34.661 +08:00 [INF]     - Volo.Abp.AspNetCore.MultiTenancy.AbpAspNetCoreMultiTenancyModule
+2023-11-20 10:43:34.662 +08:00 [INF]   - Lion.AbpPro.EntityFrameworkCore.AbpProEntityFrameworkCoreModule
+2023-11-20 10:43:34.663 +08:00 [INF]     - Lion.AbpPro.AbpProDomainModule
+2023-11-20 10:43:34.663 +08:00 [INF]       - Volo.Abp.AuditLogging.AbpAuditLoggingDomainModule
+2023-11-20 10:43:34.664 +08:00 [INF]       - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainModule
+2023-11-20 10:43:34.665 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsModule
+2023-11-20 10:43:34.666 +08:00 [INF]           - Volo.Abp.BackgroundJobs.AbpBackgroundJobsAbstractionsModule
+2023-11-20 10:43:34.667 +08:00 [INF]         - Volo.Abp.AutoMapper.AbpAutoMapperModule
+2023-11-20 10:43:34.668 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainModule
+2023-11-20 10:43:34.669 +08:00 [INF]         - Volo.Abp.Caching.AbpCachingModule
+2023-11-20 10:43:34.670 +08:00 [INF]           - Volo.Abp.Serialization.AbpSerializationModule
+2023-11-20 10:43:34.671 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityDomainModule
+2023-11-20 10:43:34.672 +08:00 [INF]         - Volo.Abp.Users.AbpUsersDomainModule
+2023-11-20 10:43:34.672 +08:00 [INF]       - Volo.Abp.PermissionManagement.Identity.AbpPermissionManagementDomainIdentityModule
+2023-11-20 10:43:34.673 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainModule
+2023-11-20 10:43:34.674 +08:00 [INF]       - Volo.Abp.IdentityServer.AbpIdentityServerDomainModule
+2023-11-20 10:43:34.674 +08:00 [INF]       - Volo.Abp.PermissionManagement.IdentityServer.AbpPermissionManagementDomainIdentityServerModule
+2023-11-20 10:43:34.675 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementDomainModule
+2023-11-20 10:43:34.676 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementDomainModule
+2023-11-20 10:43:34.676 +08:00 [INF]       - Volo.Abp.Emailing.AbpEmailingModule
+2023-11-20 10:43:34.677 +08:00 [INF]         - Volo.Abp.TextTemplating.AbpTextTemplatingModule
+2023-11-20 10:43:34.678 +08:00 [INF]           - Volo.Abp.TextTemplating.Scriban.AbpTextTemplatingScribanModule
+2023-11-20 10:43:34.679 +08:00 [INF]             - Volo.Abp.TextTemplating.AbpTextTemplatingCoreModule
+2023-11-20 10:43:34.679 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainModule
+2023-11-20 10:43:34.680 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementDomainModule
+2023-11-20 10:43:34.681 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementDomainModule
+2023-11-20 10:43:34.682 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementDomainModule
+2023-11-20 10:43:34.683 +08:00 [INF]       - WarehouseManagement.WarehouseManagementDomainModule
+2023-11-20 10:43:34.683 +08:00 [INF]     - Volo.Abp.Identity.EntityFrameworkCore.AbpIdentityEntityFrameworkCoreModule
+2023-11-20 10:43:34.684 +08:00 [INF]       - Volo.Abp.Users.EntityFrameworkCore.AbpUsersEntityFrameworkCoreModule
+2023-11-20 10:43:34.685 +08:00 [INF]         - Volo.Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule
+2023-11-20 10:43:34.686 +08:00 [INF]     - Volo.Abp.IdentityServer.EntityFrameworkCore.AbpIdentityServerEntityFrameworkCoreModule
+2023-11-20 10:43:34.686 +08:00 [INF]     - Volo.Abp.PermissionManagement.EntityFrameworkCore.AbpPermissionManagementEntityFrameworkCoreModule
+2023-11-20 10:43:34.687 +08:00 [INF]     - Volo.Abp.SettingManagement.EntityFrameworkCore.AbpSettingManagementEntityFrameworkCoreModule
+2023-11-20 10:43:34.688 +08:00 [INF]     - Volo.Abp.EntityFrameworkCore.MySQL.AbpEntityFrameworkCoreMySQLModule
+2023-11-20 10:43:34.689 +08:00 [INF]     - Volo.Abp.BackgroundJobs.EntityFrameworkCore.AbpBackgroundJobsEntityFrameworkCoreModule
+2023-11-20 10:43:34.690 +08:00 [INF]     - Volo.Abp.AuditLogging.EntityFrameworkCore.AbpAuditLoggingEntityFrameworkCoreModule
+2023-11-20 10:43:34.690 +08:00 [INF]     - Volo.Abp.TenantManagement.EntityFrameworkCore.AbpTenantManagementEntityFrameworkCoreModule
+2023-11-20 10:43:34.691 +08:00 [INF]     - Volo.Abp.FeatureManagement.EntityFrameworkCore.AbpFeatureManagementEntityFrameworkCoreModule
+2023-11-20 10:43:34.692 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.EntityFrameworkCore.DataDictionaryManagementEntityFrameworkCoreModule
+2023-11-20 10:43:34.693 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.EntityFrameworkCore.NotificationManagementEntityFrameworkCoreModule
+2023-11-20 10:43:34.693 +08:00 [INF]     - Lion.AbpPro.FileManagement.EntityFrameworkCore.FileManagementEntityFrameworkCoreModule
+2023-11-20 10:43:34.694 +08:00 [INF]     - Lion.AbpPro.BookManagement.EntityFrameworkCore.BookManagementEntityFrameworkCoreModule
+2023-11-20 10:43:34.694 +08:00 [INF]     - WarehouseManagement.EntityFrameworkCore.WarehouseManagementEntityFrameworkCoreModule
+2023-11-20 10:43:34.695 +08:00 [INF]   - Volo.Abp.AspNetCore.Authentication.JwtBearer.AbpAspNetCoreAuthenticationJwtBearerModule
+2023-11-20 10:43:34.695 +08:00 [INF]   - Volo.Abp.AspNetCore.Serilog.AbpAspNetCoreSerilogModule
+2023-11-20 10:43:34.695 +08:00 [INF]   - Volo.Abp.Account.Web.AbpAccountWebModule
+2023-11-20 10:43:34.696 +08:00 [INF]     - Volo.Abp.Identity.AspNetCore.AbpIdentityAspNetCoreModule
+2023-11-20 10:43:34.696 +08:00 [INF]   - Volo.Abp.BackgroundJobs.Hangfire.AbpBackgroundJobsHangfireModule
+2023-11-20 10:43:34.697 +08:00 [INF]     - Volo.Abp.Hangfire.AbpHangfireModule
+2023-11-20 10:43:34.698 +08:00 [INF]   - Lion.AbpPro.AbpProApplicationModule
+2023-11-20 10:43:34.698 +08:00 [INF]     - Volo.Abp.Account.AbpAccountApplicationModule
+2023-11-20 10:43:34.699 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityApplicationModule
+2023-11-20 10:43:34.700 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationModule
+2023-11-20 10:43:34.701 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementApplicationModule
+2023-11-20 10:43:34.701 +08:00 [INF]     - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationModule
+2023-11-20 10:43:34.702 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementApplicationModule
+2023-11-20 10:43:34.705 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationModule
+2023-11-20 10:43:34.706 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationModule
+2023-11-20 10:43:34.706 +08:00 [INF]       - Volo.Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule
+2023-11-20 10:43:34.707 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementApplicationModule
+2023-11-20 10:43:34.708 +08:00 [INF]       - Volo.Abp.BlobStoring.Aliyun.AbpBlobStoringAliyunModule
+2023-11-20 10:43:34.708 +08:00 [INF]         - Volo.Abp.BlobStoring.AbpBlobStoringModule
+2023-11-20 10:43:34.709 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementApplicationModule
+2023-11-20 10:43:34.710 +08:00 [INF]     - WarehouseManagement.WarehouseManagementApplicationModule
+2023-11-20 10:43:34.710 +08:00 [INF]   - Lion.AbpPro.CAP.AbpProAbpCapModule
+2023-11-20 10:43:34.711 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.Theme.Basic.AbpAspNetCoreMvcUiBasicThemeModule
+2023-11-20 10:43:34.711 +08:00 [INF]   - Volo.Abp.Caching.StackExchangeRedis.AbpCachingStackExchangeRedisModule
+2023-11-20 10:44:45.800 +08:00 [INF] Starting default Dispatcher
+2023-11-20 10:44:45.902 +08:00 [INF] Starting the processing server.
+2023-11-20 10:44:45.905 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleEto.Deleted
+2023-11-20 10:44:45.906 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleNameChangedEto
+2023-11-20 10:44:45.906 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 MyApp.StockTask.Completed
+2023-11-20 10:44:45.907 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Lion.AbpPro.NotificationManagement.Notifications.DistributedEvents.CreatedNotificationDistributedEvent
+2023-11-20 10:44:45.942 +08:00 [INF] ### CAP started!
+2023-11-20 10:44:45.979 +08:00 [INF] Loaded ABP modules:
+2023-11-20 10:44:45.980 +08:00 [INF] - Lion.AbpPro.AbpProHttpApiHostModule
+2023-11-20 10:44:45.980 +08:00 [INF]   - Lion.AbpPro.AbpProHttpApiModule
+2023-11-20 10:44:45.981 +08:00 [INF]     - Lion.AbpPro.AbpProApplicationContractsModule
+2023-11-20 10:44:45.982 +08:00 [INF]       - Lion.AbpPro.AbpProDomainSharedModule
+2023-11-20 10:44:45.982 +08:00 [INF]         - Volo.Abp.AuditLogging.AbpAuditLoggingDomainSharedModule
+2023-11-20 10:44:45.983 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainSharedModule
+2023-11-20 10:44:45.983 +08:00 [INF]         - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainSharedModule
+2023-11-20 10:44:45.984 +08:00 [INF]           - Volo.Abp.Validation.AbpValidationModule
+2023-11-20 10:44:45.985 +08:00 [INF]             - Volo.Abp.Validation.AbpValidationAbstractionsModule
+2023-11-20 10:44:45.985 +08:00 [INF]             - Volo.Abp.Localization.AbpLocalizationModule
+2023-11-20 10:44:45.986 +08:00 [INF]               - Volo.Abp.VirtualFileSystem.AbpVirtualFileSystemModule
+2023-11-20 10:44:45.987 +08:00 [INF]               - Volo.Abp.Settings.AbpSettingsModule
+2023-11-20 10:44:45.987 +08:00 [INF]                 - Volo.Abp.Localization.AbpLocalizationAbstractionsModule
+2023-11-20 10:44:45.988 +08:00 [INF]                 - Volo.Abp.Security.AbpSecurityModule
+2023-11-20 10:44:45.988 +08:00 [INF]                 - Volo.Abp.MultiTenancy.AbpMultiTenancyModule
+2023-11-20 10:44:45.989 +08:00 [INF]                   - Volo.Abp.Data.AbpDataModule
+2023-11-20 10:44:45.989 +08:00 [INF]                     - Volo.Abp.ObjectExtending.AbpObjectExtendingModule
+2023-11-20 10:44:45.990 +08:00 [INF]                     - Volo.Abp.Uow.AbpUnitOfWorkModule
+2023-11-20 10:44:45.991 +08:00 [INF]                     - Volo.Abp.EventBus.Abstractions.AbpEventBusAbstractionsModule
+2023-11-20 10:44:45.992 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityDomainSharedModule
+2023-11-20 10:44:45.993 +08:00 [INF]           - Volo.Abp.Users.AbpUsersDomainSharedModule
+2023-11-20 10:44:45.993 +08:00 [INF]           - Volo.Abp.Features.AbpFeaturesModule
+2023-11-20 10:44:45.994 +08:00 [INF]             - Volo.Abp.Authorization.AbpAuthorizationAbstractionsModule
+2023-11-20 10:44:45.995 +08:00 [INF]         - Volo.Abp.IdentityServer.AbpIdentityServerDomainSharedModule
+2023-11-20 10:44:45.996 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainSharedModule
+2023-11-20 10:44:45.996 +08:00 [INF]         - Volo.Abp.SettingManagement.AbpSettingManagementDomainSharedModule
+2023-11-20 10:44:45.997 +08:00 [INF]         - Volo.Abp.TenantManagement.AbpTenantManagementDomainSharedModule
+2023-11-20 10:44:45.997 +08:00 [INF]         - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainSharedModule
+2023-11-20 10:44:45.998 +08:00 [INF]         - Lion.AbpPro.FileManagement.FileManagementDomainSharedModule
+2023-11-20 10:44:45.999 +08:00 [INF]         - Lion.AbpPro.BookManagement.BookManagementDomainSharedModule
+2023-11-20 10:44:45.999 +08:00 [INF]         - WarehouseManagement.WarehouseManagementDomainSharedModule
+2023-11-20 10:44:46.000 +08:00 [INF]       - Volo.Abp.Account.AbpAccountApplicationContractsModule
+2023-11-20 10:44:46.001 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityApplicationContractsModule
+2023-11-20 10:44:46.001 +08:00 [INF]           - Volo.Abp.Users.AbpUsersAbstractionModule
+2023-11-20 10:44:46.002 +08:00 [INF]             - Volo.Abp.EventBus.AbpEventBusModule
+2023-11-20 10:44:46.002 +08:00 [INF]               - Volo.Abp.Json.AbpJsonModule
+2023-11-20 10:44:46.003 +08:00 [INF]                 - Volo.Abp.Timing.AbpTimingModule
+2023-11-20 10:44:46.004 +08:00 [INF]               - Volo.Abp.Guids.AbpGuidsModule
+2023-11-20 10:44:46.004 +08:00 [INF]               - Volo.Abp.BackgroundWorkers.AbpBackgroundWorkersModule
+2023-11-20 10:44:46.005 +08:00 [INF]                 - Volo.Abp.Threading.AbpThreadingModule
+2023-11-20 10:44:46.006 +08:00 [INF]               - Volo.Abp.DistributedLocking.AbpDistributedLockingAbstractionsModule
+2023-11-20 10:44:46.006 +08:00 [INF]           - Volo.Abp.Authorization.AbpAuthorizationModule
+2023-11-20 10:44:46.007 +08:00 [INF]           - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationContractsModule
+2023-11-20 10:44:46.008 +08:00 [INF]             - Volo.Abp.Application.AbpDddApplicationContractsModule
+2023-11-20 10:44:46.009 +08:00 [INF]               - Volo.Abp.Auditing.AbpAuditingContractsModule
+2023-11-20 10:44:46.010 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationContractsModule
+2023-11-20 10:44:46.010 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementApplicationContractsModule
+2023-11-20 10:44:46.011 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementApplicationContractsModule
+2023-11-20 10:44:46.012 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationContractsModule
+2023-11-20 10:44:46.013 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementApplicationContractsModule
+2023-11-20 10:44:46.014 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementApplicationContractsModule
+2023-11-20 10:44:46.014 +08:00 [INF]       - WarehouseManagement.WarehouseManagementApplicationContractsModule
+2023-11-20 10:44:46.015 +08:00 [INF]     - Volo.Abp.Account.AbpAccountHttpApiModule
+2023-11-20 10:44:46.016 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityHttpApiModule
+2023-11-20 10:44:46.016 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcModule
+2023-11-20 10:44:46.017 +08:00 [INF]           - Volo.Abp.AspNetCore.AbpAspNetCoreModule
+2023-11-20 10:44:46.018 +08:00 [INF]             - Volo.Abp.Auditing.AbpAuditingModule
+2023-11-20 10:44:46.018 +08:00 [INF]             - Volo.Abp.Http.AbpHttpModule
+2023-11-20 10:44:46.019 +08:00 [INF]               - Volo.Abp.Http.AbpHttpAbstractionsModule
+2023-11-20 10:44:46.020 +08:00 [INF]               - Volo.Abp.Minify.AbpMinifyModule
+2023-11-20 10:44:46.020 +08:00 [INF]             - Volo.Abp.ExceptionHandling.AbpExceptionHandlingModule
+2023-11-20 10:44:46.021 +08:00 [INF]           - Volo.Abp.ApiVersioning.AbpApiVersioningAbstractionsModule
+2023-11-20 10:44:46.022 +08:00 [INF]           - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcContractsModule
+2023-11-20 10:44:46.022 +08:00 [INF]           - Volo.Abp.UI.Navigation.AbpUiNavigationModule
+2023-11-20 10:44:46.023 +08:00 [INF]             - Volo.Abp.UI.AbpUiModule
+2023-11-20 10:44:46.024 +08:00 [INF]           - Volo.Abp.GlobalFeatures.AbpGlobalFeaturesModule
+2023-11-20 10:44:46.025 +08:00 [INF]           - Volo.Abp.Application.AbpDddApplicationModule
+2023-11-20 10:44:46.026 +08:00 [INF]             - Volo.Abp.Domain.AbpDddDomainModule
+2023-11-20 10:44:46.026 +08:00 [INF]               - Volo.Abp.ObjectMapping.AbpObjectMappingModule
+2023-11-20 10:44:46.027 +08:00 [INF]               - Volo.Abp.Specifications.AbpSpecificationsModule
+2023-11-20 10:44:46.028 +08:00 [INF]     - Volo.Abp.PermissionManagement.HttpApi.AbpPermissionManagementHttpApiModule
+2023-11-20 10:44:46.028 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementHttpApiModule
+2023-11-20 10:44:46.029 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementHttpApiModule
+2023-11-20 10:44:46.030 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementHttpApiModule
+2023-11-20 10:44:46.031 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementHttpApiModule
+2023-11-20 10:44:46.031 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementHttpApiModule
+2023-11-20 10:44:46.032 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationContractsModule
+2023-11-20 10:44:46.032 +08:00 [INF]         - Lion.AbpPro.NotificationManagement.NotificationManagementDomainSharedModule
+2023-11-20 10:44:46.033 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementHttpApiModule
+2023-11-20 10:44:46.034 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementHttpApiModule
+2023-11-20 10:44:46.034 +08:00 [INF]     - WarehouseManagement.WarehouseManagementHttpApiModule
+2023-11-20 10:44:46.035 +08:00 [INF]   - Lion.AbpPro.Shared.Hosting.Microservices.SharedHostingMicroserviceModule
+2023-11-20 10:44:46.036 +08:00 [INF]     - Volo.Abp.Swashbuckle.AbpSwashbuckleModule
+2023-11-20 10:44:46.036 +08:00 [INF]     - Volo.Abp.Autofac.AbpAutofacModule
+2023-11-20 10:44:46.037 +08:00 [INF]       - Volo.Abp.Castle.AbpCastleCoreModule
+2023-11-20 10:44:46.038 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.MultiTenancy.AbpAspNetCoreMvcUiMultiTenancyModule
+2023-11-20 10:44:46.038 +08:00 [INF]     - Volo.Abp.AspNetCore.Mvc.UI.Theme.Shared.AbpAspNetCoreMvcUiThemeSharedModule
+2023-11-20 10:44:46.039 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Bootstrap.AbpAspNetCoreMvcUiBootstrapModule
+2023-11-20 10:44:46.040 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.AbpAspNetCoreMvcUiModule
+2023-11-20 10:44:46.041 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Packages.AbpAspNetCoreMvcUiPackagesModule
+2023-11-20 10:44:46.042 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingAbstractionsModule
+2023-11-20 10:44:46.042 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Widgets.AbpAspNetCoreMvcUiWidgetsModule
+2023-11-20 10:44:46.043 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingModule
+2023-11-20 10:44:46.044 +08:00 [INF]     - Volo.Abp.AspNetCore.MultiTenancy.AbpAspNetCoreMultiTenancyModule
+2023-11-20 10:44:46.044 +08:00 [INF]   - Lion.AbpPro.EntityFrameworkCore.AbpProEntityFrameworkCoreModule
+2023-11-20 10:44:46.045 +08:00 [INF]     - Lion.AbpPro.AbpProDomainModule
+2023-11-20 10:44:46.045 +08:00 [INF]       - Volo.Abp.AuditLogging.AbpAuditLoggingDomainModule
+2023-11-20 10:44:46.046 +08:00 [INF]       - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainModule
+2023-11-20 10:44:46.047 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsModule
+2023-11-20 10:44:46.047 +08:00 [INF]           - Volo.Abp.BackgroundJobs.AbpBackgroundJobsAbstractionsModule
+2023-11-20 10:44:46.048 +08:00 [INF]         - Volo.Abp.AutoMapper.AbpAutoMapperModule
+2023-11-20 10:44:46.049 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainModule
+2023-11-20 10:44:46.049 +08:00 [INF]         - Volo.Abp.Caching.AbpCachingModule
+2023-11-20 10:44:46.050 +08:00 [INF]           - Volo.Abp.Serialization.AbpSerializationModule
+2023-11-20 10:44:46.051 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityDomainModule
+2023-11-20 10:44:46.051 +08:00 [INF]         - Volo.Abp.Users.AbpUsersDomainModule
+2023-11-20 10:44:46.052 +08:00 [INF]       - Volo.Abp.PermissionManagement.Identity.AbpPermissionManagementDomainIdentityModule
+2023-11-20 10:44:46.052 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainModule
+2023-11-20 10:44:46.053 +08:00 [INF]       - Volo.Abp.IdentityServer.AbpIdentityServerDomainModule
+2023-11-20 10:44:46.054 +08:00 [INF]       - Volo.Abp.PermissionManagement.IdentityServer.AbpPermissionManagementDomainIdentityServerModule
+2023-11-20 10:44:46.055 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementDomainModule
+2023-11-20 10:44:46.055 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementDomainModule
+2023-11-20 10:44:46.056 +08:00 [INF]       - Volo.Abp.Emailing.AbpEmailingModule
+2023-11-20 10:44:46.056 +08:00 [INF]         - Volo.Abp.TextTemplating.AbpTextTemplatingModule
+2023-11-20 10:44:46.057 +08:00 [INF]           - Volo.Abp.TextTemplating.Scriban.AbpTextTemplatingScribanModule
+2023-11-20 10:44:46.058 +08:00 [INF]             - Volo.Abp.TextTemplating.AbpTextTemplatingCoreModule
+2023-11-20 10:44:46.058 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainModule
+2023-11-20 10:44:46.059 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementDomainModule
+2023-11-20 10:44:46.059 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementDomainModule
+2023-11-20 10:44:46.060 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementDomainModule
+2023-11-20 10:44:46.061 +08:00 [INF]       - WarehouseManagement.WarehouseManagementDomainModule
+2023-11-20 10:44:46.061 +08:00 [INF]     - Volo.Abp.Identity.EntityFrameworkCore.AbpIdentityEntityFrameworkCoreModule
+2023-11-20 10:44:46.062 +08:00 [INF]       - Volo.Abp.Users.EntityFrameworkCore.AbpUsersEntityFrameworkCoreModule
+2023-11-20 10:44:46.063 +08:00 [INF]         - Volo.Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule
+2023-11-20 10:44:46.064 +08:00 [INF]     - Volo.Abp.IdentityServer.EntityFrameworkCore.AbpIdentityServerEntityFrameworkCoreModule
+2023-11-20 10:44:46.064 +08:00 [INF]     - Volo.Abp.PermissionManagement.EntityFrameworkCore.AbpPermissionManagementEntityFrameworkCoreModule
+2023-11-20 10:44:46.065 +08:00 [INF]     - Volo.Abp.SettingManagement.EntityFrameworkCore.AbpSettingManagementEntityFrameworkCoreModule
+2023-11-20 10:44:46.065 +08:00 [INF]     - Volo.Abp.EntityFrameworkCore.MySQL.AbpEntityFrameworkCoreMySQLModule
+2023-11-20 10:44:46.066 +08:00 [INF]     - Volo.Abp.BackgroundJobs.EntityFrameworkCore.AbpBackgroundJobsEntityFrameworkCoreModule
+2023-11-20 10:44:46.066 +08:00 [INF]     - Volo.Abp.AuditLogging.EntityFrameworkCore.AbpAuditLoggingEntityFrameworkCoreModule
+2023-11-20 10:44:46.067 +08:00 [INF]     - Volo.Abp.TenantManagement.EntityFrameworkCore.AbpTenantManagementEntityFrameworkCoreModule
+2023-11-20 10:44:46.068 +08:00 [INF]     - Volo.Abp.FeatureManagement.EntityFrameworkCore.AbpFeatureManagementEntityFrameworkCoreModule
+2023-11-20 10:44:46.068 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.EntityFrameworkCore.DataDictionaryManagementEntityFrameworkCoreModule
+2023-11-20 10:44:46.069 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.EntityFrameworkCore.NotificationManagementEntityFrameworkCoreModule
+2023-11-20 10:44:46.070 +08:00 [INF]     - Lion.AbpPro.FileManagement.EntityFrameworkCore.FileManagementEntityFrameworkCoreModule
+2023-11-20 10:44:46.071 +08:00 [INF]     - Lion.AbpPro.BookManagement.EntityFrameworkCore.BookManagementEntityFrameworkCoreModule
+2023-11-20 10:44:46.071 +08:00 [INF]     - WarehouseManagement.EntityFrameworkCore.WarehouseManagementEntityFrameworkCoreModule
+2023-11-20 10:44:46.072 +08:00 [INF]   - Volo.Abp.AspNetCore.Authentication.JwtBearer.AbpAspNetCoreAuthenticationJwtBearerModule
+2023-11-20 10:44:46.072 +08:00 [INF]   - Volo.Abp.AspNetCore.Serilog.AbpAspNetCoreSerilogModule
+2023-11-20 10:44:46.073 +08:00 [INF]   - Volo.Abp.Account.Web.AbpAccountWebModule
+2023-11-20 10:44:46.074 +08:00 [INF]     - Volo.Abp.Identity.AspNetCore.AbpIdentityAspNetCoreModule
+2023-11-20 10:44:46.074 +08:00 [INF]   - Volo.Abp.BackgroundJobs.Hangfire.AbpBackgroundJobsHangfireModule
+2023-11-20 10:44:46.075 +08:00 [INF]     - Volo.Abp.Hangfire.AbpHangfireModule
+2023-11-20 10:44:46.076 +08:00 [INF]   - Lion.AbpPro.AbpProApplicationModule
+2023-11-20 10:44:46.076 +08:00 [INF]     - Volo.Abp.Account.AbpAccountApplicationModule
+2023-11-20 10:44:46.077 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityApplicationModule
+2023-11-20 10:44:46.077 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationModule
+2023-11-20 10:44:46.078 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementApplicationModule
+2023-11-20 10:44:46.079 +08:00 [INF]     - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationModule
+2023-11-20 10:44:46.079 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementApplicationModule
+2023-11-20 10:44:46.080 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationModule
+2023-11-20 10:44:46.081 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationModule
+2023-11-20 10:44:46.081 +08:00 [INF]       - Volo.Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule
+2023-11-20 10:44:46.082 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementApplicationModule
+2023-11-20 10:44:46.083 +08:00 [INF]       - Volo.Abp.BlobStoring.Aliyun.AbpBlobStoringAliyunModule
+2023-11-20 10:44:46.083 +08:00 [INF]         - Volo.Abp.BlobStoring.AbpBlobStoringModule
+2023-11-20 10:44:46.085 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementApplicationModule
+2023-11-20 10:44:46.085 +08:00 [INF]     - WarehouseManagement.WarehouseManagementApplicationModule
+2023-11-20 10:44:46.086 +08:00 [INF]   - Lion.AbpPro.CAP.AbpProAbpCapModule
+2023-11-20 10:44:46.087 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.Theme.Basic.AbpAspNetCoreMvcUiBasicThemeModule
+2023-11-20 10:44:46.087 +08:00 [INF]   - Volo.Abp.Caching.StackExchangeRedis.AbpCachingStackExchangeRedisModule
+2023-11-20 10:44:49.651 +08:00 [INF] DB tables already exist. Exit install
+2023-11-20 10:44:49.683 +08:00 [INF] Starting Hangfire Server using job storage: 'Server: localhost@dwwms'
+2023-11-20 10:44:49.685 +08:00 [INF] Using the following options for SQL Server job storage:
+2023-11-20 10:44:49.686 +08:00 [INF]     Queue poll interval: 00:00:15.
+2023-11-20 10:44:49.687 +08:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2023-11-20 10:44:50.023 +08:00 [INF] Server laptop-1bo4k28d:27304:869901f4 successfully announced in 299.5047 ms
+2023-11-20 10:44:50.033 +08:00 [INF] Server laptop-1bo4k28d:27304:869901f4 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2023-11-20 10:44:50.061 +08:00 [INF] 1 servers were removed due to timeout
+2023-11-20 10:44:50.263 +08:00 [INF] Server laptop-1bo4k28d:27304:869901f4 all the dispatchers started
+2023-11-20 10:44:50.541 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: LAPTOP-1BO4K28D_fa44ffc9461e4f63814442e04acd977b
+2023-11-20 10:44:50.615 +08:00 [INF] Connected to Redis.
+2023-11-20 10:44:50.621 +08:00 [INF] Initialized all ABP modules.
+2023-11-20 10:44:50.728 +08:00 [INF] Now listening on: http://[::]:5000
+2023-11-20 10:44:50.734 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2023-11-20 10:44:50.735 +08:00 [INF] Hosting environment: Development
+2023-11-20 10:44:50.735 +08:00 [INF] Content root path: D:\Project\daer\host\aspnet-core\services\host\Lion.AbpPro.HttpApi.Host
+2023-11-20 10:45:08.099 +08:00 [INF] Starting default Dispatcher
+2023-11-20 10:45:08.184 +08:00 [INF] Starting the processing server.
+2023-11-20 10:45:08.187 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleEto.Deleted
+2023-11-20 10:45:08.187 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleNameChangedEto
+2023-11-20 10:45:08.188 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 MyApp.StockTask.Completed
+2023-11-20 10:45:08.188 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Lion.AbpPro.NotificationManagement.Notifications.DistributedEvents.CreatedNotificationDistributedEvent
+2023-11-20 10:45:08.214 +08:00 [INF] ### CAP started!
+2023-11-20 10:45:08.251 +08:00 [INF] Loaded ABP modules:
+2023-11-20 10:45:08.253 +08:00 [INF] - Lion.AbpPro.AbpProHttpApiHostModule
+2023-11-20 10:45:08.255 +08:00 [INF]   - Lion.AbpPro.AbpProHttpApiModule
+2023-11-20 10:45:08.256 +08:00 [INF]     - Lion.AbpPro.AbpProApplicationContractsModule
+2023-11-20 10:45:08.257 +08:00 [INF]       - Lion.AbpPro.AbpProDomainSharedModule
+2023-11-20 10:45:08.258 +08:00 [INF]         - Volo.Abp.AuditLogging.AbpAuditLoggingDomainSharedModule
+2023-11-20 10:45:08.259 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainSharedModule
+2023-11-20 10:45:08.259 +08:00 [INF]         - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainSharedModule
+2023-11-20 10:45:08.260 +08:00 [INF]           - Volo.Abp.Validation.AbpValidationModule
+2023-11-20 10:45:08.260 +08:00 [INF]             - Volo.Abp.Validation.AbpValidationAbstractionsModule
+2023-11-20 10:45:08.261 +08:00 [INF]             - Volo.Abp.Localization.AbpLocalizationModule
+2023-11-20 10:45:08.261 +08:00 [INF]               - Volo.Abp.VirtualFileSystem.AbpVirtualFileSystemModule
+2023-11-20 10:45:08.262 +08:00 [INF]               - Volo.Abp.Settings.AbpSettingsModule
+2023-11-20 10:45:08.262 +08:00 [INF]                 - Volo.Abp.Localization.AbpLocalizationAbstractionsModule
+2023-11-20 10:45:08.263 +08:00 [INF]                 - Volo.Abp.Security.AbpSecurityModule
+2023-11-20 10:45:08.263 +08:00 [INF]                 - Volo.Abp.MultiTenancy.AbpMultiTenancyModule
+2023-11-20 10:45:08.264 +08:00 [INF]                   - Volo.Abp.Data.AbpDataModule
+2023-11-20 10:45:08.264 +08:00 [INF]                     - Volo.Abp.ObjectExtending.AbpObjectExtendingModule
+2023-11-20 10:45:08.265 +08:00 [INF]                     - Volo.Abp.Uow.AbpUnitOfWorkModule
+2023-11-20 10:45:08.265 +08:00 [INF]                     - Volo.Abp.EventBus.Abstractions.AbpEventBusAbstractionsModule
+2023-11-20 10:45:08.266 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityDomainSharedModule
+2023-11-20 10:45:08.267 +08:00 [INF]           - Volo.Abp.Users.AbpUsersDomainSharedModule
+2023-11-20 10:45:08.267 +08:00 [INF]           - Volo.Abp.Features.AbpFeaturesModule
+2023-11-20 10:45:08.268 +08:00 [INF]             - Volo.Abp.Authorization.AbpAuthorizationAbstractionsModule
+2023-11-20 10:45:08.269 +08:00 [INF]         - Volo.Abp.IdentityServer.AbpIdentityServerDomainSharedModule
+2023-11-20 10:45:08.269 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainSharedModule
+2023-11-20 10:45:08.270 +08:00 [INF]         - Volo.Abp.SettingManagement.AbpSettingManagementDomainSharedModule
+2023-11-20 10:45:08.270 +08:00 [INF]         - Volo.Abp.TenantManagement.AbpTenantManagementDomainSharedModule
+2023-11-20 10:45:08.271 +08:00 [INF]         - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainSharedModule
+2023-11-20 10:45:08.272 +08:00 [INF]         - Lion.AbpPro.FileManagement.FileManagementDomainSharedModule
+2023-11-20 10:45:08.273 +08:00 [INF]         - Lion.AbpPro.BookManagement.BookManagementDomainSharedModule
+2023-11-20 10:45:08.274 +08:00 [INF]         - WarehouseManagement.WarehouseManagementDomainSharedModule
+2023-11-20 10:45:08.274 +08:00 [INF]       - Volo.Abp.Account.AbpAccountApplicationContractsModule
+2023-11-20 10:45:08.275 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityApplicationContractsModule
+2023-11-20 10:45:08.275 +08:00 [INF]           - Volo.Abp.Users.AbpUsersAbstractionModule
+2023-11-20 10:45:08.276 +08:00 [INF]             - Volo.Abp.EventBus.AbpEventBusModule
+2023-11-20 10:45:08.276 +08:00 [INF]               - Volo.Abp.Json.AbpJsonModule
+2023-11-20 10:45:08.277 +08:00 [INF]                 - Volo.Abp.Timing.AbpTimingModule
+2023-11-20 10:45:08.277 +08:00 [INF]               - Volo.Abp.Guids.AbpGuidsModule
+2023-11-20 10:45:08.278 +08:00 [INF]               - Volo.Abp.BackgroundWorkers.AbpBackgroundWorkersModule
+2023-11-20 10:45:08.278 +08:00 [INF]                 - Volo.Abp.Threading.AbpThreadingModule
+2023-11-20 10:45:08.279 +08:00 [INF]               - Volo.Abp.DistributedLocking.AbpDistributedLockingAbstractionsModule
+2023-11-20 10:45:08.279 +08:00 [INF]           - Volo.Abp.Authorization.AbpAuthorizationModule
+2023-11-20 10:45:08.280 +08:00 [INF]           - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationContractsModule
+2023-11-20 10:45:08.281 +08:00 [INF]             - Volo.Abp.Application.AbpDddApplicationContractsModule
+2023-11-20 10:45:08.281 +08:00 [INF]               - Volo.Abp.Auditing.AbpAuditingContractsModule
+2023-11-20 10:45:08.282 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationContractsModule
+2023-11-20 10:45:08.282 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementApplicationContractsModule
+2023-11-20 10:45:08.283 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementApplicationContractsModule
+2023-11-20 10:45:08.284 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationContractsModule
+2023-11-20 10:45:08.284 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementApplicationContractsModule
+2023-11-20 10:45:08.285 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementApplicationContractsModule
+2023-11-20 10:45:08.285 +08:00 [INF]       - WarehouseManagement.WarehouseManagementApplicationContractsModule
+2023-11-20 10:45:08.286 +08:00 [INF]     - Volo.Abp.Account.AbpAccountHttpApiModule
+2023-11-20 10:45:08.287 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityHttpApiModule
+2023-11-20 10:45:08.287 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcModule
+2023-11-20 10:45:08.288 +08:00 [INF]           - Volo.Abp.AspNetCore.AbpAspNetCoreModule
+2023-11-20 10:45:08.289 +08:00 [INF]             - Volo.Abp.Auditing.AbpAuditingModule
+2023-11-20 10:45:08.290 +08:00 [INF]             - Volo.Abp.Http.AbpHttpModule
+2023-11-20 10:45:08.290 +08:00 [INF]               - Volo.Abp.Http.AbpHttpAbstractionsModule
+2023-11-20 10:45:08.291 +08:00 [INF]               - Volo.Abp.Minify.AbpMinifyModule
+2023-11-20 10:45:08.291 +08:00 [INF]             - Volo.Abp.ExceptionHandling.AbpExceptionHandlingModule
+2023-11-20 10:45:08.292 +08:00 [INF]           - Volo.Abp.ApiVersioning.AbpApiVersioningAbstractionsModule
+2023-11-20 10:45:08.292 +08:00 [INF]           - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcContractsModule
+2023-11-20 10:45:08.293 +08:00 [INF]           - Volo.Abp.UI.Navigation.AbpUiNavigationModule
+2023-11-20 10:45:08.294 +08:00 [INF]             - Volo.Abp.UI.AbpUiModule
+2023-11-20 10:45:08.294 +08:00 [INF]           - Volo.Abp.GlobalFeatures.AbpGlobalFeaturesModule
+2023-11-20 10:45:08.295 +08:00 [INF]           - Volo.Abp.Application.AbpDddApplicationModule
+2023-11-20 10:45:08.295 +08:00 [INF]             - Volo.Abp.Domain.AbpDddDomainModule
+2023-11-20 10:45:08.296 +08:00 [INF]               - Volo.Abp.ObjectMapping.AbpObjectMappingModule
+2023-11-20 10:45:08.296 +08:00 [INF]               - Volo.Abp.Specifications.AbpSpecificationsModule
+2023-11-20 10:45:08.297 +08:00 [INF]     - Volo.Abp.PermissionManagement.HttpApi.AbpPermissionManagementHttpApiModule
+2023-11-20 10:45:08.299 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementHttpApiModule
+2023-11-20 10:45:08.299 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementHttpApiModule
+2023-11-20 10:45:08.300 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementHttpApiModule
+2023-11-20 10:45:08.301 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementHttpApiModule
+2023-11-20 10:45:08.301 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementHttpApiModule
+2023-11-20 10:45:08.302 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationContractsModule
+2023-11-20 10:45:08.303 +08:00 [INF]         - Lion.AbpPro.NotificationManagement.NotificationManagementDomainSharedModule
+2023-11-20 10:45:08.304 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementHttpApiModule
+2023-11-20 10:45:08.304 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementHttpApiModule
+2023-11-20 10:45:08.305 +08:00 [INF]     - WarehouseManagement.WarehouseManagementHttpApiModule
+2023-11-20 10:45:08.306 +08:00 [INF]   - Lion.AbpPro.Shared.Hosting.Microservices.SharedHostingMicroserviceModule
+2023-11-20 10:45:08.306 +08:00 [INF]     - Volo.Abp.Swashbuckle.AbpSwashbuckleModule
+2023-11-20 10:45:08.307 +08:00 [INF]     - Volo.Abp.Autofac.AbpAutofacModule
+2023-11-20 10:45:08.308 +08:00 [INF]       - Volo.Abp.Castle.AbpCastleCoreModule
+2023-11-20 10:45:08.309 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.MultiTenancy.AbpAspNetCoreMvcUiMultiTenancyModule
+2023-11-20 10:45:08.309 +08:00 [INF]     - Volo.Abp.AspNetCore.Mvc.UI.Theme.Shared.AbpAspNetCoreMvcUiThemeSharedModule
+2023-11-20 10:45:08.310 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Bootstrap.AbpAspNetCoreMvcUiBootstrapModule
+2023-11-20 10:45:08.310 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.AbpAspNetCoreMvcUiModule
+2023-11-20 10:45:08.311 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Packages.AbpAspNetCoreMvcUiPackagesModule
+2023-11-20 10:45:08.311 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingAbstractionsModule
+2023-11-20 10:45:08.312 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Widgets.AbpAspNetCoreMvcUiWidgetsModule
+2023-11-20 10:45:08.312 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingModule
+2023-11-20 10:45:08.313 +08:00 [INF]     - Volo.Abp.AspNetCore.MultiTenancy.AbpAspNetCoreMultiTenancyModule
+2023-11-20 10:45:08.314 +08:00 [INF]   - Lion.AbpPro.EntityFrameworkCore.AbpProEntityFrameworkCoreModule
+2023-11-20 10:45:08.314 +08:00 [INF]     - Lion.AbpPro.AbpProDomainModule
+2023-11-20 10:45:08.315 +08:00 [INF]       - Volo.Abp.AuditLogging.AbpAuditLoggingDomainModule
+2023-11-20 10:45:08.315 +08:00 [INF]       - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainModule
+2023-11-20 10:45:08.316 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsModule
+2023-11-20 10:45:08.316 +08:00 [INF]           - Volo.Abp.BackgroundJobs.AbpBackgroundJobsAbstractionsModule
+2023-11-20 10:45:08.317 +08:00 [INF]         - Volo.Abp.AutoMapper.AbpAutoMapperModule
+2023-11-20 10:45:08.318 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainModule
+2023-11-20 10:45:08.318 +08:00 [INF]         - Volo.Abp.Caching.AbpCachingModule
+2023-11-20 10:45:08.319 +08:00 [INF]           - Volo.Abp.Serialization.AbpSerializationModule
+2023-11-20 10:45:08.319 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityDomainModule
+2023-11-20 10:45:08.320 +08:00 [INF]         - Volo.Abp.Users.AbpUsersDomainModule
+2023-11-20 10:45:08.320 +08:00 [INF]       - Volo.Abp.PermissionManagement.Identity.AbpPermissionManagementDomainIdentityModule
+2023-11-20 10:45:08.321 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainModule
+2023-11-20 10:45:08.322 +08:00 [INF]       - Volo.Abp.IdentityServer.AbpIdentityServerDomainModule
+2023-11-20 10:45:08.323 +08:00 [INF]       - Volo.Abp.PermissionManagement.IdentityServer.AbpPermissionManagementDomainIdentityServerModule
+2023-11-20 10:45:08.323 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementDomainModule
+2023-11-20 10:45:08.324 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementDomainModule
+2023-11-20 10:45:08.325 +08:00 [INF]       - Volo.Abp.Emailing.AbpEmailingModule
+2023-11-20 10:45:08.325 +08:00 [INF]         - Volo.Abp.TextTemplating.AbpTextTemplatingModule
+2023-11-20 10:45:08.326 +08:00 [INF]           - Volo.Abp.TextTemplating.Scriban.AbpTextTemplatingScribanModule
+2023-11-20 10:45:08.326 +08:00 [INF]             - Volo.Abp.TextTemplating.AbpTextTemplatingCoreModule
+2023-11-20 10:45:08.327 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainModule
+2023-11-20 10:45:08.327 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementDomainModule
+2023-11-20 10:45:08.328 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementDomainModule
+2023-11-20 10:45:08.329 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementDomainModule
+2023-11-20 10:45:08.329 +08:00 [INF]       - WarehouseManagement.WarehouseManagementDomainModule
+2023-11-20 10:45:08.330 +08:00 [INF]     - Volo.Abp.Identity.EntityFrameworkCore.AbpIdentityEntityFrameworkCoreModule
+2023-11-20 10:45:08.330 +08:00 [INF]       - Volo.Abp.Users.EntityFrameworkCore.AbpUsersEntityFrameworkCoreModule
+2023-11-20 10:45:08.331 +08:00 [INF]         - Volo.Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule
+2023-11-20 10:45:08.332 +08:00 [INF]     - Volo.Abp.IdentityServer.EntityFrameworkCore.AbpIdentityServerEntityFrameworkCoreModule
+2023-11-20 10:45:08.332 +08:00 [INF]     - Volo.Abp.PermissionManagement.EntityFrameworkCore.AbpPermissionManagementEntityFrameworkCoreModule
+2023-11-20 10:45:08.333 +08:00 [INF]     - Volo.Abp.SettingManagement.EntityFrameworkCore.AbpSettingManagementEntityFrameworkCoreModule
+2023-11-20 10:45:08.333 +08:00 [INF]     - Volo.Abp.EntityFrameworkCore.MySQL.AbpEntityFrameworkCoreMySQLModule
+2023-11-20 10:45:08.334 +08:00 [INF]     - Volo.Abp.BackgroundJobs.EntityFrameworkCore.AbpBackgroundJobsEntityFrameworkCoreModule
+2023-11-20 10:45:08.334 +08:00 [INF]     - Volo.Abp.AuditLogging.EntityFrameworkCore.AbpAuditLoggingEntityFrameworkCoreModule
+2023-11-20 10:45:08.335 +08:00 [INF]     - Volo.Abp.TenantManagement.EntityFrameworkCore.AbpTenantManagementEntityFrameworkCoreModule
+2023-11-20 10:45:08.335 +08:00 [INF]     - Volo.Abp.FeatureManagement.EntityFrameworkCore.AbpFeatureManagementEntityFrameworkCoreModule
+2023-11-20 10:45:08.336 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.EntityFrameworkCore.DataDictionaryManagementEntityFrameworkCoreModule
+2023-11-20 10:45:08.337 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.EntityFrameworkCore.NotificationManagementEntityFrameworkCoreModule
+2023-11-20 10:45:08.337 +08:00 [INF]     - Lion.AbpPro.FileManagement.EntityFrameworkCore.FileManagementEntityFrameworkCoreModule
+2023-11-20 10:45:08.338 +08:00 [INF]     - Lion.AbpPro.BookManagement.EntityFrameworkCore.BookManagementEntityFrameworkCoreModule
+2023-11-20 10:45:08.339 +08:00 [INF]     - WarehouseManagement.EntityFrameworkCore.WarehouseManagementEntityFrameworkCoreModule
+2023-11-20 10:45:08.340 +08:00 [INF]   - Volo.Abp.AspNetCore.Authentication.JwtBearer.AbpAspNetCoreAuthenticationJwtBearerModule
+2023-11-20 10:45:08.340 +08:00 [INF]   - Volo.Abp.AspNetCore.Serilog.AbpAspNetCoreSerilogModule
+2023-11-20 10:45:08.341 +08:00 [INF]   - Volo.Abp.Account.Web.AbpAccountWebModule
+2023-11-20 10:45:08.342 +08:00 [INF]     - Volo.Abp.Identity.AspNetCore.AbpIdentityAspNetCoreModule
+2023-11-20 10:45:08.342 +08:00 [INF]   - Volo.Abp.BackgroundJobs.Hangfire.AbpBackgroundJobsHangfireModule
+2023-11-20 10:45:08.343 +08:00 [INF]     - Volo.Abp.Hangfire.AbpHangfireModule
+2023-11-20 10:45:08.344 +08:00 [INF]   - Lion.AbpPro.AbpProApplicationModule
+2023-11-20 10:45:08.344 +08:00 [INF]     - Volo.Abp.Account.AbpAccountApplicationModule
+2023-11-20 10:45:08.345 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityApplicationModule
+2023-11-20 10:45:08.346 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationModule
+2023-11-20 10:45:08.346 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementApplicationModule
+2023-11-20 10:45:08.347 +08:00 [INF]     - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationModule
+2023-11-20 10:45:08.347 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementApplicationModule
+2023-11-20 10:45:08.348 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationModule
+2023-11-20 10:45:08.349 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationModule
+2023-11-20 10:45:08.349 +08:00 [INF]       - Volo.Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule
+2023-11-20 10:45:08.350 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementApplicationModule
+2023-11-20 10:45:08.350 +08:00 [INF]       - Volo.Abp.BlobStoring.Aliyun.AbpBlobStoringAliyunModule
+2023-11-20 10:45:08.351 +08:00 [INF]         - Volo.Abp.BlobStoring.AbpBlobStoringModule
+2023-11-20 10:45:08.351 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementApplicationModule
+2023-11-20 10:45:08.352 +08:00 [INF]     - WarehouseManagement.WarehouseManagementApplicationModule
+2023-11-20 10:45:08.352 +08:00 [INF]   - Lion.AbpPro.CAP.AbpProAbpCapModule
+2023-11-20 10:45:08.353 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.Theme.Basic.AbpAspNetCoreMvcUiBasicThemeModule
+2023-11-20 10:45:08.353 +08:00 [INF]   - Volo.Abp.Caching.StackExchangeRedis.AbpCachingStackExchangeRedisModule
+2023-11-20 10:45:08.748 +08:00 [INF] DB tables already exist. Exit install
+2023-11-20 10:45:08.777 +08:00 [INF] Starting Hangfire Server using job storage: 'Server: localhost@dwwms'
+2023-11-20 10:45:08.779 +08:00 [INF] Using the following options for SQL Server job storage:
+2023-11-20 10:45:08.780 +08:00 [INF]     Queue poll interval: 00:00:15.
+2023-11-20 10:45:08.780 +08:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2023-11-20 10:45:09.032 +08:00 [INF] Server laptop-1bo4k28d:24336:68b3bc05 successfully announced in 219.2934 ms
+2023-11-20 10:45:09.041 +08:00 [INF] Server laptop-1bo4k28d:24336:68b3bc05 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2023-11-20 10:45:09.177 +08:00 [INF] Server laptop-1bo4k28d:24336:68b3bc05 all the dispatchers started
+2023-11-20 10:45:09.366 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: LAPTOP-1BO4K28D_25456b88f9434c9180f30c6b3c11f995
+2023-11-20 10:45:09.428 +08:00 [INF] Connected to Redis.
+2023-11-20 10:45:09.428 +08:00 [INF] Initialized all ABP modules.
+2023-11-20 10:45:09.518 +08:00 [INF] Now listening on: http://[::]:5000
+2023-11-20 10:45:09.521 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2023-11-20 10:45:09.522 +08:00 [INF] Hosting environment: Development
+2023-11-20 10:45:09.523 +08:00 [INF] Content root path: D:\Project\daer\host\aspnet-core\services\host\Lion.AbpPro.HttpApi.Host
+2023-11-20 10:45:10.725 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/app/account/login - -
+2023-11-20 10:45:12.298 +08:00 [ERR] Connection to Redis failed.
+StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 159) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 2s ago, last-write: 2s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+2023-11-20 10:45:12.334 +08:00 [WRN] SocketFailure (ReadSocketError/ConnectionReset, last-recv: 24) on localhost:6379/Interactive, Idle/Faulted, last: HMGET, origin: ReadFromPipe, outstanding: 2, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 24) on localhost:6379/Interactive, Idle/Faulted, last: HMGET, origin: ReadFromPipe, outstanding: 2, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisExtensions.HashMemberGetAsync(IDatabase cache, String key, String[] members)
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAndRefreshAsync(String key, Boolean getData, CancellationToken token)
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAsync(String key, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.GetAsync(TCacheKey key, Nullable`1 hideErrors, Boolean considerUow, CancellationToken token)
+2023-11-20 10:45:12.378 +08:00 [WRN] ---------- Exception Data ----------
+Redis-FailureType = SocketFailure
+Redis-EndPoint = localhost:6379
+Redis-Origin = ReadFromPipe
+Redis-Outstanding-Responses = 2
+Redis-Last-Read = 1s ago
+Redis-Last-Write = 1s ago
+Redis-Keep-Alive = 60s
+Redis-Previous-Physical-State = ConnectedEstablished
+Redis-Manager = 4 of 10 available
+Redis-Inbound-Bytes = 0
+Redis-Inbound-Pipe-Bytes = 0
+Redis-Outbound-Pipe-Bytes = 0
+Redis-Last-Heartbeat = 0s ago
+Redis-Last-Multiplexer-Heartbeat = 0s ago
+Redis-Last-Global-Heartbeat = 0s ago
+Redis-Version = 2.2.4.27433
+
+2023-11-20 10:45:14.661 +08:00 [WRN] No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=3,Free=32764,Min=8,Max=32767), v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=3,Free=32764,Min=8,Max=32767), v: 2.2.4.27433
+ ---> StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 131) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at StackExchange.Redis.ConnectionMultiplexer.ThrowFailed[T](TaskCompletionSource`1 source, Exception unthrownException) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 2760
+--- End of stack trace from previous location ---
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-11-20 10:45:14.665 +08:00 [WRN] ---------- Exception Data ----------
+Redis-Multiplexer-Connects = 1/1/0
+Redis-Manager = 10 of 10 available
+Redis-Client-Name = LAPTOP-1BO4K28D
+Redis-ThreadPool-IO-Completion = (Busy=0,Free=1000,Min=8,Max=1000)
+Redis-ThreadPool-Workers = (Busy=3,Free=32764,Min=8,Max=32767)
+Redis-Busy-Workers = 3
+Redis-Version = 2.2.4.27433
+redis-command = EVAL
+request-sent-status = WaitingToBeSent
+
+2023-11-20 10:45:14.679 +08:00 [WRN] No connection is active/available to service this operation: HMGET c:Volo.Abp.SettingManagement.Setting,k:AbpPro:pn:G,pk:,n:Abp.Localization.DefaultLanguage; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=3,Free=32764,Min=8,Max=32767), v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: No connection is active/available to service this operation: HMGET c:Volo.Abp.SettingManagement.Setting,k:AbpPro:pn:G,pk:,n:Abp.Localization.DefaultLanguage; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=3,Free=32764,Min=8,Max=32767), v: 2.2.4.27433
+ ---> StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 131) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at StackExchange.Redis.ConnectionMultiplexer.ThrowFailed[T](TaskCompletionSource`1 source, Exception unthrownException) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 2760
+--- End of stack trace from previous location ---
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisExtensions.HashMemberGetAsync(IDatabase cache, String key, String[] members)
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAndRefreshAsync(String key, Boolean getData, CancellationToken token)
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAsync(String key, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.GetAsync(TCacheKey key, Nullable`1 hideErrors, Boolean considerUow, CancellationToken token)
+2023-11-20 10:45:14.684 +08:00 [WRN] ---------- Exception Data ----------
+Redis-Multiplexer-Connects = 1/1/0
+Redis-Manager = 10 of 10 available
+Redis-Client-Name = LAPTOP-1BO4K28D
+Redis-ThreadPool-IO-Completion = (Busy=0,Free=1000,Min=8,Max=1000)
+Redis-ThreadPool-Workers = (Busy=3,Free=32764,Min=8,Max=32767)
+Redis-Busy-Workers = 3
+Redis-Version = 2.2.4.27433
+redis-command = HMGET c:Volo.Abp.SettingManagement.Setting,k:AbpPro:pn:G,pk:,n:Abp.Localization.DefaultLanguage
+request-sent-status = WaitingToBeSent
+
+2023-11-20 10:45:14.850 +08:00 [WRN] No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=2,Free=32765,Min=8,Max=32767), v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=2,Free=32765,Min=8,Max=32767), v: 2.2.4.27433
+ ---> StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 131) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at StackExchange.Redis.ConnectionMultiplexer.ThrowFailed[T](TaskCompletionSource`1 source, Exception unthrownException) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 2760
+--- End of stack trace from previous location ---
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-11-20 10:45:14.855 +08:00 [WRN] ---------- Exception Data ----------
+Redis-Multiplexer-Connects = 1/1/0
+Redis-Manager = 10 of 10 available
+Redis-Client-Name = LAPTOP-1BO4K28D
+Redis-ThreadPool-IO-Completion = (Busy=0,Free=1000,Min=8,Max=1000)
+Redis-ThreadPool-Workers = (Busy=2,Free=32765,Min=8,Max=32767)
+Redis-Busy-Workers = 2
+Redis-Version = 2.2.4.27433
+redis-command = EVAL
+request-sent-status = WaitingToBeSent
+
+2023-11-20 10:45:14.969 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:45:15.023 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/app/account/login - - - 204 - - 4300.4097ms
+2023-11-20 10:45:15.028 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/app/account/login application/json 37
+2023-11-20 10:45:15.037 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:45:15.600 +08:00 [INF] Executing endpoint 'Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi)'
+2023-11-20 10:45:15.650 +08:00 [INF] Route matched with {action = "Login", controller = "Account", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Lion.AbpPro.Users.Dtos.LoginOutput] LoginAsync(Lion.AbpPro.Users.Dtos.LoginInput) on controller Lion.AbpPro.Controllers.Systems.AccountController (Lion.AbpPro.HttpApi).
+2023-11-20 10:45:16.471 +08:00 [INF] Executing action method Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi) - Validation state: "Valid"
+2023-11-20 10:45:17.831 +08:00 [WRN] The cookie '.AspNetCore.Identity.Application' has set 'SameSite=None' and must also set 'Secure'.
+2023-11-20 10:45:17.834 +08:00 [INF] AuthenticationScheme: Identity.Application signed in.
+2023-11-20 10:45:17.946 +08:00 [INF] Executed action method Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 1463.4657ms.
+2023-11-20 10:45:17.974 +08:00 [INF] Executing ObjectResult, writing value of type 'Lion.AbpPro.Users.Dtos.LoginOutput'.
+2023-11-20 10:45:17.998 +08:00 [INF] Executed action Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi) in 2340.4348ms
+2023-11-20 10:45:18.003 +08:00 [INF] Executed endpoint 'Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi)'
+2023-11-20 10:45:18.393 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/app/account/login application/json 37 - 200 - application/json;+charset=utf-8 3364.9499ms
+2023-11-20 10:45:18.402 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/abp/application-configuration - -
+2023-11-20 10:45:18.404 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:45:18.406 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/abp/application-configuration - - - 204 - - 3.8169ms
+2023-11-20 10:45:18.407 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/abp/application-configuration - -
+2023-11-20 10:45:18.409 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:45:18.462 +08:00 [INF] Executing endpoint 'Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc)'
+2023-11-20 10:45:18.466 +08:00 [INF] Route matched with {area = "abp", action = "Get", controller = "AbpApplicationConfiguration", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.ApplicationConfigurationDto] GetAsync() on controller Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController (Volo.Abp.AspNetCore.Mvc).
+2023-11-20 10:45:18.493 +08:00 [INF] Executing action method Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc) - Validation state: "Valid"
+2023-11-20 10:45:18.498 +08:00 [WRN] The cookie 'XSRF-TOKEN' has set 'SameSite=None' and must also set 'Secure'.
+2023-11-20 10:45:18.771 +08:00 [WRN] No connection is active/available to service this operation: HMGET c:Volo.Abp.PermissionManagement.PermissionGrant,k:AbpPro:pn:U,pk:3a0cb194-910c-fdf9-5bd0-0e6e4a77b6a4,n:AbpIdentity.Roles; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=2,Free=32765,Min=8,Max=32767), v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: No connection is active/available to service this operation: HMGET c:Volo.Abp.PermissionManagement.PermissionGrant,k:AbpPro:pn:U,pk:3a0cb194-910c-fdf9-5bd0-0e6e4a77b6a4,n:AbpIdentity.Roles; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=2,Free=32765,Min=8,Max=32767), v: 2.2.4.27433
+ ---> StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 131) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at StackExchange.Redis.ConnectionMultiplexer.ThrowFailed[T](TaskCompletionSource`1 source, Exception unthrownException) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 2760
+--- End of stack trace from previous location ---
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisExtensions.HashMemberGetManyAsync(IDatabase cache, String[] keys, String[] members)
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.GetAndRefreshManyAsync(IEnumerable`1 keys, Boolean getData, CancellationToken token)
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.GetManyAsync(IEnumerable`1 keys, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.GetManyAsync(IEnumerable`1 keys, Nullable`1 hideErrors, Boolean considerUow, CancellationToken token)
+2023-11-20 10:45:18.776 +08:00 [WRN] ---------- Exception Data ----------
+Redis-Multiplexer-Connects = 1/1/0
+Redis-Manager = 10 of 10 available
+Redis-Client-Name = LAPTOP-1BO4K28D
+Redis-ThreadPool-IO-Completion = (Busy=0,Free=1000,Min=8,Max=1000)
+Redis-ThreadPool-Workers = (Busy=2,Free=32765,Min=8,Max=32767)
+Redis-Busy-Workers = 2
+Redis-Version = 2.2.4.27433
+redis-command = HMGET c:Volo.Abp.PermissionManagement.PermissionGrant,k:AbpPro:pn:U,pk:3a0cb194-910c-fdf9-5bd0-0e6e4a77b6a4,n:AbpIdentity.Roles
+request-sent-status = WaitingToBeSent
+
+2023-11-20 10:45:18.897 +08:00 [WRN] No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=1,Free=999,Min=8,Max=1000), WORKER: (Busy=1,Free=32766,Min=8,Max=32767), v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=1,Free=999,Min=8,Max=1000), WORKER: (Busy=1,Free=32766,Min=8,Max=32767), v: 2.2.4.27433
+ ---> StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 131) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at StackExchange.Redis.ConnectionMultiplexer.ThrowFailed[T](TaskCompletionSource`1 source, Exception unthrownException) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 2760
+--- End of stack trace from previous location ---
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-11-20 10:45:18.905 +08:00 [WRN] ---------- Exception Data ----------
+Redis-Multiplexer-Connects = 1/1/0
+Redis-Manager = 10 of 10 available
+Redis-Client-Name = LAPTOP-1BO4K28D
+Redis-ThreadPool-IO-Completion = (Busy=1,Free=999,Min=8,Max=1000)
+Redis-ThreadPool-Workers = (Busy=1,Free=32766,Min=8,Max=32767)
+Redis-Busy-Workers = 1
+Redis-Version = 2.2.4.27433
+redis-command = EVAL
+request-sent-status = WaitingToBeSent
+
+2023-11-20 10:45:18.950 +08:00 [WRN] No connection is active/available to service this operation: HMGET c:Volo.Abp.PermissionManagement.PermissionGrant,k:AbpPro:pn:R,pk:admin,n:AbpIdentity.Roles; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=1,Free=999,Min=8,Max=1000), WORKER: (Busy=1,Free=32766,Min=8,Max=32767), v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: No connection is active/available to service this operation: HMGET c:Volo.Abp.PermissionManagement.PermissionGrant,k:AbpPro:pn:R,pk:admin,n:AbpIdentity.Roles; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=1,Free=999,Min=8,Max=1000), WORKER: (Busy=1,Free=32766,Min=8,Max=32767), v: 2.2.4.27433
+ ---> StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 131) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at StackExchange.Redis.ConnectionMultiplexer.ThrowFailed[T](TaskCompletionSource`1 source, Exception unthrownException) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 2760
+--- End of stack trace from previous location ---
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisExtensions.HashMemberGetManyAsync(IDatabase cache, String[] keys, String[] members)
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.GetAndRefreshManyAsync(IEnumerable`1 keys, Boolean getData, CancellationToken token)
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.GetManyAsync(IEnumerable`1 keys, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.GetManyAsync(IEnumerable`1 keys, Nullable`1 hideErrors, Boolean considerUow, CancellationToken token)
+2023-11-20 10:45:18.957 +08:00 [WRN] ---------- Exception Data ----------
+Redis-Multiplexer-Connects = 1/1/0
+Redis-Manager = 10 of 10 available
+Redis-Client-Name = LAPTOP-1BO4K28D
+Redis-ThreadPool-IO-Completion = (Busy=1,Free=999,Min=8,Max=1000)
+Redis-ThreadPool-Workers = (Busy=1,Free=32766,Min=8,Max=32767)
+Redis-Busy-Workers = 1
+Redis-Version = 2.2.4.27433
+redis-command = HMGET c:Volo.Abp.PermissionManagement.PermissionGrant,k:AbpPro:pn:R,pk:admin,n:AbpIdentity.Roles
+request-sent-status = WaitingToBeSent
+
+2023-11-20 10:45:19.012 +08:00 [WRN] No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=1,Free=999,Min=8,Max=1000), WORKER: (Busy=1,Free=32766,Min=8,Max=32767), v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=1,Free=999,Min=8,Max=1000), WORKER: (Busy=1,Free=32766,Min=8,Max=32767), v: 2.2.4.27433
+ ---> StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 131) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at StackExchange.Redis.ConnectionMultiplexer.ThrowFailed[T](TaskCompletionSource`1 source, Exception unthrownException) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 2760
+--- End of stack trace from previous location ---
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-11-20 10:45:19.016 +08:00 [WRN] ---------- Exception Data ----------
+Redis-Multiplexer-Connects = 1/1/0
+Redis-Manager = 10 of 10 available
+Redis-Client-Name = LAPTOP-1BO4K28D
+Redis-ThreadPool-IO-Completion = (Busy=1,Free=999,Min=8,Max=1000)
+Redis-ThreadPool-Workers = (Busy=1,Free=32766,Min=8,Max=32767)
+Redis-Busy-Workers = 1
+Redis-Version = 2.2.4.27433
+redis-command = EVAL
+request-sent-status = WaitingToBeSent
+
+2023-11-20 10:45:19.264 +08:00 [WRN] No connection is active/available to service this operation: HMGET c:Volo.Abp.FeatureManagement.FeatureValue,k:AbpPro:pn:T,pk:,n:SettingManagement.Enable; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=1,Free=999,Min=8,Max=1000), WORKER: (Busy=1,Free=32766,Min=8,Max=32767), v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: No connection is active/available to service this operation: HMGET c:Volo.Abp.FeatureManagement.FeatureValue,k:AbpPro:pn:T,pk:,n:SettingManagement.Enable; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=1,Free=999,Min=8,Max=1000), WORKER: (Busy=1,Free=32766,Min=8,Max=32767), v: 2.2.4.27433
+ ---> StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 131) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at StackExchange.Redis.ConnectionMultiplexer.ThrowFailed[T](TaskCompletionSource`1 source, Exception unthrownException) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 2760
+--- End of stack trace from previous location ---
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisExtensions.HashMemberGetAsync(IDatabase cache, String key, String[] members)
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAndRefreshAsync(String key, Boolean getData, CancellationToken token)
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAsync(String key, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.GetAsync(TCacheKey key, Nullable`1 hideErrors, Boolean considerUow, CancellationToken token)
+2023-11-20 10:45:19.269 +08:00 [WRN] ---------- Exception Data ----------
+Redis-Multiplexer-Connects = 1/1/0
+Redis-Manager = 10 of 10 available
+Redis-Client-Name = LAPTOP-1BO4K28D
+Redis-ThreadPool-IO-Completion = (Busy=1,Free=999,Min=8,Max=1000)
+Redis-ThreadPool-Workers = (Busy=1,Free=32766,Min=8,Max=32767)
+Redis-Busy-Workers = 1
+Redis-Version = 2.2.4.27433
+redis-command = HMGET c:Volo.Abp.FeatureManagement.FeatureValue,k:AbpPro:pn:T,pk:,n:SettingManagement.Enable
+request-sent-status = WaitingToBeSent
+
+2023-11-20 10:45:19.390 +08:00 [WRN] No connection is active/available to service this operation: HMGET c:Volo.Abp.SettingManagement.Setting,k:AbpPro:pn:U,pk:3a0cb194-910c-fdf9-5bd0-0e6e4a77b6a4,n:Abp.Localization.DefaultLanguage; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=1,Free=999,Min=8,Max=1000), WORKER: (Busy=1,Free=32766,Min=8,Max=32767), v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: No connection is active/available to service this operation: HMGET c:Volo.Abp.SettingManagement.Setting,k:AbpPro:pn:U,pk:3a0cb194-910c-fdf9-5bd0-0e6e4a77b6a4,n:Abp.Localization.DefaultLanguage; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=1,Free=999,Min=8,Max=1000), WORKER: (Busy=1,Free=32766,Min=8,Max=32767), v: 2.2.4.27433
+ ---> StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 131) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at StackExchange.Redis.ConnectionMultiplexer.ThrowFailed[T](TaskCompletionSource`1 source, Exception unthrownException) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 2760
+--- End of stack trace from previous location ---
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisExtensions.HashMemberGetManyAsync(IDatabase cache, String[] keys, String[] members)
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.GetAndRefreshManyAsync(IEnumerable`1 keys, Boolean getData, CancellationToken token)
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.GetManyAsync(IEnumerable`1 keys, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.GetManyAsync(IEnumerable`1 keys, Nullable`1 hideErrors, Boolean considerUow, CancellationToken token)
+2023-11-20 10:45:19.396 +08:00 [WRN] ---------- Exception Data ----------
+Redis-Multiplexer-Connects = 1/1/0
+Redis-Manager = 10 of 10 available
+Redis-Client-Name = LAPTOP-1BO4K28D
+Redis-ThreadPool-IO-Completion = (Busy=1,Free=999,Min=8,Max=1000)
+Redis-ThreadPool-Workers = (Busy=1,Free=32766,Min=8,Max=32767)
+Redis-Busy-Workers = 1
+Redis-Version = 2.2.4.27433
+redis-command = HMGET c:Volo.Abp.SettingManagement.Setting,k:AbpPro:pn:U,pk:3a0cb194-910c-fdf9-5bd0-0e6e4a77b6a4,n:Abp.Localization.DefaultLanguage
+request-sent-status = WaitingToBeSent
+
+2023-11-20 10:45:19.443 +08:00 [WRN] No connection is active/available to service this operation: HMGET c:Volo.Abp.SettingManagement.Setting,k:AbpPro:pn:T,pk:,n:Abp.Localization.DefaultLanguage; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=2,Free=32765,Min=8,Max=32767), v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: No connection is active/available to service this operation: HMGET c:Volo.Abp.SettingManagement.Setting,k:AbpPro:pn:T,pk:,n:Abp.Localization.DefaultLanguage; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=2,Free=32765,Min=8,Max=32767), v: 2.2.4.27433
+ ---> StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 131) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at StackExchange.Redis.ConnectionMultiplexer.ThrowFailed[T](TaskCompletionSource`1 source, Exception unthrownException) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 2760
+--- End of stack trace from previous location ---
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisExtensions.HashMemberGetManyAsync(IDatabase cache, String[] keys, String[] members)
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.GetAndRefreshManyAsync(IEnumerable`1 keys, Boolean getData, CancellationToken token)
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.GetManyAsync(IEnumerable`1 keys, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.GetManyAsync(IEnumerable`1 keys, Nullable`1 hideErrors, Boolean considerUow, CancellationToken token)
+2023-11-20 10:45:19.449 +08:00 [WRN] ---------- Exception Data ----------
+Redis-Multiplexer-Connects = 1/1/0
+Redis-Manager = 10 of 10 available
+Redis-Client-Name = LAPTOP-1BO4K28D
+Redis-ThreadPool-IO-Completion = (Busy=0,Free=1000,Min=8,Max=1000)
+Redis-ThreadPool-Workers = (Busy=2,Free=32765,Min=8,Max=32767)
+Redis-Busy-Workers = 2
+Redis-Version = 2.2.4.27433
+redis-command = HMGET c:Volo.Abp.SettingManagement.Setting,k:AbpPro:pn:T,pk:,n:Abp.Localization.DefaultLanguage
+request-sent-status = WaitingToBeSent
+
+2023-11-20 10:45:19.470 +08:00 [WRN] No connection is active/available to service this operation: HMGET c:Volo.Abp.SettingManagement.Setting,k:AbpPro:pn:G,pk:,n:Abp.Localization.DefaultLanguage; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=2,Free=32765,Min=8,Max=32767), v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: No connection is active/available to service this operation: HMGET c:Volo.Abp.SettingManagement.Setting,k:AbpPro:pn:G,pk:,n:Abp.Localization.DefaultLanguage; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=2,Free=32765,Min=8,Max=32767), v: 2.2.4.27433
+ ---> StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 131) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at StackExchange.Redis.ConnectionMultiplexer.ThrowFailed[T](TaskCompletionSource`1 source, Exception unthrownException) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 2760
+--- End of stack trace from previous location ---
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisExtensions.HashMemberGetManyAsync(IDatabase cache, String[] keys, String[] members)
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.GetAndRefreshManyAsync(IEnumerable`1 keys, Boolean getData, CancellationToken token)
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.GetManyAsync(IEnumerable`1 keys, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.GetManyAsync(IEnumerable`1 keys, Nullable`1 hideErrors, Boolean considerUow, CancellationToken token)
+2023-11-20 10:45:19.474 +08:00 [WRN] ---------- Exception Data ----------
+Redis-Multiplexer-Connects = 1/1/0
+Redis-Manager = 10 of 10 available
+Redis-Client-Name = LAPTOP-1BO4K28D
+Redis-ThreadPool-IO-Completion = (Busy=0,Free=1000,Min=8,Max=1000)
+Redis-ThreadPool-Workers = (Busy=2,Free=32765,Min=8,Max=32767)
+Redis-Busy-Workers = 2
+Redis-Version = 2.2.4.27433
+redis-command = HMGET c:Volo.Abp.SettingManagement.Setting,k:AbpPro:pn:G,pk:,n:Abp.Localization.DefaultLanguage
+request-sent-status = WaitingToBeSent
+
+2023-11-20 10:45:19.588 +08:00 [INF] Executed action method Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 1094.4021ms.
+2023-11-20 10:45:19.596 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.ApplicationConfigurationDto'.
+2023-11-20 10:45:19.644 +08:00 [INF] Executed action Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc) in 1175.7579ms
+2023-11-20 10:45:19.646 +08:00 [INF] Executed endpoint 'Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc)'
+2023-11-20 10:45:19.649 +08:00 [WRN] No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=2,Free=32765,Min=8,Max=32767), v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=2,Free=32765,Min=8,Max=32767), v: 2.2.4.27433
+ ---> StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 131) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at StackExchange.Redis.ConnectionMultiplexer.ThrowFailed[T](TaskCompletionSource`1 source, Exception unthrownException) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 2760
+--- End of stack trace from previous location ---
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-11-20 10:45:19.655 +08:00 [WRN] ---------- Exception Data ----------
+Redis-Multiplexer-Connects = 1/1/0
+Redis-Manager = 10 of 10 available
+Redis-Client-Name = LAPTOP-1BO4K28D
+Redis-ThreadPool-IO-Completion = (Busy=0,Free=1000,Min=8,Max=1000)
+Redis-ThreadPool-Workers = (Busy=2,Free=32765,Min=8,Max=32767)
+Redis-Busy-Workers = 2
+Redis-Version = 2.2.4.27433
+redis-command = EVAL
+request-sent-status = WaitingToBeSent
+
+2023-11-20 10:45:19.662 +08:00 [WRN] No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=2,Free=32765,Min=8,Max=32767), v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=2,Free=32765,Min=8,Max=32767), v: 2.2.4.27433
+ ---> StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 131) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at StackExchange.Redis.ConnectionMultiplexer.ThrowFailed[T](TaskCompletionSource`1 source, Exception unthrownException) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 2760
+--- End of stack trace from previous location ---
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-11-20 10:45:19.666 +08:00 [WRN] ---------- Exception Data ----------
+Redis-Multiplexer-Connects = 1/1/0
+Redis-Manager = 10 of 10 available
+Redis-Client-Name = LAPTOP-1BO4K28D
+Redis-ThreadPool-IO-Completion = (Busy=0,Free=1000,Min=8,Max=1000)
+Redis-ThreadPool-Workers = (Busy=2,Free=32765,Min=8,Max=32767)
+Redis-Busy-Workers = 2
+Redis-Version = 2.2.4.27433
+redis-command = EVAL
+request-sent-status = WaitingToBeSent
+
+2023-11-20 10:45:19.674 +08:00 [WRN] No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=2,Free=32765,Min=8,Max=32767), v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=2,Free=32765,Min=8,Max=32767), v: 2.2.4.27433
+ ---> StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 131) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at StackExchange.Redis.ConnectionMultiplexer.ThrowFailed[T](TaskCompletionSource`1 source, Exception unthrownException) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 2760
+--- End of stack trace from previous location ---
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-11-20 10:45:19.678 +08:00 [WRN] ---------- Exception Data ----------
+Redis-Multiplexer-Connects = 1/1/0
+Redis-Manager = 10 of 10 available
+Redis-Client-Name = LAPTOP-1BO4K28D
+Redis-ThreadPool-IO-Completion = (Busy=0,Free=1000,Min=8,Max=1000)
+Redis-ThreadPool-Workers = (Busy=2,Free=32765,Min=8,Max=32767)
+Redis-Busy-Workers = 2
+Redis-Version = 2.2.4.27433
+redis-command = EVAL
+request-sent-status = WaitingToBeSent
+
+2023-11-20 10:45:19.686 +08:00 [WRN] No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=2,Free=32765,Min=8,Max=32767), v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=2,Free=32765,Min=8,Max=32767), v: 2.2.4.27433
+ ---> StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 131) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at StackExchange.Redis.ConnectionMultiplexer.ThrowFailed[T](TaskCompletionSource`1 source, Exception unthrownException) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 2760
+--- End of stack trace from previous location ---
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-11-20 10:45:19.690 +08:00 [WRN] ---------- Exception Data ----------
+Redis-Multiplexer-Connects = 1/1/0
+Redis-Manager = 10 of 10 available
+Redis-Client-Name = LAPTOP-1BO4K28D
+Redis-ThreadPool-IO-Completion = (Busy=0,Free=1000,Min=8,Max=1000)
+Redis-ThreadPool-Workers = (Busy=2,Free=32765,Min=8,Max=32767)
+Redis-Busy-Workers = 2
+Redis-Version = 2.2.4.27433
+redis-command = EVAL
+request-sent-status = WaitingToBeSent
+
+2023-11-20 10:45:19.691 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/abp/application-configuration - - - 200 - application/json;+charset=utf-8 1283.8415ms
+2023-11-20 10:45:30.138 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Warehouses/page - -
+2023-11-20 10:45:30.140 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:45:30.141 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Warehouses/page - - - 204 - - 2.6280ms
+2023-11-20 10:45:30.142 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Warehouses/page application/json 2
+2023-11-20 10:45:30.145 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:45:30.148 +08:00 [INF] Executing endpoint 'WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:45:30.154 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Warehouses", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Warehouses.Dto.WarehouseDto]] GetPagingListAsync(WarehouseManagement.Warehouses.Dto.PagingWarehouseListInput) on controller WarehouseManagement.Warehouses.WarehousesController (WarehouseManagement.HttpApi).
+2023-11-20 10:45:30.367 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2023-11-20 10:45:30.374 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:45:30.375 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 7.6219ms
+2023-11-20 10:45:30.377 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 29
+2023-11-20 10:45:30.386 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:45:30.391 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:45:30.405 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2023-11-20 10:45:31.220 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-11-20 10:45:31.233 +08:00 [INF] Executing action method WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-11-20 10:45:31.263 +08:00 [WRN] No connection is active/available to service this operation: HMGET c:Volo.Abp.PermissionManagement.PermissionGrant,k:AbpPro:pn:U,pk:3a0cb194-910c-fdf9-5bd0-0e6e4a77b6a4,n:WarehouseManagement.WarehouseManagement; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=3,Free=32764,Min=8,Max=32767), v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: No connection is active/available to service this operation: HMGET c:Volo.Abp.PermissionManagement.PermissionGrant,k:AbpPro:pn:U,pk:3a0cb194-910c-fdf9-5bd0-0e6e4a77b6a4,n:WarehouseManagement.WarehouseManagement; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=3,Free=32764,Min=8,Max=32767), v: 2.2.4.27433
+ ---> StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 131) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at StackExchange.Redis.ConnectionMultiplexer.ThrowFailed[T](TaskCompletionSource`1 source, Exception unthrownException) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 2760
+--- End of stack trace from previous location ---
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisExtensions.HashMemberGetAsync(IDatabase cache, String key, String[] members)
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAndRefreshAsync(String key, Boolean getData, CancellationToken token)
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAsync(String key, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.GetAsync(TCacheKey key, Nullable`1 hideErrors, Boolean considerUow, CancellationToken token)
+2023-11-20 10:45:31.263 +08:00 [WRN] No connection is active/available to service this operation: HMGET c:Volo.Abp.PermissionManagement.PermissionGrant,k:AbpPro:pn:U,pk:3a0cb194-910c-fdf9-5bd0-0e6e4a77b6a4,n:WarehouseManagement.GoodsManagement; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=3,Free=32764,Min=8,Max=32767), v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: No connection is active/available to service this operation: HMGET c:Volo.Abp.PermissionManagement.PermissionGrant,k:AbpPro:pn:U,pk:3a0cb194-910c-fdf9-5bd0-0e6e4a77b6a4,n:WarehouseManagement.GoodsManagement; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=3,Free=32764,Min=8,Max=32767), v: 2.2.4.27433
+ ---> StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 131) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at StackExchange.Redis.ConnectionMultiplexer.ThrowFailed[T](TaskCompletionSource`1 source, Exception unthrownException) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 2760
+--- End of stack trace from previous location ---
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisExtensions.HashMemberGetAsync(IDatabase cache, String key, String[] members)
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAndRefreshAsync(String key, Boolean getData, CancellationToken token)
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAsync(String key, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.GetAsync(TCacheKey key, Nullable`1 hideErrors, Boolean considerUow, CancellationToken token)
+2023-11-20 10:45:31.269 +08:00 [WRN] ---------- Exception Data ----------
+Redis-Multiplexer-Connects = 1/1/0
+Redis-Manager = 10 of 10 available
+Redis-Client-Name = LAPTOP-1BO4K28D
+Redis-ThreadPool-IO-Completion = (Busy=0,Free=1000,Min=8,Max=1000)
+Redis-ThreadPool-Workers = (Busy=3,Free=32764,Min=8,Max=32767)
+Redis-Busy-Workers = 3
+Redis-Version = 2.2.4.27433
+redis-command = HMGET c:Volo.Abp.PermissionManagement.PermissionGrant,k:AbpPro:pn:U,pk:3a0cb194-910c-fdf9-5bd0-0e6e4a77b6a4,n:WarehouseManagement.WarehouseManagement
+request-sent-status = WaitingToBeSent
+
+2023-11-20 10:45:31.272 +08:00 [WRN] ---------- Exception Data ----------
+Redis-Multiplexer-Connects = 1/1/0
+Redis-Manager = 10 of 10 available
+Redis-Client-Name = LAPTOP-1BO4K28D
+Redis-ThreadPool-IO-Completion = (Busy=0,Free=1000,Min=8,Max=1000)
+Redis-ThreadPool-Workers = (Busy=3,Free=32764,Min=8,Max=32767)
+Redis-Busy-Workers = 3
+Redis-Version = 2.2.4.27433
+redis-command = HMGET c:Volo.Abp.PermissionManagement.PermissionGrant,k:AbpPro:pn:U,pk:3a0cb194-910c-fdf9-5bd0-0e6e4a77b6a4,n:WarehouseManagement.GoodsManagement
+request-sent-status = WaitingToBeSent
+
+2023-11-20 10:45:31.379 +08:00 [WRN] No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=3,Free=32764,Min=8,Max=32767), v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=3,Free=32764,Min=8,Max=32767), v: 2.2.4.27433
+ ---> StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 131) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at StackExchange.Redis.ConnectionMultiplexer.ThrowFailed[T](TaskCompletionSource`1 source, Exception unthrownException) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 2760
+--- End of stack trace from previous location ---
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-11-20 10:45:31.384 +08:00 [WRN] No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=3,Free=32764,Min=8,Max=32767), v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=3,Free=32764,Min=8,Max=32767), v: 2.2.4.27433
+ ---> StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 131) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at StackExchange.Redis.ConnectionMultiplexer.ThrowFailed[T](TaskCompletionSource`1 source, Exception unthrownException) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 2760
+--- End of stack trace from previous location ---
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-11-20 10:45:31.389 +08:00 [WRN] ---------- Exception Data ----------
+Redis-Multiplexer-Connects = 1/1/0
+Redis-Manager = 10 of 10 available
+Redis-Client-Name = LAPTOP-1BO4K28D
+Redis-ThreadPool-IO-Completion = (Busy=0,Free=1000,Min=8,Max=1000)
+Redis-ThreadPool-Workers = (Busy=3,Free=32764,Min=8,Max=32767)
+Redis-Busy-Workers = 3
+Redis-Version = 2.2.4.27433
+redis-command = EVAL
+request-sent-status = WaitingToBeSent
+
+2023-11-20 10:45:31.392 +08:00 [WRN] ---------- Exception Data ----------
+Redis-Multiplexer-Connects = 1/1/0
+Redis-Manager = 10 of 10 available
+Redis-Client-Name = LAPTOP-1BO4K28D
+Redis-ThreadPool-IO-Completion = (Busy=0,Free=1000,Min=8,Max=1000)
+Redis-ThreadPool-Workers = (Busy=3,Free=32764,Min=8,Max=32767)
+Redis-Busy-Workers = 3
+Redis-Version = 2.2.4.27433
+redis-command = EVAL
+request-sent-status = WaitingToBeSent
+
+2023-11-20 10:45:31.404 +08:00 [WRN] No connection is active/available to service this operation: HMGET c:Volo.Abp.PermissionManagement.PermissionGrant,k:AbpPro:pn:R,pk:admin,n:WarehouseManagement.GoodsManagement; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=3,Free=32764,Min=8,Max=32767), v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: No connection is active/available to service this operation: HMGET c:Volo.Abp.PermissionManagement.PermissionGrant,k:AbpPro:pn:R,pk:admin,n:WarehouseManagement.GoodsManagement; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=3,Free=32764,Min=8,Max=32767), v: 2.2.4.27433
+ ---> StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 131) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at StackExchange.Redis.ConnectionMultiplexer.ThrowFailed[T](TaskCompletionSource`1 source, Exception unthrownException) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 2760
+--- End of stack trace from previous location ---
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisExtensions.HashMemberGetAsync(IDatabase cache, String key, String[] members)
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAndRefreshAsync(String key, Boolean getData, CancellationToken token)
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAsync(String key, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.GetAsync(TCacheKey key, Nullable`1 hideErrors, Boolean considerUow, CancellationToken token)
+2023-11-20 10:45:31.404 +08:00 [WRN] No connection is active/available to service this operation: HMGET c:Volo.Abp.PermissionManagement.PermissionGrant,k:AbpPro:pn:R,pk:admin,n:WarehouseManagement.WarehouseManagement; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=3,Free=32764,Min=8,Max=32767), v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: No connection is active/available to service this operation: HMGET c:Volo.Abp.PermissionManagement.PermissionGrant,k:AbpPro:pn:R,pk:admin,n:WarehouseManagement.WarehouseManagement; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=0,Free=1000,Min=8,Max=1000), WORKER: (Busy=3,Free=32764,Min=8,Max=32767), v: 2.2.4.27433
+ ---> StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 131) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at StackExchange.Redis.ConnectionMultiplexer.ThrowFailed[T](TaskCompletionSource`1 source, Exception unthrownException) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 2760
+--- End of stack trace from previous location ---
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisExtensions.HashMemberGetAsync(IDatabase cache, String key, String[] members)
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAndRefreshAsync(String key, Boolean getData, CancellationToken token)
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAsync(String key, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.GetAsync(TCacheKey key, Nullable`1 hideErrors, Boolean considerUow, CancellationToken token)
+2023-11-20 10:45:31.409 +08:00 [WRN] ---------- Exception Data ----------
+Redis-Multiplexer-Connects = 1/1/0
+Redis-Manager = 10 of 10 available
+Redis-Client-Name = LAPTOP-1BO4K28D
+Redis-ThreadPool-IO-Completion = (Busy=0,Free=1000,Min=8,Max=1000)
+Redis-ThreadPool-Workers = (Busy=3,Free=32764,Min=8,Max=32767)
+Redis-Busy-Workers = 3
+Redis-Version = 2.2.4.27433
+redis-command = HMGET c:Volo.Abp.PermissionManagement.PermissionGrant,k:AbpPro:pn:R,pk:admin,n:WarehouseManagement.GoodsManagement
+request-sent-status = WaitingToBeSent
+
+2023-11-20 10:45:31.413 +08:00 [WRN] ---------- Exception Data ----------
+Redis-Multiplexer-Connects = 1/1/0
+Redis-Manager = 10 of 10 available
+Redis-Client-Name = LAPTOP-1BO4K28D
+Redis-ThreadPool-IO-Completion = (Busy=0,Free=1000,Min=8,Max=1000)
+Redis-ThreadPool-Workers = (Busy=3,Free=32764,Min=8,Max=32767)
+Redis-Busy-Workers = 3
+Redis-Version = 2.2.4.27433
+redis-command = HMGET c:Volo.Abp.PermissionManagement.PermissionGrant,k:AbpPro:pn:R,pk:admin,n:WarehouseManagement.WarehouseManagement
+request-sent-status = WaitingToBeSent
+
+2023-11-20 10:45:31.467 +08:00 [WRN] No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=1,Free=999,Min=8,Max=1000), WORKER: (Busy=2,Free=32765,Min=8,Max=32767), v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=1,Free=999,Min=8,Max=1000), WORKER: (Busy=2,Free=32765,Min=8,Max=32767), v: 2.2.4.27433
+ ---> StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 131) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at StackExchange.Redis.ConnectionMultiplexer.ThrowFailed[T](TaskCompletionSource`1 source, Exception unthrownException) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 2760
+--- End of stack trace from previous location ---
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-11-20 10:45:31.476 +08:00 [WRN] No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=1,Free=999,Min=8,Max=1000), WORKER: (Busy=2,Free=32765,Min=8,Max=32767), v: 2.2.4.27433
+StackExchange.Redis.RedisConnectionException: No connection is active/available to service this operation: EVAL; 远程主机强迫关闭了一个现有的连接。, mc: 1/1/0, mgr: 10 of 10 available, clientName: LAPTOP-1BO4K28D, IOCP: (Busy=1,Free=999,Min=8,Max=1000), WORKER: (Busy=2,Free=32765,Min=8,Max=32767), v: 2.2.4.27433
+ ---> StackExchange.Redis.RedisConnectionException: SocketFailure (ReadSocketError/ConnectionReset, last-recv: 131) on localhost:6379/Subscription, Idle/Faulted, last: SUBSCRIBE, origin: ReadFromPipe, outstanding: 0, last-read: 1s ago, last-write: 1s ago, keep-alive: 60s, state: ConnectedEstablished, mgr: 4 of 10 available, in: 0, in-pipe: 0, out-pipe: 0, last-heartbeat: 0s ago, last-mbeat: 0s ago, global: 0s ago, v: 2.2.4.27433
+ ---> Pipelines.Sockets.Unofficial.ConnectionResetException: 远程主机强迫关闭了一个现有的连接。
+ ---> System.Net.Sockets.SocketException (10054): 远程主机强迫关闭了一个现有的连接。
+   at Pipelines.Sockets.Unofficial.Internal.Throw.Socket(Int32 errorCode) in /_/src/Pipelines.Sockets.Unofficial/Internal/Throw.cs:line 59
+   at Pipelines.Sockets.Unofficial.SocketAwaitableEventArgs.GetResult() in /_/src/Pipelines.Sockets.Unofficial/SocketAwaitableEventArgs.cs:line 74
+   at Pipelines.Sockets.Unofficial.SocketConnection.DoReceiveAsync() in /_/src/Pipelines.Sockets.Unofficial/SocketConnection.Receive.cs:line 64
+   --- End of inner exception stack trace ---
+   at System.IO.Pipelines.Pipe.GetReadResult(ReadResult& result)
+   at System.IO.Pipelines.Pipe.GetReadAsyncResult()
+   at System.IO.Pipelines.Pipe.DefaultPipeReader.GetResult(Int16 token)
+   at StackExchange.Redis.PhysicalConnection.ReadFromPipe() in /_/src/StackExchange.Redis/PhysicalConnection.cs:line 1496
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at StackExchange.Redis.ConnectionMultiplexer.ThrowFailed[T](TaskCompletionSource`1 source, Exception unthrownException) in /_/src/StackExchange.Redis/ConnectionMultiplexer.cs:line 2760
+--- End of stack trace from previous location ---
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2023-11-20 10:45:31.476 +08:00 [WRN] ---------- Exception Data ----------
+Redis-Multiplexer-Connects = 1/1/0
+Redis-Manager = 10 of 10 available
+Redis-Client-Name = LAPTOP-1BO4K28D
+Redis-ThreadPool-IO-Completion = (Busy=1,Free=999,Min=8,Max=1000)
+Redis-ThreadPool-Workers = (Busy=2,Free=32765,Min=8,Max=32767)
+Redis-Busy-Workers = 2
+Redis-Version = 2.2.4.27433
+redis-command = EVAL
+request-sent-status = WaitingToBeSent
+
+2023-11-20 10:45:31.482 +08:00 [WRN] ---------- Exception Data ----------
+Redis-Multiplexer-Connects = 1/1/0
+Redis-Manager = 10 of 10 available
+Redis-Client-Name = LAPTOP-1BO4K28D
+Redis-ThreadPool-IO-Completion = (Busy=1,Free=999,Min=8,Max=1000)
+Redis-ThreadPool-Workers = (Busy=2,Free=32765,Min=8,Max=32767)
+Redis-Busy-Workers = 2
+Redis-Version = 2.2.4.27433
+redis-command = EVAL
+request-sent-status = WaitingToBeSent
+
+2023-11-20 10:45:32.329 +08:00 [INF] Executed action method WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 1094.6343ms.
+2023-11-20 10:45:32.352 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Warehouses.Dto.WarehouseDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-11-20 10:45:32.406 +08:00 [INF] Executed action WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi) in 2250.1755ms
+2023-11-20 10:45:32.410 +08:00 [INF] Executed endpoint 'WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:45:32.455 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Warehouses/page application/json 2 - 200 - application/json;+charset=utf-8 2312.7855ms
+2023-11-20 10:45:32.462 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 1240.9606ms.
+2023-11-20 10:45:32.502 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-11-20 10:45:32.522 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 2112.1274ms
+2023-11-20 10:45:32.524 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:45:32.567 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 29 - 200 - application/json;+charset=utf-8 2190.0866ms
+2023-11-20 10:45:41.643 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/page - -
+2023-11-20 10:45:41.646 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:45:41.647 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/page - - - 204 - - 4.1574ms
+2023-11-20 10:45:41.648 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 41
+2023-11-20 10:45:41.656 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:45:41.659 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:45:41.665 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto]] GetPagingListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxListInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-11-20 10:45:44.779 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-11-20 10:45:45.002 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 221.185ms.
+2023-11-20 10:45:45.040 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-11-20 10:45:45.046 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 3378.7771ms
+2023-11-20 10:45:45.048 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:45:45.087 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 41 - 200 - application/json;+charset=utf-8 3438.5150ms
+2023-11-20 10:45:50.827 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/page - -
+2023-11-20 10:45:50.829 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:45:50.830 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/page - - - 204 - - 3.0741ms
+2023-11-20 10:45:50.831 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 42
+2023-11-20 10:45:50.831 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:45:50.833 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:45:50.834 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto]] GetPagingListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxListInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-11-20 10:45:50.863 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-11-20 10:45:50.884 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 19.9822ms.
+2023-11-20 10:45:50.886 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-11-20 10:45:50.887 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 52.2825ms
+2023-11-20 10:45:50.888 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:45:50.912 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 42 - 200 - application/json;+charset=utf-8 80.8835ms
+2023-11-20 10:45:55.159 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 41
+2023-11-20 10:45:55.161 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:45:55.162 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:45:55.163 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto]] GetPagingListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxListInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-11-20 10:45:55.212 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-11-20 10:45:55.236 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 20.5501ms.
+2023-11-20 10:45:55.249 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-11-20 10:45:55.250 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 86.0141ms
+2023-11-20 10:45:55.251 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:45:55.287 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 41 - 200 - application/json;+charset=utf-8 128.0528ms
+2023-11-20 10:45:56.663 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/page - -
+2023-11-20 10:45:56.666 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:45:56.666 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/page - - - 204 - - 3.0036ms
+2023-11-20 10:45:56.667 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 42
+2023-11-20 10:45:56.668 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:45:56.670 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:45:56.671 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto]] GetPagingListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxListInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-11-20 10:45:56.694 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-11-20 10:45:56.716 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 20.492ms.
+2023-11-20 10:45:56.718 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-11-20 10:45:56.719 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 46.6437ms
+2023-11-20 10:45:56.720 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:45:56.765 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 42 - 200 - application/json;+charset=utf-8 98.0228ms
+2023-11-20 10:46:03.187 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/delete - -
+2023-11-20 10:46:03.189 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:46:03.190 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/delete - - - 204 - - 3.4131ms
+2023-11-20 10:46:03.191 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/delete application/json 10
+2023-11-20 10:46:03.192 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:46:03.194 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.DeleteAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:46:03.197 +08:00 [INF] Route matched with {action = "Delete", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task DeleteAsync(Lion.AbpPro.Extension.Customs.Dtos.IdIntInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-11-20 10:46:03.208 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.DeleteAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-11-20 10:46:03.326 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.DeleteAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.EmptyResult in 116.7668ms.
+2023-11-20 10:46:03.386 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.DeleteAsync (WarehouseManagement.HttpApi) in 187.1586ms
+2023-11-20 10:46:03.387 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.DeleteAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:46:03.432 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/delete application/json 10 - 204 - - 241.3648ms
+2023-11-20 10:46:03.452 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/page - -
+2023-11-20 10:46:03.453 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:46:03.455 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/page - - - 204 - - 3.3607ms
+2023-11-20 10:46:03.456 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 42
+2023-11-20 10:46:03.457 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:46:03.458 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:46:03.459 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto]] GetPagingListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxListInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-11-20 10:46:03.481 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-11-20 10:46:03.508 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 24.6066ms.
+2023-11-20 10:46:03.510 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-11-20 10:46:03.512 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 50.6811ms
+2023-11-20 10:46:03.513 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:46:03.558 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 42 - 200 - application/json;+charset=utf-8 101.8680ms
+2023-11-20 10:46:03.583 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 42
+2023-11-20 10:46:03.585 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:46:03.589 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:46:03.591 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto]] GetPagingListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxListInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-11-20 10:46:03.609 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-11-20 10:46:03.633 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 23.2703ms.
+2023-11-20 10:46:03.637 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-11-20 10:46:03.639 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 47.2029ms
+2023-11-20 10:46:03.641 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:46:03.691 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 42 - 200 - application/json;+charset=utf-8 107.5984ms
+2023-11-20 10:46:15.787 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/create - -
+2023-11-20 10:46:15.788 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:46:15.789 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/create - - - 204 - - 2.4885ms
+2023-11-20 10:46:15.790 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/create application/json 29
+2023-11-20 10:46:15.793 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:46:15.795 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.CreateAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:46:15.798 +08:00 [INF] Route matched with {action = "Create", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto] CreateAsync(WarehouseManagement.StorageBoxs.Dto.CreateStorageBoxDto) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-11-20 10:46:15.836 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.CreateAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-11-20 10:46:15.915 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.CreateAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 76.1213ms.
+2023-11-20 10:46:15.957 +08:00 [INF] Executing ObjectResult, writing value of type 'WarehouseManagement.StorageBoxs.Dto.StorageBoxDto'.
+2023-11-20 10:46:15.960 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.CreateAsync (WarehouseManagement.HttpApi) in 160.4399ms
+2023-11-20 10:46:15.961 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.CreateAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:46:15.994 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/create application/json 29 - 200 - application/json;+charset=utf-8 203.4526ms
+2023-11-20 10:46:16.038 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/page - -
+2023-11-20 10:46:16.040 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:46:16.041 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/page - - - 204 - - 3.1329ms
+2023-11-20 10:46:16.042 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 42
+2023-11-20 10:46:16.043 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:46:16.045 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:46:16.046 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto]] GetPagingListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxListInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-11-20 10:46:16.070 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-11-20 10:46:16.094 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 22.7054ms.
+2023-11-20 10:46:16.097 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-11-20 10:46:16.098 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 50.1412ms
+2023-11-20 10:46:16.101 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:46:16.136 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 42 - 200 - application/json;+charset=utf-8 94.0168ms
+2023-11-20 10:46:17.538 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 42
+2023-11-20 10:46:17.540 +08:00 [INF] CORS policy execution successful.
+2023-11-20 10:46:17.542 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:46:17.543 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto]] GetPagingListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxListInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2023-11-20 10:46:17.593 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2023-11-20 10:46:17.620 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 23.5811ms.
+2023-11-20 10:46:17.621 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2023-11-20 10:46:17.622 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 78.5268ms
+2023-11-20 10:46:17.623 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2023-11-20 10:46:17.649 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 42 - 200 - application/json;+charset=utf-8 110.6740ms

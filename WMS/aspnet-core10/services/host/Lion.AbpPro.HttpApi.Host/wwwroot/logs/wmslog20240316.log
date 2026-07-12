@@ -1,0 +1,820 @@
+2024-03-16 09:42:57.305 +08:00 [INF] Starting default Dispatcher
+2024-03-16 09:42:57.384 +08:00 [INF] Starting the processing server.
+2024-03-16 09:42:57.386 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleEto.Deleted
+2024-03-16 09:42:57.387 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleNameChangedEto
+2024-03-16 09:42:57.387 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 MyApp.StockTask.Completed
+2024-03-16 09:42:57.388 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Lion.AbpPro.NotificationManagement.Notifications.DistributedEvents.CreatedNotificationDistributedEvent
+2024-03-16 09:42:57.409 +08:00 [INF] ### CAP started!
+2024-03-16 09:42:57.440 +08:00 [INF] Loaded ABP modules:
+2024-03-16 09:42:57.441 +08:00 [INF] - Lion.AbpPro.AbpProHttpApiHostModule
+2024-03-16 09:42:57.443 +08:00 [INF]   - Lion.AbpPro.AbpProHttpApiModule
+2024-03-16 09:42:57.444 +08:00 [INF]     - Lion.AbpPro.AbpProApplicationContractsModule
+2024-03-16 09:42:57.444 +08:00 [INF]       - Lion.AbpPro.AbpProDomainSharedModule
+2024-03-16 09:42:57.445 +08:00 [INF]         - Volo.Abp.AuditLogging.AbpAuditLoggingDomainSharedModule
+2024-03-16 09:42:57.445 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainSharedModule
+2024-03-16 09:42:57.446 +08:00 [INF]         - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainSharedModule
+2024-03-16 09:42:57.446 +08:00 [INF]           - Volo.Abp.Validation.AbpValidationModule
+2024-03-16 09:42:57.447 +08:00 [INF]             - Volo.Abp.Validation.AbpValidationAbstractionsModule
+2024-03-16 09:42:57.447 +08:00 [INF]             - Volo.Abp.Localization.AbpLocalizationModule
+2024-03-16 09:42:57.448 +08:00 [INF]               - Volo.Abp.VirtualFileSystem.AbpVirtualFileSystemModule
+2024-03-16 09:42:57.448 +08:00 [INF]               - Volo.Abp.Settings.AbpSettingsModule
+2024-03-16 09:42:57.449 +08:00 [INF]                 - Volo.Abp.Localization.AbpLocalizationAbstractionsModule
+2024-03-16 09:42:57.449 +08:00 [INF]                 - Volo.Abp.Security.AbpSecurityModule
+2024-03-16 09:42:57.449 +08:00 [INF]                 - Volo.Abp.MultiTenancy.AbpMultiTenancyModule
+2024-03-16 09:42:57.450 +08:00 [INF]                   - Volo.Abp.Data.AbpDataModule
+2024-03-16 09:42:57.450 +08:00 [INF]                     - Volo.Abp.ObjectExtending.AbpObjectExtendingModule
+2024-03-16 09:42:57.451 +08:00 [INF]                     - Volo.Abp.Uow.AbpUnitOfWorkModule
+2024-03-16 09:42:57.451 +08:00 [INF]                     - Volo.Abp.EventBus.Abstractions.AbpEventBusAbstractionsModule
+2024-03-16 09:42:57.452 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityDomainSharedModule
+2024-03-16 09:42:57.452 +08:00 [INF]           - Volo.Abp.Users.AbpUsersDomainSharedModule
+2024-03-16 09:42:57.453 +08:00 [INF]           - Volo.Abp.Features.AbpFeaturesModule
+2024-03-16 09:42:57.453 +08:00 [INF]             - Volo.Abp.Authorization.AbpAuthorizationAbstractionsModule
+2024-03-16 09:42:57.454 +08:00 [INF]         - Volo.Abp.IdentityServer.AbpIdentityServerDomainSharedModule
+2024-03-16 09:42:57.454 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainSharedModule
+2024-03-16 09:42:57.454 +08:00 [INF]         - Volo.Abp.SettingManagement.AbpSettingManagementDomainSharedModule
+2024-03-16 09:42:57.455 +08:00 [INF]         - Volo.Abp.TenantManagement.AbpTenantManagementDomainSharedModule
+2024-03-16 09:42:57.455 +08:00 [INF]         - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainSharedModule
+2024-03-16 09:42:57.456 +08:00 [INF]         - Lion.AbpPro.FileManagement.FileManagementDomainSharedModule
+2024-03-16 09:42:57.456 +08:00 [INF]         - Lion.AbpPro.BookManagement.BookManagementDomainSharedModule
+2024-03-16 09:42:57.457 +08:00 [INF]         - WarehouseManagement.WarehouseManagementDomainSharedModule
+2024-03-16 09:42:57.457 +08:00 [INF]       - Volo.Abp.Account.AbpAccountApplicationContractsModule
+2024-03-16 09:42:57.458 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityApplicationContractsModule
+2024-03-16 09:42:57.458 +08:00 [INF]           - Volo.Abp.Users.AbpUsersAbstractionModule
+2024-03-16 09:42:57.459 +08:00 [INF]             - Volo.Abp.EventBus.AbpEventBusModule
+2024-03-16 09:42:57.460 +08:00 [INF]               - Volo.Abp.Json.AbpJsonModule
+2024-03-16 09:42:57.460 +08:00 [INF]                 - Volo.Abp.Timing.AbpTimingModule
+2024-03-16 09:42:57.461 +08:00 [INF]               - Volo.Abp.Guids.AbpGuidsModule
+2024-03-16 09:42:57.461 +08:00 [INF]               - Volo.Abp.BackgroundWorkers.AbpBackgroundWorkersModule
+2024-03-16 09:42:57.462 +08:00 [INF]                 - Volo.Abp.Threading.AbpThreadingModule
+2024-03-16 09:42:57.462 +08:00 [INF]               - Volo.Abp.DistributedLocking.AbpDistributedLockingAbstractionsModule
+2024-03-16 09:42:57.463 +08:00 [INF]           - Volo.Abp.Authorization.AbpAuthorizationModule
+2024-03-16 09:42:57.464 +08:00 [INF]           - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationContractsModule
+2024-03-16 09:42:57.465 +08:00 [INF]             - Volo.Abp.Application.AbpDddApplicationContractsModule
+2024-03-16 09:42:57.465 +08:00 [INF]               - Volo.Abp.Auditing.AbpAuditingContractsModule
+2024-03-16 09:42:57.466 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationContractsModule
+2024-03-16 09:42:57.466 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementApplicationContractsModule
+2024-03-16 09:42:57.467 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementApplicationContractsModule
+2024-03-16 09:42:57.467 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationContractsModule
+2024-03-16 09:42:57.468 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementApplicationContractsModule
+2024-03-16 09:42:57.469 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementApplicationContractsModule
+2024-03-16 09:42:57.469 +08:00 [INF]       - WarehouseManagement.WarehouseManagementApplicationContractsModule
+2024-03-16 09:42:57.470 +08:00 [INF]     - Volo.Abp.Account.AbpAccountHttpApiModule
+2024-03-16 09:42:57.470 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityHttpApiModule
+2024-03-16 09:42:57.471 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcModule
+2024-03-16 09:42:57.471 +08:00 [INF]           - Volo.Abp.AspNetCore.AbpAspNetCoreModule
+2024-03-16 09:42:57.471 +08:00 [INF]             - Volo.Abp.Auditing.AbpAuditingModule
+2024-03-16 09:42:57.472 +08:00 [INF]             - Volo.Abp.Http.AbpHttpModule
+2024-03-16 09:42:57.472 +08:00 [INF]               - Volo.Abp.Http.AbpHttpAbstractionsModule
+2024-03-16 09:42:57.473 +08:00 [INF]               - Volo.Abp.Minify.AbpMinifyModule
+2024-03-16 09:42:57.473 +08:00 [INF]             - Volo.Abp.ExceptionHandling.AbpExceptionHandlingModule
+2024-03-16 09:42:57.474 +08:00 [INF]           - Volo.Abp.ApiVersioning.AbpApiVersioningAbstractionsModule
+2024-03-16 09:42:57.474 +08:00 [INF]           - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcContractsModule
+2024-03-16 09:42:57.475 +08:00 [INF]           - Volo.Abp.UI.Navigation.AbpUiNavigationModule
+2024-03-16 09:42:57.475 +08:00 [INF]             - Volo.Abp.UI.AbpUiModule
+2024-03-16 09:42:57.476 +08:00 [INF]           - Volo.Abp.GlobalFeatures.AbpGlobalFeaturesModule
+2024-03-16 09:42:57.476 +08:00 [INF]           - Volo.Abp.Application.AbpDddApplicationModule
+2024-03-16 09:42:57.477 +08:00 [INF]             - Volo.Abp.Domain.AbpDddDomainModule
+2024-03-16 09:42:57.477 +08:00 [INF]               - Volo.Abp.ObjectMapping.AbpObjectMappingModule
+2024-03-16 09:42:57.478 +08:00 [INF]               - Volo.Abp.Specifications.AbpSpecificationsModule
+2024-03-16 09:42:57.479 +08:00 [INF]     - Volo.Abp.PermissionManagement.HttpApi.AbpPermissionManagementHttpApiModule
+2024-03-16 09:42:57.479 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementHttpApiModule
+2024-03-16 09:42:57.480 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementHttpApiModule
+2024-03-16 09:42:57.480 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementHttpApiModule
+2024-03-16 09:42:57.481 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementHttpApiModule
+2024-03-16 09:42:57.481 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementHttpApiModule
+2024-03-16 09:42:57.482 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationContractsModule
+2024-03-16 09:42:57.482 +08:00 [INF]         - Lion.AbpPro.NotificationManagement.NotificationManagementDomainSharedModule
+2024-03-16 09:42:57.482 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementHttpApiModule
+2024-03-16 09:42:57.483 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementHttpApiModule
+2024-03-16 09:42:57.483 +08:00 [INF]     - WarehouseManagement.WarehouseManagementHttpApiModule
+2024-03-16 09:42:57.484 +08:00 [INF]   - Lion.AbpPro.Shared.Hosting.Microservices.SharedHostingMicroserviceModule
+2024-03-16 09:42:57.484 +08:00 [INF]     - Volo.Abp.Swashbuckle.AbpSwashbuckleModule
+2024-03-16 09:42:57.485 +08:00 [INF]     - Volo.Abp.Autofac.AbpAutofacModule
+2024-03-16 09:42:57.485 +08:00 [INF]       - Volo.Abp.Castle.AbpCastleCoreModule
+2024-03-16 09:42:57.486 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.MultiTenancy.AbpAspNetCoreMvcUiMultiTenancyModule
+2024-03-16 09:42:57.486 +08:00 [INF]     - Volo.Abp.AspNetCore.Mvc.UI.Theme.Shared.AbpAspNetCoreMvcUiThemeSharedModule
+2024-03-16 09:42:57.486 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Bootstrap.AbpAspNetCoreMvcUiBootstrapModule
+2024-03-16 09:42:57.487 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.AbpAspNetCoreMvcUiModule
+2024-03-16 09:42:57.487 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Packages.AbpAspNetCoreMvcUiPackagesModule
+2024-03-16 09:42:57.488 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingAbstractionsModule
+2024-03-16 09:42:57.488 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Widgets.AbpAspNetCoreMvcUiWidgetsModule
+2024-03-16 09:42:57.489 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingModule
+2024-03-16 09:42:57.489 +08:00 [INF]     - Volo.Abp.AspNetCore.MultiTenancy.AbpAspNetCoreMultiTenancyModule
+2024-03-16 09:42:57.490 +08:00 [INF]   - Lion.AbpPro.EntityFrameworkCore.AbpProEntityFrameworkCoreModule
+2024-03-16 09:42:57.490 +08:00 [INF]     - Lion.AbpPro.AbpProDomainModule
+2024-03-16 09:42:57.491 +08:00 [INF]       - Volo.Abp.AuditLogging.AbpAuditLoggingDomainModule
+2024-03-16 09:42:57.491 +08:00 [INF]       - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainModule
+2024-03-16 09:42:57.492 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsModule
+2024-03-16 09:42:57.492 +08:00 [INF]           - Volo.Abp.BackgroundJobs.AbpBackgroundJobsAbstractionsModule
+2024-03-16 09:42:57.493 +08:00 [INF]         - Volo.Abp.AutoMapper.AbpAutoMapperModule
+2024-03-16 09:42:57.493 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainModule
+2024-03-16 09:42:57.494 +08:00 [INF]         - Volo.Abp.Caching.AbpCachingModule
+2024-03-16 09:42:57.494 +08:00 [INF]           - Volo.Abp.Serialization.AbpSerializationModule
+2024-03-16 09:42:57.495 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityDomainModule
+2024-03-16 09:42:57.495 +08:00 [INF]         - Volo.Abp.Users.AbpUsersDomainModule
+2024-03-16 09:42:57.496 +08:00 [INF]       - Volo.Abp.PermissionManagement.Identity.AbpPermissionManagementDomainIdentityModule
+2024-03-16 09:42:57.496 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainModule
+2024-03-16 09:42:57.497 +08:00 [INF]       - Volo.Abp.IdentityServer.AbpIdentityServerDomainModule
+2024-03-16 09:42:57.497 +08:00 [INF]       - Volo.Abp.PermissionManagement.IdentityServer.AbpPermissionManagementDomainIdentityServerModule
+2024-03-16 09:42:57.498 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementDomainModule
+2024-03-16 09:42:57.498 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementDomainModule
+2024-03-16 09:42:57.499 +08:00 [INF]       - Volo.Abp.Emailing.AbpEmailingModule
+2024-03-16 09:42:57.499 +08:00 [INF]         - Volo.Abp.TextTemplating.AbpTextTemplatingModule
+2024-03-16 09:42:57.500 +08:00 [INF]           - Volo.Abp.TextTemplating.Scriban.AbpTextTemplatingScribanModule
+2024-03-16 09:42:57.500 +08:00 [INF]             - Volo.Abp.TextTemplating.AbpTextTemplatingCoreModule
+2024-03-16 09:42:57.501 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainModule
+2024-03-16 09:42:57.501 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementDomainModule
+2024-03-16 09:42:57.502 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementDomainModule
+2024-03-16 09:42:57.502 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementDomainModule
+2024-03-16 09:42:57.503 +08:00 [INF]       - WarehouseManagement.WarehouseManagementDomainModule
+2024-03-16 09:42:57.503 +08:00 [INF]     - Volo.Abp.Identity.EntityFrameworkCore.AbpIdentityEntityFrameworkCoreModule
+2024-03-16 09:42:57.503 +08:00 [INF]       - Volo.Abp.Users.EntityFrameworkCore.AbpUsersEntityFrameworkCoreModule
+2024-03-16 09:42:57.504 +08:00 [INF]         - Volo.Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule
+2024-03-16 09:42:57.504 +08:00 [INF]     - Volo.Abp.IdentityServer.EntityFrameworkCore.AbpIdentityServerEntityFrameworkCoreModule
+2024-03-16 09:42:57.505 +08:00 [INF]     - Volo.Abp.PermissionManagement.EntityFrameworkCore.AbpPermissionManagementEntityFrameworkCoreModule
+2024-03-16 09:42:57.505 +08:00 [INF]     - Volo.Abp.SettingManagement.EntityFrameworkCore.AbpSettingManagementEntityFrameworkCoreModule
+2024-03-16 09:42:57.506 +08:00 [INF]     - Volo.Abp.EntityFrameworkCore.MySQL.AbpEntityFrameworkCoreMySQLModule
+2024-03-16 09:42:57.506 +08:00 [INF]     - Volo.Abp.BackgroundJobs.EntityFrameworkCore.AbpBackgroundJobsEntityFrameworkCoreModule
+2024-03-16 09:42:57.507 +08:00 [INF]     - Volo.Abp.AuditLogging.EntityFrameworkCore.AbpAuditLoggingEntityFrameworkCoreModule
+2024-03-16 09:42:57.507 +08:00 [INF]     - Volo.Abp.TenantManagement.EntityFrameworkCore.AbpTenantManagementEntityFrameworkCoreModule
+2024-03-16 09:42:57.508 +08:00 [INF]     - Volo.Abp.FeatureManagement.EntityFrameworkCore.AbpFeatureManagementEntityFrameworkCoreModule
+2024-03-16 09:42:57.508 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.EntityFrameworkCore.DataDictionaryManagementEntityFrameworkCoreModule
+2024-03-16 09:42:57.509 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.EntityFrameworkCore.NotificationManagementEntityFrameworkCoreModule
+2024-03-16 09:42:57.510 +08:00 [INF]     - Lion.AbpPro.FileManagement.EntityFrameworkCore.FileManagementEntityFrameworkCoreModule
+2024-03-16 09:42:57.510 +08:00 [INF]     - Lion.AbpPro.BookManagement.EntityFrameworkCore.BookManagementEntityFrameworkCoreModule
+2024-03-16 09:42:57.511 +08:00 [INF]     - WarehouseManagement.EntityFrameworkCore.WarehouseManagementEntityFrameworkCoreModule
+2024-03-16 09:42:57.511 +08:00 [INF]   - Volo.Abp.AspNetCore.Authentication.JwtBearer.AbpAspNetCoreAuthenticationJwtBearerModule
+2024-03-16 09:42:57.512 +08:00 [INF]   - Volo.Abp.AspNetCore.Serilog.AbpAspNetCoreSerilogModule
+2024-03-16 09:42:57.512 +08:00 [INF]   - Volo.Abp.Account.Web.AbpAccountWebModule
+2024-03-16 09:42:57.513 +08:00 [INF]     - Volo.Abp.Identity.AspNetCore.AbpIdentityAspNetCoreModule
+2024-03-16 09:42:57.513 +08:00 [INF]   - Volo.Abp.BackgroundJobs.Hangfire.AbpBackgroundJobsHangfireModule
+2024-03-16 09:42:57.514 +08:00 [INF]     - Volo.Abp.Hangfire.AbpHangfireModule
+2024-03-16 09:42:57.514 +08:00 [INF]   - Lion.AbpPro.AbpProApplicationModule
+2024-03-16 09:42:57.515 +08:00 [INF]     - Volo.Abp.Account.AbpAccountApplicationModule
+2024-03-16 09:42:57.515 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityApplicationModule
+2024-03-16 09:42:57.516 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationModule
+2024-03-16 09:42:57.516 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementApplicationModule
+2024-03-16 09:42:57.517 +08:00 [INF]     - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationModule
+2024-03-16 09:42:57.517 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementApplicationModule
+2024-03-16 09:42:57.518 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationModule
+2024-03-16 09:42:57.518 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationModule
+2024-03-16 09:42:57.518 +08:00 [INF]       - Volo.Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule
+2024-03-16 09:42:57.519 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementApplicationModule
+2024-03-16 09:42:57.519 +08:00 [INF]       - Volo.Abp.BlobStoring.Aliyun.AbpBlobStoringAliyunModule
+2024-03-16 09:42:57.520 +08:00 [INF]         - Volo.Abp.BlobStoring.AbpBlobStoringModule
+2024-03-16 09:42:57.520 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementApplicationModule
+2024-03-16 09:42:57.521 +08:00 [INF]     - WarehouseManagement.WarehouseManagementApplicationModule
+2024-03-16 09:42:57.521 +08:00 [INF]   - Lion.AbpPro.CAP.AbpProAbpCapModule
+2024-03-16 09:42:57.522 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.Theme.Basic.AbpAspNetCoreMvcUiBasicThemeModule
+2024-03-16 09:42:57.522 +08:00 [INF]   - Volo.Abp.Caching.StackExchangeRedis.AbpCachingStackExchangeRedisModule
+2024-03-16 09:42:57.876 +08:00 [INF] DB tables already exist. Exit install
+2024-03-16 09:42:57.912 +08:00 [INF] Starting Hangfire Server using job storage: 'Server: localhost@daer'
+2024-03-16 09:42:57.913 +08:00 [INF] Using the following options for SQL Server job storage:
+2024-03-16 09:42:57.914 +08:00 [INF]     Queue poll interval: 00:00:15.
+2024-03-16 09:42:57.915 +08:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2024-03-16 09:42:58.206 +08:00 [INF] Server laptop-1bo4k28d:28480:ccef1714 successfully announced in 251.7785 ms
+2024-03-16 09:42:58.215 +08:00 [INF] Server laptop-1bo4k28d:28480:ccef1714 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2024-03-16 09:42:58.237 +08:00 [INF] 1 servers were removed due to timeout
+2024-03-16 09:42:58.467 +08:00 [INF] Server laptop-1bo4k28d:28480:ccef1714 all the dispatchers started
+2024-03-16 09:42:58.651 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: LAPTOP-1BO4K28D_72e9eb49744042e784a9ae8ae9eebadd
+2024-03-16 09:42:58.696 +08:00 [INF] Connected to Redis.
+2024-03-16 09:42:58.696 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: LAPTOP-1BO4K28D_a80f23198439470089fb13e616be4cb4
+2024-03-16 09:42:58.706 +08:00 [INF] Connected to Redis.
+2024-03-16 09:42:58.733 +08:00 [INF] Initialized all ABP modules.
+2024-03-16 09:42:58.828 +08:00 [INF] Now listening on: http://[::]:5000
+2024-03-16 09:42:58.831 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2024-03-16 09:42:58.832 +08:00 [INF] Hosting environment: Development
+2024-03-16 09:42:58.833 +08:00 [INF] Content root path: D:\Project\daer\host\aspnet-core\services\host\Lion.AbpPro.HttpApi.Host
+2024-03-16 09:43:06.507 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - -
+2024-03-16 09:43:06.883 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-16 09:43:07.052 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-16 09:43:07.774 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/_framework/aspnetcore-browser-refresh.js - -
+2024-03-16 09:43:07.779 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/_vs/browserLink - -
+2024-03-16 09:43:07.783 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/_framework/aspnetcore-browser-refresh.js - - - 200 12018 application/javascript;+charset=utf-8 7.6496ms
+2024-03-16 09:43:07.810 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - - - 200 - text/html;charset=utf-8 1306.3122ms
+2024-03-16 09:43:07.838 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 58.5878ms
+2024-03-16 09:43:07.909 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/AbpPro/swagger.json - -
+2024-03-16 09:43:09.453 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/AbpPro/swagger.json - - - 200 - application/json;charset=utf-8 1543.7861ms
+2024-03-16 09:43:33.390 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/abp/Swashbuckle/SetCsrfCookie - -
+2024-03-16 09:43:33.432 +08:00 [INF] Executing endpoint 'Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle)'
+2024-03-16 09:43:33.458 +08:00 [INF] Route matched with {area = "Abp", action = "SetCsrfCookie", controller = "AbpSwashbuckle", page = ""}. Executing controller action with signature Void SetCsrfCookie() on controller Volo.Abp.Swashbuckle.AbpSwashbuckleController (Volo.Abp.Swashbuckle).
+2024-03-16 09:43:33.506 +08:00 [INF] Executing action method Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle) - Validation state: "Valid"
+2024-03-16 09:43:33.520 +08:00 [WRN] The cookie 'XSRF-TOKEN' has set 'SameSite=None' and must also set 'Secure'.
+2024-03-16 09:43:33.526 +08:00 [INF] Executed action method Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle), returned result Microsoft.AspNetCore.Mvc.EmptyResult in 9.549ms.
+2024-03-16 09:43:33.538 +08:00 [INF] Executed action Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle) in 71.4116ms
+2024-03-16 09:43:33.540 +08:00 [INF] Executed endpoint 'Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle)'
+2024-03-16 09:43:33.542 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/abp/Swashbuckle/SetCsrfCookie - - - 204 - - 152.1126ms
+2024-03-16 09:43:33.569 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StockTasks/callyongyouup - 0
+2024-03-16 09:43:33.573 +08:00 [INF] CORS policy execution failed.
+2024-03-16 09:43:33.575 +08:00 [INF] Request origin http://localhost:5000 does not have permission to access the resource.
+2024-03-16 09:43:33.577 +08:00 [INF] Executing endpoint 'WarehouseManagement.StockTasks.StockTasksController.CallYongYouUp (WarehouseManagement.HttpApi)'
+2024-03-16 09:43:33.582 +08:00 [INF] Route matched with {action = "CallYongYouUp", controller = "StockTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Boolean] CallYongYouUp() on controller WarehouseManagement.StockTasks.StockTasksController (WarehouseManagement.HttpApi).
+2024-03-16 09:43:35.857 +08:00 [INF] Executing action method WarehouseManagement.StockTasks.StockTasksController.CallYongYouUp (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-16 09:43:35.885 +08:00 [INF] 开始通知YongYongUp
+2024-03-16 09:44:29.228 +08:00 [INF] Starting default Dispatcher
+2024-03-16 09:44:29.301 +08:00 [INF] Starting the processing server.
+2024-03-16 09:44:29.304 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleEto.Deleted
+2024-03-16 09:44:29.304 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleNameChangedEto
+2024-03-16 09:44:29.305 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 MyApp.StockTask.Completed
+2024-03-16 09:44:29.305 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Lion.AbpPro.NotificationManagement.Notifications.DistributedEvents.CreatedNotificationDistributedEvent
+2024-03-16 09:44:29.326 +08:00 [INF] ### CAP started!
+2024-03-16 09:44:29.356 +08:00 [INF] Loaded ABP modules:
+2024-03-16 09:44:29.358 +08:00 [INF] - Lion.AbpPro.AbpProHttpApiHostModule
+2024-03-16 09:44:29.358 +08:00 [INF]   - Lion.AbpPro.AbpProHttpApiModule
+2024-03-16 09:44:29.359 +08:00 [INF]     - Lion.AbpPro.AbpProApplicationContractsModule
+2024-03-16 09:44:29.359 +08:00 [INF]       - Lion.AbpPro.AbpProDomainSharedModule
+2024-03-16 09:44:29.360 +08:00 [INF]         - Volo.Abp.AuditLogging.AbpAuditLoggingDomainSharedModule
+2024-03-16 09:44:29.360 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainSharedModule
+2024-03-16 09:44:29.361 +08:00 [INF]         - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainSharedModule
+2024-03-16 09:44:29.361 +08:00 [INF]           - Volo.Abp.Validation.AbpValidationModule
+2024-03-16 09:44:29.362 +08:00 [INF]             - Volo.Abp.Validation.AbpValidationAbstractionsModule
+2024-03-16 09:44:29.362 +08:00 [INF]             - Volo.Abp.Localization.AbpLocalizationModule
+2024-03-16 09:44:29.363 +08:00 [INF]               - Volo.Abp.VirtualFileSystem.AbpVirtualFileSystemModule
+2024-03-16 09:44:29.363 +08:00 [INF]               - Volo.Abp.Settings.AbpSettingsModule
+2024-03-16 09:44:29.363 +08:00 [INF]                 - Volo.Abp.Localization.AbpLocalizationAbstractionsModule
+2024-03-16 09:44:29.364 +08:00 [INF]                 - Volo.Abp.Security.AbpSecurityModule
+2024-03-16 09:44:29.364 +08:00 [INF]                 - Volo.Abp.MultiTenancy.AbpMultiTenancyModule
+2024-03-16 09:44:29.365 +08:00 [INF]                   - Volo.Abp.Data.AbpDataModule
+2024-03-16 09:44:29.365 +08:00 [INF]                     - Volo.Abp.ObjectExtending.AbpObjectExtendingModule
+2024-03-16 09:44:29.366 +08:00 [INF]                     - Volo.Abp.Uow.AbpUnitOfWorkModule
+2024-03-16 09:44:29.366 +08:00 [INF]                     - Volo.Abp.EventBus.Abstractions.AbpEventBusAbstractionsModule
+2024-03-16 09:44:29.366 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityDomainSharedModule
+2024-03-16 09:44:29.367 +08:00 [INF]           - Volo.Abp.Users.AbpUsersDomainSharedModule
+2024-03-16 09:44:29.368 +08:00 [INF]           - Volo.Abp.Features.AbpFeaturesModule
+2024-03-16 09:44:29.368 +08:00 [INF]             - Volo.Abp.Authorization.AbpAuthorizationAbstractionsModule
+2024-03-16 09:44:29.369 +08:00 [INF]         - Volo.Abp.IdentityServer.AbpIdentityServerDomainSharedModule
+2024-03-16 09:44:29.369 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainSharedModule
+2024-03-16 09:44:29.370 +08:00 [INF]         - Volo.Abp.SettingManagement.AbpSettingManagementDomainSharedModule
+2024-03-16 09:44:29.370 +08:00 [INF]         - Volo.Abp.TenantManagement.AbpTenantManagementDomainSharedModule
+2024-03-16 09:44:29.370 +08:00 [INF]         - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainSharedModule
+2024-03-16 09:44:29.371 +08:00 [INF]         - Lion.AbpPro.FileManagement.FileManagementDomainSharedModule
+2024-03-16 09:44:29.371 +08:00 [INF]         - Lion.AbpPro.BookManagement.BookManagementDomainSharedModule
+2024-03-16 09:44:29.372 +08:00 [INF]         - WarehouseManagement.WarehouseManagementDomainSharedModule
+2024-03-16 09:44:29.373 +08:00 [INF]       - Volo.Abp.Account.AbpAccountApplicationContractsModule
+2024-03-16 09:44:29.373 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityApplicationContractsModule
+2024-03-16 09:44:29.374 +08:00 [INF]           - Volo.Abp.Users.AbpUsersAbstractionModule
+2024-03-16 09:44:29.374 +08:00 [INF]             - Volo.Abp.EventBus.AbpEventBusModule
+2024-03-16 09:44:29.375 +08:00 [INF]               - Volo.Abp.Json.AbpJsonModule
+2024-03-16 09:44:29.375 +08:00 [INF]                 - Volo.Abp.Timing.AbpTimingModule
+2024-03-16 09:44:29.376 +08:00 [INF]               - Volo.Abp.Guids.AbpGuidsModule
+2024-03-16 09:44:29.376 +08:00 [INF]               - Volo.Abp.BackgroundWorkers.AbpBackgroundWorkersModule
+2024-03-16 09:44:29.377 +08:00 [INF]                 - Volo.Abp.Threading.AbpThreadingModule
+2024-03-16 09:44:29.378 +08:00 [INF]               - Volo.Abp.DistributedLocking.AbpDistributedLockingAbstractionsModule
+2024-03-16 09:44:29.378 +08:00 [INF]           - Volo.Abp.Authorization.AbpAuthorizationModule
+2024-03-16 09:44:29.379 +08:00 [INF]           - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationContractsModule
+2024-03-16 09:44:29.379 +08:00 [INF]             - Volo.Abp.Application.AbpDddApplicationContractsModule
+2024-03-16 09:44:29.380 +08:00 [INF]               - Volo.Abp.Auditing.AbpAuditingContractsModule
+2024-03-16 09:44:29.380 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationContractsModule
+2024-03-16 09:44:29.380 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementApplicationContractsModule
+2024-03-16 09:44:29.381 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementApplicationContractsModule
+2024-03-16 09:44:29.381 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationContractsModule
+2024-03-16 09:44:29.382 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementApplicationContractsModule
+2024-03-16 09:44:29.382 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementApplicationContractsModule
+2024-03-16 09:44:29.383 +08:00 [INF]       - WarehouseManagement.WarehouseManagementApplicationContractsModule
+2024-03-16 09:44:29.383 +08:00 [INF]     - Volo.Abp.Account.AbpAccountHttpApiModule
+2024-03-16 09:44:29.383 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityHttpApiModule
+2024-03-16 09:44:29.384 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcModule
+2024-03-16 09:44:29.384 +08:00 [INF]           - Volo.Abp.AspNetCore.AbpAspNetCoreModule
+2024-03-16 09:44:29.385 +08:00 [INF]             - Volo.Abp.Auditing.AbpAuditingModule
+2024-03-16 09:44:29.385 +08:00 [INF]             - Volo.Abp.Http.AbpHttpModule
+2024-03-16 09:44:29.386 +08:00 [INF]               - Volo.Abp.Http.AbpHttpAbstractionsModule
+2024-03-16 09:44:29.386 +08:00 [INF]               - Volo.Abp.Minify.AbpMinifyModule
+2024-03-16 09:44:29.387 +08:00 [INF]             - Volo.Abp.ExceptionHandling.AbpExceptionHandlingModule
+2024-03-16 09:44:29.387 +08:00 [INF]           - Volo.Abp.ApiVersioning.AbpApiVersioningAbstractionsModule
+2024-03-16 09:44:29.388 +08:00 [INF]           - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcContractsModule
+2024-03-16 09:44:29.388 +08:00 [INF]           - Volo.Abp.UI.Navigation.AbpUiNavigationModule
+2024-03-16 09:44:29.388 +08:00 [INF]             - Volo.Abp.UI.AbpUiModule
+2024-03-16 09:44:29.389 +08:00 [INF]           - Volo.Abp.GlobalFeatures.AbpGlobalFeaturesModule
+2024-03-16 09:44:29.389 +08:00 [INF]           - Volo.Abp.Application.AbpDddApplicationModule
+2024-03-16 09:44:29.390 +08:00 [INF]             - Volo.Abp.Domain.AbpDddDomainModule
+2024-03-16 09:44:29.390 +08:00 [INF]               - Volo.Abp.ObjectMapping.AbpObjectMappingModule
+2024-03-16 09:44:29.391 +08:00 [INF]               - Volo.Abp.Specifications.AbpSpecificationsModule
+2024-03-16 09:44:29.391 +08:00 [INF]     - Volo.Abp.PermissionManagement.HttpApi.AbpPermissionManagementHttpApiModule
+2024-03-16 09:44:29.392 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementHttpApiModule
+2024-03-16 09:44:29.392 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementHttpApiModule
+2024-03-16 09:44:29.392 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementHttpApiModule
+2024-03-16 09:44:29.393 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementHttpApiModule
+2024-03-16 09:44:29.393 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementHttpApiModule
+2024-03-16 09:44:29.394 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationContractsModule
+2024-03-16 09:44:29.394 +08:00 [INF]         - Lion.AbpPro.NotificationManagement.NotificationManagementDomainSharedModule
+2024-03-16 09:44:29.395 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementHttpApiModule
+2024-03-16 09:44:29.395 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementHttpApiModule
+2024-03-16 09:44:29.396 +08:00 [INF]     - WarehouseManagement.WarehouseManagementHttpApiModule
+2024-03-16 09:44:29.396 +08:00 [INF]   - Lion.AbpPro.Shared.Hosting.Microservices.SharedHostingMicroserviceModule
+2024-03-16 09:44:29.397 +08:00 [INF]     - Volo.Abp.Swashbuckle.AbpSwashbuckleModule
+2024-03-16 09:44:29.397 +08:00 [INF]     - Volo.Abp.Autofac.AbpAutofacModule
+2024-03-16 09:44:29.398 +08:00 [INF]       - Volo.Abp.Castle.AbpCastleCoreModule
+2024-03-16 09:44:29.398 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.MultiTenancy.AbpAspNetCoreMvcUiMultiTenancyModule
+2024-03-16 09:44:29.398 +08:00 [INF]     - Volo.Abp.AspNetCore.Mvc.UI.Theme.Shared.AbpAspNetCoreMvcUiThemeSharedModule
+2024-03-16 09:44:29.399 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Bootstrap.AbpAspNetCoreMvcUiBootstrapModule
+2024-03-16 09:44:29.399 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.AbpAspNetCoreMvcUiModule
+2024-03-16 09:44:29.400 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Packages.AbpAspNetCoreMvcUiPackagesModule
+2024-03-16 09:44:29.400 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingAbstractionsModule
+2024-03-16 09:44:29.401 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Widgets.AbpAspNetCoreMvcUiWidgetsModule
+2024-03-16 09:44:29.401 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingModule
+2024-03-16 09:44:29.401 +08:00 [INF]     - Volo.Abp.AspNetCore.MultiTenancy.AbpAspNetCoreMultiTenancyModule
+2024-03-16 09:44:29.402 +08:00 [INF]   - Lion.AbpPro.EntityFrameworkCore.AbpProEntityFrameworkCoreModule
+2024-03-16 09:44:29.402 +08:00 [INF]     - Lion.AbpPro.AbpProDomainModule
+2024-03-16 09:44:29.403 +08:00 [INF]       - Volo.Abp.AuditLogging.AbpAuditLoggingDomainModule
+2024-03-16 09:44:29.403 +08:00 [INF]       - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainModule
+2024-03-16 09:44:29.404 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsModule
+2024-03-16 09:44:29.404 +08:00 [INF]           - Volo.Abp.BackgroundJobs.AbpBackgroundJobsAbstractionsModule
+2024-03-16 09:44:29.405 +08:00 [INF]         - Volo.Abp.AutoMapper.AbpAutoMapperModule
+2024-03-16 09:44:29.405 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainModule
+2024-03-16 09:44:29.406 +08:00 [INF]         - Volo.Abp.Caching.AbpCachingModule
+2024-03-16 09:44:29.406 +08:00 [INF]           - Volo.Abp.Serialization.AbpSerializationModule
+2024-03-16 09:44:29.407 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityDomainModule
+2024-03-16 09:44:29.407 +08:00 [INF]         - Volo.Abp.Users.AbpUsersDomainModule
+2024-03-16 09:44:29.408 +08:00 [INF]       - Volo.Abp.PermissionManagement.Identity.AbpPermissionManagementDomainIdentityModule
+2024-03-16 09:44:29.408 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainModule
+2024-03-16 09:44:29.408 +08:00 [INF]       - Volo.Abp.IdentityServer.AbpIdentityServerDomainModule
+2024-03-16 09:44:29.409 +08:00 [INF]       - Volo.Abp.PermissionManagement.IdentityServer.AbpPermissionManagementDomainIdentityServerModule
+2024-03-16 09:44:29.409 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementDomainModule
+2024-03-16 09:44:29.410 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementDomainModule
+2024-03-16 09:44:29.410 +08:00 [INF]       - Volo.Abp.Emailing.AbpEmailingModule
+2024-03-16 09:44:29.411 +08:00 [INF]         - Volo.Abp.TextTemplating.AbpTextTemplatingModule
+2024-03-16 09:44:29.412 +08:00 [INF]           - Volo.Abp.TextTemplating.Scriban.AbpTextTemplatingScribanModule
+2024-03-16 09:44:29.412 +08:00 [INF]             - Volo.Abp.TextTemplating.AbpTextTemplatingCoreModule
+2024-03-16 09:44:29.412 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainModule
+2024-03-16 09:44:29.413 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementDomainModule
+2024-03-16 09:44:29.413 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementDomainModule
+2024-03-16 09:44:29.414 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementDomainModule
+2024-03-16 09:44:29.414 +08:00 [INF]       - WarehouseManagement.WarehouseManagementDomainModule
+2024-03-16 09:44:29.415 +08:00 [INF]     - Volo.Abp.Identity.EntityFrameworkCore.AbpIdentityEntityFrameworkCoreModule
+2024-03-16 09:44:29.415 +08:00 [INF]       - Volo.Abp.Users.EntityFrameworkCore.AbpUsersEntityFrameworkCoreModule
+2024-03-16 09:44:29.415 +08:00 [INF]         - Volo.Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule
+2024-03-16 09:44:29.416 +08:00 [INF]     - Volo.Abp.IdentityServer.EntityFrameworkCore.AbpIdentityServerEntityFrameworkCoreModule
+2024-03-16 09:44:29.416 +08:00 [INF]     - Volo.Abp.PermissionManagement.EntityFrameworkCore.AbpPermissionManagementEntityFrameworkCoreModule
+2024-03-16 09:44:29.417 +08:00 [INF]     - Volo.Abp.SettingManagement.EntityFrameworkCore.AbpSettingManagementEntityFrameworkCoreModule
+2024-03-16 09:44:29.417 +08:00 [INF]     - Volo.Abp.EntityFrameworkCore.MySQL.AbpEntityFrameworkCoreMySQLModule
+2024-03-16 09:44:29.418 +08:00 [INF]     - Volo.Abp.BackgroundJobs.EntityFrameworkCore.AbpBackgroundJobsEntityFrameworkCoreModule
+2024-03-16 09:44:29.418 +08:00 [INF]     - Volo.Abp.AuditLogging.EntityFrameworkCore.AbpAuditLoggingEntityFrameworkCoreModule
+2024-03-16 09:44:29.418 +08:00 [INF]     - Volo.Abp.TenantManagement.EntityFrameworkCore.AbpTenantManagementEntityFrameworkCoreModule
+2024-03-16 09:44:29.419 +08:00 [INF]     - Volo.Abp.FeatureManagement.EntityFrameworkCore.AbpFeatureManagementEntityFrameworkCoreModule
+2024-03-16 09:44:29.419 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.EntityFrameworkCore.DataDictionaryManagementEntityFrameworkCoreModule
+2024-03-16 09:44:29.420 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.EntityFrameworkCore.NotificationManagementEntityFrameworkCoreModule
+2024-03-16 09:44:29.421 +08:00 [INF]     - Lion.AbpPro.FileManagement.EntityFrameworkCore.FileManagementEntityFrameworkCoreModule
+2024-03-16 09:44:29.421 +08:00 [INF]     - Lion.AbpPro.BookManagement.EntityFrameworkCore.BookManagementEntityFrameworkCoreModule
+2024-03-16 09:44:29.422 +08:00 [INF]     - WarehouseManagement.EntityFrameworkCore.WarehouseManagementEntityFrameworkCoreModule
+2024-03-16 09:44:29.422 +08:00 [INF]   - Volo.Abp.AspNetCore.Authentication.JwtBearer.AbpAspNetCoreAuthenticationJwtBearerModule
+2024-03-16 09:44:29.423 +08:00 [INF]   - Volo.Abp.AspNetCore.Serilog.AbpAspNetCoreSerilogModule
+2024-03-16 09:44:29.424 +08:00 [INF]   - Volo.Abp.Account.Web.AbpAccountWebModule
+2024-03-16 09:44:29.424 +08:00 [INF]     - Volo.Abp.Identity.AspNetCore.AbpIdentityAspNetCoreModule
+2024-03-16 09:44:29.425 +08:00 [INF]   - Volo.Abp.BackgroundJobs.Hangfire.AbpBackgroundJobsHangfireModule
+2024-03-16 09:44:29.425 +08:00 [INF]     - Volo.Abp.Hangfire.AbpHangfireModule
+2024-03-16 09:44:29.426 +08:00 [INF]   - Lion.AbpPro.AbpProApplicationModule
+2024-03-16 09:44:29.427 +08:00 [INF]     - Volo.Abp.Account.AbpAccountApplicationModule
+2024-03-16 09:44:29.427 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityApplicationModule
+2024-03-16 09:44:29.428 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationModule
+2024-03-16 09:44:29.428 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementApplicationModule
+2024-03-16 09:44:29.428 +08:00 [INF]     - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationModule
+2024-03-16 09:44:29.429 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementApplicationModule
+2024-03-16 09:44:29.429 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationModule
+2024-03-16 09:44:29.430 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationModule
+2024-03-16 09:44:29.430 +08:00 [INF]       - Volo.Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule
+2024-03-16 09:44:29.431 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementApplicationModule
+2024-03-16 09:44:29.431 +08:00 [INF]       - Volo.Abp.BlobStoring.Aliyun.AbpBlobStoringAliyunModule
+2024-03-16 09:44:29.432 +08:00 [INF]         - Volo.Abp.BlobStoring.AbpBlobStoringModule
+2024-03-16 09:44:29.432 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementApplicationModule
+2024-03-16 09:44:29.433 +08:00 [INF]     - WarehouseManagement.WarehouseManagementApplicationModule
+2024-03-16 09:44:29.433 +08:00 [INF]   - Lion.AbpPro.CAP.AbpProAbpCapModule
+2024-03-16 09:44:29.433 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.Theme.Basic.AbpAspNetCoreMvcUiBasicThemeModule
+2024-03-16 09:44:29.434 +08:00 [INF]   - Volo.Abp.Caching.StackExchangeRedis.AbpCachingStackExchangeRedisModule
+2024-03-16 09:44:29.773 +08:00 [INF] DB tables already exist. Exit install
+2024-03-16 09:44:29.800 +08:00 [INF] Starting Hangfire Server using job storage: 'Server: localhost@daer'
+2024-03-16 09:44:29.801 +08:00 [INF] Using the following options for SQL Server job storage:
+2024-03-16 09:44:29.802 +08:00 [INF]     Queue poll interval: 00:00:15.
+2024-03-16 09:44:29.803 +08:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2024-03-16 09:44:30.053 +08:00 [INF] Server laptop-1bo4k28d:19508:962d7c64 successfully announced in 222.6475 ms
+2024-03-16 09:44:30.062 +08:00 [INF] Server laptop-1bo4k28d:19508:962d7c64 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2024-03-16 09:44:30.212 +08:00 [INF] Server laptop-1bo4k28d:19508:962d7c64 all the dispatchers started
+2024-03-16 09:44:30.410 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: LAPTOP-1BO4K28D_f6bd5e7e21a54dbda32a9dc13c1b2c45
+2024-03-16 09:44:30.459 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: LAPTOP-1BO4K28D_5725cfb5cb174e16be369ce1521726b6
+2024-03-16 09:44:30.460 +08:00 [INF] Connected to Redis.
+2024-03-16 09:44:30.467 +08:00 [INF] Connected to Redis.
+2024-03-16 09:44:30.485 +08:00 [INF] Initialized all ABP modules.
+2024-03-16 09:44:30.574 +08:00 [INF] Now listening on: http://[::]:5000
+2024-03-16 09:44:30.577 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2024-03-16 09:44:30.578 +08:00 [INF] Hosting environment: Development
+2024-03-16 09:44:30.578 +08:00 [INF] Content root path: D:\Project\daer\host\aspnet-core\services\host\Lion.AbpPro.HttpApi.Host
+2024-03-16 09:44:50.414 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StockTasks/callyongyouup - 0
+2024-03-16 09:44:50.832 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-16 09:44:50.959 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-16 09:44:51.055 +08:00 [INF] CORS policy execution failed.
+2024-03-16 09:44:51.057 +08:00 [INF] Request origin http://localhost:5000 does not have permission to access the resource.
+2024-03-16 09:44:51.522 +08:00 [INF] Executing endpoint 'WarehouseManagement.StockTasks.StockTasksController.CallYongYouUp (WarehouseManagement.HttpApi)'
+2024-03-16 09:44:51.548 +08:00 [INF] Route matched with {action = "CallYongYouUp", controller = "StockTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Boolean] CallYongYouUp() on controller WarehouseManagement.StockTasks.StockTasksController (WarehouseManagement.HttpApi).
+2024-03-16 09:44:53.902 +08:00 [INF] Executing action method WarehouseManagement.StockTasks.StockTasksController.CallYongYouUp (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-16 09:44:53.932 +08:00 [INF] 开始通知YongYongUp
+2024-03-16 09:44:53.950 +08:00 [INF] Start processing HTTP request POST "https://open.yonyouup.com/api/transvouch/adds?from_account=Albert_Yu&to_account=test_Albert_Yu&app_key=opa68cc495197132aeb&token=a00824bac2724c5e8d3ed44b736a8821&tradeid=563c1d99e27f11eea2d17cd30ac47808&ds_sequence=1"
+2024-03-16 09:44:53.953 +08:00 [INF] Sending HTTP request POST "https://open.yonyouup.com/api/transvouch/adds?from_account=Albert_Yu&to_account=test_Albert_Yu&app_key=opa68cc495197132aeb&token=a00824bac2724c5e8d3ed44b736a8821&tradeid=563c1d99e27f11eea2d17cd30ac47808&ds_sequence=1"
+2024-03-16 09:44:54.411 +08:00 [INF] Received HTTP response headers after 451.9275ms - 404
+2024-03-16 09:44:54.415 +08:00 [INF] End processing HTTP request after 466.5466ms - 404
+2024-03-16 09:44:54.715 +08:00 [ERR] ---------- RemoteServiceErrorInfo ----------
+{
+  "code": null,
+  "message": "<!DOCTYPE html>\n<html>\n\t<head>\n\t\t<meta charset=\"utf-8\">\n\t\t<title>用友U8开放平台</title>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"/>\n<meta charset=\"utf-8\"/>\n<!--  <meta http-equiv=\"expires\" content=\"Sunday 26 October 2028 01:00 GMT\" />-->\n<!--<meta http-equiv=\"cache-control\" content=\"max-age=36\"/>-->\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"/>\n<meta name=\"renderer\" content=\"webkit|ie-comp|ie-stand\">\n<meta name=\"keywords\" content=\"用友U8开放平台,用友,U8,open,api,开放,平台,无生态不平台,二开,客开,行开\"/>\n<meta name=\"description\" content=\"用友U8开放平台，是基于用友大量的企业用户和U8的开放接口，接入外部合作伙伴，为企业用户提供丰富应用和完善服务的开放平台。开发者基于平台可以创建SaaS应用、外部服务等。\" />\n<script type=\"text/javascript\">\n\t/* window.onload=function(){\n         if(location.host.indexOf(\"u8open.yonyou.com\")>0&&location.protocol.indexOf(\"https\")<0){\n        \t location.href=location.href.replace(/http/i, \"https\");\n       \t }\n\t} */\n</script>    \n   <!-- js 库 -->\n   <script src=\"/scripts/lib/jquery/js/jquery-3.1.1.js\" ></script>\n   <script src=\"/scripts/lib/jquery/js/jquery-migrate-1.2.1.js\"></script>\n   <script src=\"/scripts/lib/plugins/bootstrap/js/bootstrap.js\" ></script>\n   <script src=\"/scripts/function/util.js\" ></script>\n   \n   \n   <!-- angular -->\n   <script src=\"/scripts/lib/plugins/angular-1.2.28/angular.min.js\"></script>\n   <script src=\"/scripts/lib/plugins/angular/opaCommonModule.js\"></script>\n   \n   <!-- 登陆弹出框样式  -->\n   <link rel=\"stylesheet\" type=\"text/css\" href=\"/styles/base/css/loginWindow.css\">\n   \n   <!-- sweetalert -->\n   <script src=\"/scripts/lib/plugins/sweetalert/sweetalert.min.js\"></script> \n   <link rel=\"stylesheet\" type=\"text/css\" href=\"/scripts/lib/plugins/sweetalert/sweetalert.css\">\n   \n   <!-- css 库 bootstrap -->\n   <link rel=\"stylesheet\" href=\"/scripts/lib/plugins/bootstrap/css/bootstrap.css\" type=\"text/css\">\n   \n   <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->\n   <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->\n   <!--[if lt IE 9]>\n   <script src=\"/scripts/lib/plugins/bootstrap/js/html5shiv.min.js\"></script>\n   <script src=\"/scripts/lib/plugins/bootstrap/js/respond.min.js\"></script>\n   <![endif]-->\n\n   <!-- 本项目 -->\n   <script src=\"/scripts/function/openapi_init.js\" ></script>\n   <link rel=\"stylesheet\" media=\"screen\" href=\"/styles/base/css/sina_init.css\" />\n   <link rel=\"stylesheet\" media=\"screen\" href=\"/styles/base/css/baseV2.0.css\" />\n   <link rel=\"icon\" href=\"/styles/function/images/favicon.ico\" type=\"image/x-icon\"/>\n   <link rel=\"shortcut icon\" href=\"/styles/function/images/favicon.ico\" type=\"image/x-icon\" />\n   \n   <!-- 提示浏览器版本太旧js -->\n   <script src=\"/scripts/function/checkBrowser.js\" ></script>\n   \n   <!-- 百度流量统计 -->\n   <script type=\"text/javascript\">\n\tvar _hmt = _hmt || [];\n\t\t(function() {\n\t\t  var hm = document.createElement(\"script\");\n\t\t  hm.src = \"//hm.baidu.com/hm.js?ef003b8eee795bcd0b03fc0203ea0dd2\";\n\t\t  var s = document.getElementsByTagName(\"script\")[0]; \n\t\t  s.parentNode.insertBefore(hm, s);\n\t\t})();\n\t\t\n  </script>\n   \t\t<link rel=\"stylesheet\"  href=\"/styles/function/user/user.css\" />\n\t\t<script type=\"text/javascript\">\n\n\t\t</script>\n\t</head>\n\t<body>\n\t  <div  class=\"container\">\n<div class=\"global_top_header\">\n\t\t<div class=\"inner_wrapper\">\n\t\t     <div id=\"user_name\" style=\"position:absolute;  right: 0px;top: 20px;line-height: 25px;  font-size: 14px; font-weight:normal\">\n\t        \t\t<a class=\"btn_blue btn_radius\" id=\"register_btn\">注册</a>\n\t    \t\t\t<a class=\"btn_blue btn_radius\" id=\"login_btn\">登录</a>\n\t    \t\t\t<a class=\"btn_blue btn_radius\" id=\"fast_register_btn\">企业快速注册</a>\n\t\t    </div>\n\t\t    \n\t\t    \n\t\t    <a href=\"/\" class=\"logodiv\">\n\t\t\t\t    \t\n\t\t    </a>\n\t\t\t\n\t\t    <a id='page_index' class=\"nav_link\" style=\"margin-left: 28px; padding-left: 0px;\" href=\"/\">首页</a>\n\t\t    <a id='page_doc' class=\"nav_link\" href=\"/documentCenter/index\">文档中心</a>\n\t\t    <a id='page_api' class=\"nav_link\" href=\"/apiCenter/index\">API中心</a>\n<!--\t\t    <a id='page_support' class=\"nav_link\" href=\"/supweb/index\">支持中心</a>-->\n\t\t   <!-- <a id='page_appstore' class=\"nav_link \" href=\"/appStore/index\">应用商店</a>-->\n\t\t    <a id='page_app' class=\"nav_link \" href=\"/appCenter/index\">应用中心</a>\n\t\t\t\n\t\t   \n\t       \n\t\t</div>\n\t\t<div class=\"header_line\">\n\t\t\t\n\t\t</div>\n\t\t\n\t\t\n\t\t<!-- 快速注册 模态框（Modal） -->\n\t\t<div class=\"modal fade \" id=\"fast_register\" tabindex=\"-1\" role=\"dialog\" >\n\t\t   <div class=\"modal-dialog\" style=\"width:480px;\">\n\t\t      <div class=\"modal-content\">\n\t\t         <iframe width=\"100%\" height=\"750px\" src=\"/weixin/toRegisterEnpUI\"></iframe>\n\t\t      </div><!-- /.modal-content -->\n\t\t   </div>\n\t\t</div><!-- /.modal -->\n\t\t\n\t\t<script type=\"text/javascript\">\n\t\t\t$(function(){\n\t\t\t\t$('#register_btn').click(function(){\n\t\t\t\t\twindow.document.location.href=\"/enterprise/register1\";\n\t\t\t\t});\n\t\t\t\t$('#login_btn').click(function(){\n\t\t\t\t\twindow.document.location.href=\"/login/toLogin\";\n\t\t\t\t});\n\t\t\t\t//显示快速注册窗口\n\t\t\t\t$('#fast_register_btn').click(function(){\n\t\t\t\t\t$(\"#fast_register\").modal();\n\t\t\t\t});\n\t\t\t\t\n\t\t\t\t//用户名下拉菜单\n\t\t\t\t$('#user_name').hover(function() {\n\t\t\t\t\t  $(this).find('.dropdown-menu').stop(true, true).delay(200).fadeIn(500);\n\t\t\t\t\t}, function() {\n\t\t\t\t\t  $(this).find('.dropdown-menu').stop(true, true).delay(200).fadeOut(500);\n\t\t\t\t});\n\t\t\t});\n\t\t\t\n\t\t\t\n\t\t</script>\n\t\t\t\t\n</div>\t  \t\t<div class=\"content_body\">\n\t\t\t\t\t<div style=\"float: left;margin-left: 99px;width:735px;height: 450px;text-align: center;\" >\n\t\t\t\t\t\t<form action=\"stopUserDo\" class=\"form-horizontal\" method=\"post\">\n\t\t\t\t\t\t\t<div style=\"margin-top: 30px;\">\n\t\t\t\t\t\t\t\t<img  src=\"/styles/function/images/404.png\" />\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</form>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t</div>\n<div class=\"global_footer\">\n\t\t\t\t\n\t<div class=\"footer_line_white\">\n\t\t\n\t</div>\n\t<div class=\"footer_body\">\n        <a class=\"normal_link\" href=\"/documentCenter/platformIntro\">关于我们</a>\n        丨       \n        <a class=\"normal_link\" href=\"/documentCenter/contactUs\">联系我们</a>\n        丨        \n        <a class=\"normal_link\" href=\"/documentCenter/ServiceAgreement\">平台服务协议</a>\n        丨\n        <a class=\"normal_link\" href=\"/download/client\">客户端下载</a>\n        丨\n        <a class=\"normal_link\" target='_blank' href=\"http://www.yonyou.com/\"> 用友官网</a>            \n\t</div>\n\t<div class=\"footer_bottom\">\n        Copyright 2021 用友网络科技股份有限公司版权所有\n        <br>\n        <a target=\"_blank\" href=\"https://beian.miit.gov.cn/\">京ICP备05007539号-24</a>\n        <a target=\"_blank\" href=\"http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802021935\">京公网安备 11010802021935号</a>\n\t</div>\n</div>\n\t\t\t  </div>\n\t</body>\n</html>",
+  "details": "Exception: <!DOCTYPE html>\n<html>\n\t<head>\n\t\t<meta charset=\"utf-8\">\n\t\t<title>用友U8开放平台</title>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"/>\n<meta charset=\"utf-8\"/>\n<!--  <meta http-equiv=\"expires\" content=\"Sunday 26 October 2028 01:00 GMT\" />-->\n<!--<meta http-equiv=\"cache-control\" content=\"max-age=36\"/>-->\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"/>\n<meta name=\"renderer\" content=\"webkit|ie-comp|ie-stand\">\n<meta name=\"keywords\" content=\"用友U8开放平台,用友,U8,open,api,开放,平台,无生态不平台,二开,客开,行开\"/>\n<meta name=\"description\" content=\"用友U8开放平台，是基于用友大量的企业用户和U8的开放接口，接入外部合作伙伴，为企业用户提供丰富应用和完善服务的开放平台。开发者基于平台可以创建SaaS应用、外部服务等。\" />\n<script type=\"text/javascript\">\n\t/* window.onload=function(){\n         if(location.host.indexOf(\"u8open.yonyou.com\")>0&&location.protocol.indexOf(\"https\")<0){\n        \t location.href=location.href.replace(/http/i, \"https\");\n       \t }\n\t} */\n</script>    \n   <!-- js 库 -->\n   <script src=\"/scripts/lib/jquery/js/jquery-3.1.1.js\" ></script>\n   <script src=\"/scripts/lib/jquery/js/jquery-migrate-1.2.1.js\"></script>\n   <script src=\"/scripts/lib/plugins/bootstrap/js/bootstrap.js\" ></script>\n   <script src=\"/scripts/function/util.js\" ></script>\n   \n   \n   <!-- angular -->\n   <script src=\"/scripts/lib/plugins/angular-1.2.28/angular.min.js\"></script>\n   <script src=\"/scripts/lib/plugins/angular/opaCommonModule.js\"></script>\n   \n   <!-- 登陆弹出框样式  -->\n   <link rel=\"stylesheet\" type=\"text/css\" href=\"/styles/base/css/loginWindow.css\">\n   \n   <!-- sweetalert -->\n   <script src=\"/scripts/lib/plugins/sweetalert/sweetalert.min.js\"></script> \n   <link rel=\"stylesheet\" type=\"text/css\" href=\"/scripts/lib/plugins/sweetalert/sweetalert.css\">\n   \n   <!-- css 库 bootstrap -->\n   <link rel=\"stylesheet\" href=\"/scripts/lib/plugins/bootstrap/css/bootstrap.css\" type=\"text/css\">\n   \n   <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->\n   <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->\n   <!--[if lt IE 9]>\n   <script src=\"/scripts/lib/plugins/bootstrap/js/html5shiv.min.js\"></script>\n   <script src=\"/scripts/lib/plugins/bootstrap/js/respond.min.js\"></script>\n   <![endif]-->\n\n   <!-- 本项目 -->\n   <script src=\"/scripts/function/openapi_init.js\" ></script>\n   <link rel=\"stylesheet\" media=\"screen\" href=\"/styles/base/css/sina_init.css\" />\n   <link rel=\"stylesheet\" media=\"screen\" href=\"/styles/base/css/baseV2.0.css\" />\n   <link rel=\"icon\" href=\"/styles/function/images/favicon.ico\" type=\"image/x-icon\"/>\n   <link rel=\"shortcut icon\" href=\"/styles/function/images/favicon.ico\" type=\"image/x-icon\" />\n   \n   <!-- 提示浏览器版本太旧js -->\n   <script src=\"/scripts/function/checkBrowser.js\" ></script>\n   \n   <!-- 百度流量统计 -->\n   <script type=\"text/javascript\">\n\tvar _hmt = _hmt || [];\n\t\t(function() {\n\t\t  var hm = document.createElement(\"script\");\n\t\t  hm.src = \"//hm.baidu.com/hm.js?ef003b8eee795bcd0b03fc0203ea0dd2\";\n\t\t  var s = document.getElementsByTagName(\"script\")[0]; \n\t\t  s.parentNode.insertBefore(hm, s);\n\t\t})();\n\t\t\n  </script>\n   \t\t<link rel=\"stylesheet\"  href=\"/styles/function/user/user.css\" />\n\t\t<script type=\"text/javascript\">\n\n\t\t</script>\n\t</head>\n\t<body>\n\t  <div  class=\"container\">\n<div class=\"global_top_header\">\n\t\t<div class=\"inner_wrapper\">\n\t\t     <div id=\"user_name\" style=\"position:absolute;  right: 0px;top: 20px;line-height: 25px;  font-size: 14px; font-weight:normal\">\n\t        \t\t<a class=\"btn_blue btn_radius\" id=\"register_btn\">注册</a>\n\t    \t\t\t<a class=\"btn_blue btn_radius\" id=\"login_btn\">登录</a>\n\t    \t\t\t<a class=\"btn_blue btn_radius\" id=\"fast_register_btn\">企业快速注册</a>\n\t\t    </div>\n\t\t    \n\t\t    \n\t\t    <a href=\"/\" class=\"logodiv\">\n\t\t\t\t    \t\n\t\t    </a>\n\t\t\t\n\t\t    <a id='page_index' class=\"nav_link\" style=\"margin-left: 28px; padding-left: 0px;\" href=\"/\">首页</a>\n\t\t    <a id='page_doc' class=\"nav_link\" href=\"/documentCenter/index\">文档中心</a>\n\t\t    <a id='page_api' class=\"nav_link\" href=\"/apiCenter/index\">API中心</a>\n<!--\t\t    <a id='page_support' class=\"nav_link\" href=\"/supweb/index\">支持中心</a>-->\n\t\t   <!-- <a id='page_appstore' class=\"nav_link \" href=\"/appStore/index\">应用商店</a>-->\n\t\t    <a id='page_app' class=\"nav_link \" href=\"/appCenter/index\">应用中心</a>\n\t\t\t\n\t\t   \n\t       \n\t\t</div>\n\t\t<div class=\"header_line\">\n\t\t\t\n\t\t</div>\n\t\t\n\t\t\n\t\t<!-- 快速注册 模态框（Modal） -->\n\t\t<div class=\"modal fade \" id=\"fast_register\" tabindex=\"-1\" role=\"dialog\" >\n\t\t   <div class=\"modal-dialog\" style=\"width:480px;\">\n\t\t      <div class=\"modal-content\">\n\t\t         <iframe width=\"100%\" height=\"750px\" src=\"/weixin/toRegisterEnpUI\"></iframe>\n\t\t      </div><!-- /.modal-content -->\n\t\t   </div>\n\t\t</div><!-- /.modal -->\n\t\t\n\t\t<script type=\"text/javascript\">\n\t\t\t$(function(){\n\t\t\t\t$('#register_btn').click(function(){\n\t\t\t\t\twindow.document.location.href=\"/enterprise/register1\";\n\t\t\t\t});\n\t\t\t\t$('#login_btn').click(function(){\n\t\t\t\t\twindow.document.location.href=\"/login/toLogin\";\n\t\t\t\t});\n\t\t\t\t//显示快速注册窗口\n\t\t\t\t$('#fast_register_btn').click(function(){\n\t\t\t\t\t$(\"#fast_register\").modal();\n\t\t\t\t});\n\t\t\t\t\n\t\t\t\t//用户名下拉菜单\n\t\t\t\t$('#user_name').hover(function() {\n\t\t\t\t\t  $(this).find('.dropdown-menu').stop(true, true).delay(200).fadeIn(500);\n\t\t\t\t\t}, function() {\n\t\t\t\t\t  $(this).find('.dropdown-menu').stop(true, true).delay(200).fadeOut(500);\n\t\t\t\t});\n\t\t\t});\n\t\t\t\n\t\t\t\n\t\t</script>\n\t\t\t\t\n</div>\t  \t\t<div class=\"content_body\">\n\t\t\t\t\t<div style=\"float: left;margin-left: 99px;width:735px;height: 450px;text-align: center;\" >\n\t\t\t\t\t\t<form action=\"stopUserDo\" class=\"form-horizontal\" method=\"post\">\n\t\t\t\t\t\t\t<div style=\"margin-top: 30px;\">\n\t\t\t\t\t\t\t\t<img  src=\"/styles/function/images/404.png\" />\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t</form>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t</div>\n<div class=\"global_footer\">\n\t\t\t\t\n\t<div class=\"footer_line_white\">\n\t\t\n\t</div>\n\t<div class=\"footer_body\">\n        <a class=\"normal_link\" href=\"/documentCenter/platformIntro\">关于我们</a>\n        丨       \n        <a class=\"normal_link\" href=\"/documentCenter/contactUs\">联系我们</a>\n        丨        \n        <a class=\"normal_link\" href=\"/documentCenter/ServiceAgreement\">平台服务协议</a>\n        丨\n        <a class=\"normal_link\" href=\"/download/client\">客户端下载</a>\n        丨\n        <a class=\"normal_link\" target='_blank' href=\"http://www.yonyou.com/\"> 用友官网</a>            \n\t</div>\n\t<div class=\"footer_bottom\">\n        Copyright 2021 用友网络科技股份有限公司版权所有\n        <br>\n        <a target=\"_blank\" href=\"https://beian.miit.gov.cn/\">京ICP备05007539号-24</a>\n        <a target=\"_blank\" href=\"http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802021935\">京公网安备 11010802021935号</a>\n\t</div>\n</div>\n\t\t\t  </div>\n\t</body>\n</html>\r\nSTACK TRACE:    at WarehouseManagement.StockTasks.StockTaskAppService.CallYongYouUp() in D:\\Project\\daer\\host\\aspnet-core\\modules\\WarehouseManagement\\src\\WarehouseManagement.Application\\StockTasks\\StockTaskAppService.cs:line 645\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.GlobalFeatures.GlobalFeatureInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.Auditing.AuditingInterceptor.ProceedByLoggingAsync(IAbpMethodInvocation invocation, IAuditingHelper auditingHelper, IAuditLogScope auditLogScope)\r\n   at Volo.Abp.Auditing.AuditingInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.Validation.ValidationInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.Uow.UnitOfWorkInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at WarehouseManagement.StockTasks.StockTasksController.CallYongYouUp() in D:\\Project\\daer\\host\\aspnet-core\\modules\\WarehouseManagement\\src\\WarehouseManagement.HttpApi\\StockTasks\\StockTasksController.cs:line 207\r\n   at lambda_method2147(Closure , Object )\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextExceptionFilterAsync>g__Awaited|26_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)\r\n",
+  "data": null,
+  "validationErrors": null
+}
+
+2024-03-16 09:44:54.723 +08:00 [ERR] <!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>用友U8开放平台</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<meta charset="utf-8"/>
+<!--  <meta http-equiv="expires" content="Sunday 26 October 2028 01:00 GMT" />-->
+<!--<meta http-equiv="cache-control" content="max-age=36"/>-->
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<meta name="renderer" content="webkit|ie-comp|ie-stand">
+<meta name="keywords" content="用友U8开放平台,用友,U8,open,api,开放,平台,无生态不平台,二开,客开,行开"/>
+<meta name="description" content="用友U8开放平台，是基于用友大量的企业用户和U8的开放接口，接入外部合作伙伴，为企业用户提供丰富应用和完善服务的开放平台。开发者基于平台可以创建SaaS应用、外部服务等。" />
+<script type="text/javascript">
+	/* window.onload=function(){
+         if(location.host.indexOf("u8open.yonyou.com")>0&&location.protocol.indexOf("https")<0){
+        	 location.href=location.href.replace(/http/i, "https");
+       	 }
+	} */
+</script>    
+   <!-- js 库 -->
+   <script src="/scripts/lib/jquery/js/jquery-3.1.1.js" ></script>
+   <script src="/scripts/lib/jquery/js/jquery-migrate-1.2.1.js"></script>
+   <script src="/scripts/lib/plugins/bootstrap/js/bootstrap.js" ></script>
+   <script src="/scripts/function/util.js" ></script>
+   
+   
+   <!-- angular -->
+   <script src="/scripts/lib/plugins/angular-1.2.28/angular.min.js"></script>
+   <script src="/scripts/lib/plugins/angular/opaCommonModule.js"></script>
+   
+   <!-- 登陆弹出框样式  -->
+   <link rel="stylesheet" type="text/css" href="/styles/base/css/loginWindow.css">
+   
+   <!-- sweetalert -->
+   <script src="/scripts/lib/plugins/sweetalert/sweetalert.min.js"></script> 
+   <link rel="stylesheet" type="text/css" href="/scripts/lib/plugins/sweetalert/sweetalert.css">
+   
+   <!-- css 库 bootstrap -->
+   <link rel="stylesheet" href="/scripts/lib/plugins/bootstrap/css/bootstrap.css" type="text/css">
+   
+   <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+   <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+   <!--[if lt IE 9]>
+   <script src="/scripts/lib/plugins/bootstrap/js/html5shiv.min.js"></script>
+   <script src="/scripts/lib/plugins/bootstrap/js/respond.min.js"></script>
+   <![endif]-->
+
+   <!-- 本项目 -->
+   <script src="/scripts/function/openapi_init.js" ></script>
+   <link rel="stylesheet" media="screen" href="/styles/base/css/sina_init.css" />
+   <link rel="stylesheet" media="screen" href="/styles/base/css/baseV2.0.css" />
+   <link rel="icon" href="/styles/function/images/favicon.ico" type="image/x-icon"/>
+   <link rel="shortcut icon" href="/styles/function/images/favicon.ico" type="image/x-icon" />
+   
+   <!-- 提示浏览器版本太旧js -->
+   <script src="/scripts/function/checkBrowser.js" ></script>
+   
+   <!-- 百度流量统计 -->
+   <script type="text/javascript">
+	var _hmt = _hmt || [];
+		(function() {
+		  var hm = document.createElement("script");
+		  hm.src = "//hm.baidu.com/hm.js?ef003b8eee795bcd0b03fc0203ea0dd2";
+		  var s = document.getElementsByTagName("script")[0]; 
+		  s.parentNode.insertBefore(hm, s);
+		})();
+		
+  </script>
+   		<link rel="stylesheet"  href="/styles/function/user/user.css" />
+		<script type="text/javascript">
+
+		</script>
+	</head>
+	<body>
+	  <div  class="container">
+<div class="global_top_header">
+		<div class="inner_wrapper">
+		     <div id="user_name" style="position:absolute;  right: 0px;top: 20px;line-height: 25px;  font-size: 14px; font-weight:normal">
+	        		<a class="btn_blue btn_radius" id="register_btn">注册</a>
+	    			<a class="btn_blue btn_radius" id="login_btn">登录</a>
+	    			<a class="btn_blue btn_radius" id="fast_register_btn">企业快速注册</a>
+		    </div>
+		    
+		    
+		    <a href="/" class="logodiv">
+				    	
+		    </a>
+			
+		    <a id='page_index' class="nav_link" style="margin-left: 28px; padding-left: 0px;" href="/">首页</a>
+		    <a id='page_doc' class="nav_link" href="/documentCenter/index">文档中心</a>
+		    <a id='page_api' class="nav_link" href="/apiCenter/index">API中心</a>
+<!--		    <a id='page_support' class="nav_link" href="/supweb/index">支持中心</a>-->
+		   <!-- <a id='page_appstore' class="nav_link " href="/appStore/index">应用商店</a>-->
+		    <a id='page_app' class="nav_link " href="/appCenter/index">应用中心</a>
+			
+		   
+	       
+		</div>
+		<div class="header_line">
+			
+		</div>
+		
+		
+		<!-- 快速注册 模态框（Modal） -->
+		<div class="modal fade " id="fast_register" tabindex="-1" role="dialog" >
+		   <div class="modal-dialog" style="width:480px;">
+		      <div class="modal-content">
+		         <iframe width="100%" height="750px" src="/weixin/toRegisterEnpUI"></iframe>
+		      </div><!-- /.modal-content -->
+		   </div>
+		</div><!-- /.modal -->
+		
+		<script type="text/javascript">
+			$(function(){
+				$('#register_btn').click(function(){
+					window.document.location.href="/enterprise/register1";
+				});
+				$('#login_btn').click(function(){
+					window.document.location.href="/login/toLogin";
+				});
+				//显示快速注册窗口
+				$('#fast_register_btn').click(function(){
+					$("#fast_register").modal();
+				});
+				
+				//用户名下拉菜单
+				$('#user_name').hover(function() {
+					  $(this).find('.dropdown-menu').stop(true, true).delay(200).fadeIn(500);
+					}, function() {
+					  $(this).find('.dropdown-menu').stop(true, true).delay(200).fadeOut(500);
+				});
+			});
+			
+			
+		</script>
+				
+</div>	  		<div class="content_body">
+					<div style="float: left;margin-left: 99px;width:735px;height: 450px;text-align: center;" >
+						<form action="stopUserDo" class="form-horizontal" method="post">
+							<div style="margin-top: 30px;">
+								<img  src="/styles/function/images/404.png" />
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+<div class="global_footer">
+				
+	<div class="footer_line_white">
+		
+	</div>
+	<div class="footer_body">
+        <a class="normal_link" href="/documentCenter/platformIntro">关于我们</a>
+        丨       
+        <a class="normal_link" href="/documentCenter/contactUs">联系我们</a>
+        丨        
+        <a class="normal_link" href="/documentCenter/ServiceAgreement">平台服务协议</a>
+        丨
+        <a class="normal_link" href="/download/client">客户端下载</a>
+        丨
+        <a class="normal_link" target='_blank' href="http://www.yonyou.com/"> 用友官网</a>            
+	</div>
+	<div class="footer_bottom">
+        Copyright 2021 用友网络科技股份有限公司版权所有
+        <br>
+        <a target="_blank" href="https://beian.miit.gov.cn/">京ICP备05007539号-24</a>
+        <a target="_blank" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802021935">京公网安备 11010802021935号</a>
+	</div>
+</div>
+			  </div>
+	</body>
+</html>
+System.Exception: <!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>用友U8开放平台</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<meta charset="utf-8"/>
+<!--  <meta http-equiv="expires" content="Sunday 26 October 2028 01:00 GMT" />-->
+<!--<meta http-equiv="cache-control" content="max-age=36"/>-->
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<meta name="renderer" content="webkit|ie-comp|ie-stand">
+<meta name="keywords" content="用友U8开放平台,用友,U8,open,api,开放,平台,无生态不平台,二开,客开,行开"/>
+<meta name="description" content="用友U8开放平台，是基于用友大量的企业用户和U8的开放接口，接入外部合作伙伴，为企业用户提供丰富应用和完善服务的开放平台。开发者基于平台可以创建SaaS应用、外部服务等。" />
+<script type="text/javascript">
+	/* window.onload=function(){
+         if(location.host.indexOf("u8open.yonyou.com")>0&&location.protocol.indexOf("https")<0){
+        	 location.href=location.href.replace(/http/i, "https");
+       	 }
+	} */
+</script>    
+   <!-- js 库 -->
+   <script src="/scripts/lib/jquery/js/jquery-3.1.1.js" ></script>
+   <script src="/scripts/lib/jquery/js/jquery-migrate-1.2.1.js"></script>
+   <script src="/scripts/lib/plugins/bootstrap/js/bootstrap.js" ></script>
+   <script src="/scripts/function/util.js" ></script>
+   
+   
+   <!-- angular -->
+   <script src="/scripts/lib/plugins/angular-1.2.28/angular.min.js"></script>
+   <script src="/scripts/lib/plugins/angular/opaCommonModule.js"></script>
+   
+   <!-- 登陆弹出框样式  -->
+   <link rel="stylesheet" type="text/css" href="/styles/base/css/loginWindow.css">
+   
+   <!-- sweetalert -->
+   <script src="/scripts/lib/plugins/sweetalert/sweetalert.min.js"></script> 
+   <link rel="stylesheet" type="text/css" href="/scripts/lib/plugins/sweetalert/sweetalert.css">
+   
+   <!-- css 库 bootstrap -->
+   <link rel="stylesheet" href="/scripts/lib/plugins/bootstrap/css/bootstrap.css" type="text/css">
+   
+   <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+   <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+   <!--[if lt IE 9]>
+   <script src="/scripts/lib/plugins/bootstrap/js/html5shiv.min.js"></script>
+   <script src="/scripts/lib/plugins/bootstrap/js/respond.min.js"></script>
+   <![endif]-->
+
+   <!-- 本项目 -->
+   <script src="/scripts/function/openapi_init.js" ></script>
+   <link rel="stylesheet" media="screen" href="/styles/base/css/sina_init.css" />
+   <link rel="stylesheet" media="screen" href="/styles/base/css/baseV2.0.css" />
+   <link rel="icon" href="/styles/function/images/favicon.ico" type="image/x-icon"/>
+   <link rel="shortcut icon" href="/styles/function/images/favicon.ico" type="image/x-icon" />
+   
+   <!-- 提示浏览器版本太旧js -->
+   <script src="/scripts/function/checkBrowser.js" ></script>
+   
+   <!-- 百度流量统计 -->
+   <script type="text/javascript">
+	var _hmt = _hmt || [];
+		(function() {
+		  var hm = document.createElement("script");
+		  hm.src = "//hm.baidu.com/hm.js?ef003b8eee795bcd0b03fc0203ea0dd2";
+		  var s = document.getElementsByTagName("script")[0]; 
+		  s.parentNode.insertBefore(hm, s);
+		})();
+		
+  </script>
+   		<link rel="stylesheet"  href="/styles/function/user/user.css" />
+		<script type="text/javascript">
+
+		</script>
+	</head>
+	<body>
+	  <div  class="container">
+<div class="global_top_header">
+		<div class="inner_wrapper">
+		     <div id="user_name" style="position:absolute;  right: 0px;top: 20px;line-height: 25px;  font-size: 14px; font-weight:normal">
+	        		<a class="btn_blue btn_radius" id="register_btn">注册</a>
+	    			<a class="btn_blue btn_radius" id="login_btn">登录</a>
+	    			<a class="btn_blue btn_radius" id="fast_register_btn">企业快速注册</a>
+		    </div>
+		    
+		    
+		    <a href="/" class="logodiv">
+				    	
+		    </a>
+			
+		    <a id='page_index' class="nav_link" style="margin-left: 28px; padding-left: 0px;" href="/">首页</a>
+		    <a id='page_doc' class="nav_link" href="/documentCenter/index">文档中心</a>
+		    <a id='page_api' class="nav_link" href="/apiCenter/index">API中心</a>
+<!--		    <a id='page_support' class="nav_link" href="/supweb/index">支持中心</a>-->
+		   <!-- <a id='page_appstore' class="nav_link " href="/appStore/index">应用商店</a>-->
+		    <a id='page_app' class="nav_link " href="/appCenter/index">应用中心</a>
+			
+		   
+	       
+		</div>
+		<div class="header_line">
+			
+		</div>
+		
+		
+		<!-- 快速注册 模态框（Modal） -->
+		<div class="modal fade " id="fast_register" tabindex="-1" role="dialog" >
+		   <div class="modal-dialog" style="width:480px;">
+		      <div class="modal-content">
+		         <iframe width="100%" height="750px" src="/weixin/toRegisterEnpUI"></iframe>
+		      </div><!-- /.modal-content -->
+		   </div>
+		</div><!-- /.modal -->
+		
+		<script type="text/javascript">
+			$(function(){
+				$('#register_btn').click(function(){
+					window.document.location.href="/enterprise/register1";
+				});
+				$('#login_btn').click(function(){
+					window.document.location.href="/login/toLogin";
+				});
+				//显示快速注册窗口
+				$('#fast_register_btn').click(function(){
+					$("#fast_register").modal();
+				});
+				
+				//用户名下拉菜单
+				$('#user_name').hover(function() {
+					  $(this).find('.dropdown-menu').stop(true, true).delay(200).fadeIn(500);
+					}, function() {
+					  $(this).find('.dropdown-menu').stop(true, true).delay(200).fadeOut(500);
+				});
+			});
+			
+			
+		</script>
+				
+</div>	  		<div class="content_body">
+					<div style="float: left;margin-left: 99px;width:735px;height: 450px;text-align: center;" >
+						<form action="stopUserDo" class="form-horizontal" method="post">
+							<div style="margin-top: 30px;">
+								<img  src="/styles/function/images/404.png" />
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+<div class="global_footer">
+				
+	<div class="footer_line_white">
+		
+	</div>
+	<div class="footer_body">
+        <a class="normal_link" href="/documentCenter/platformIntro">关于我们</a>
+        丨       
+        <a class="normal_link" href="/documentCenter/contactUs">联系我们</a>
+        丨        
+        <a class="normal_link" href="/documentCenter/ServiceAgreement">平台服务协议</a>
+        丨
+        <a class="normal_link" href="/download/client">客户端下载</a>
+        丨
+        <a class="normal_link" target='_blank' href="http://www.yonyou.com/"> 用友官网</a>            
+	</div>
+	<div class="footer_bottom">
+        Copyright 2021 用友网络科技股份有限公司版权所有
+        <br>
+        <a target="_blank" href="https://beian.miit.gov.cn/">京ICP备05007539号-24</a>
+        <a target="_blank" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802021935">京公网安备 11010802021935号</a>
+	</div>
+</div>
+			  </div>
+	</body>
+</html>
+   at WarehouseManagement.StockTasks.StockTaskAppService.CallYongYouUp() in D:\Project\daer\host\aspnet-core\modules\WarehouseManagement\src\WarehouseManagement.Application\StockTasks\StockTaskAppService.cs:line 645
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.GlobalFeatures.GlobalFeatureInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.Auditing.AuditingInterceptor.ProceedByLoggingAsync(IAbpMethodInvocation invocation, IAuditingHelper auditingHelper, IAuditLogScope auditLogScope)
+   at Volo.Abp.Auditing.AuditingInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.Validation.ValidationInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.Uow.UnitOfWorkInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at WarehouseManagement.StockTasks.StockTasksController.CallYongYouUp() in D:\Project\daer\host\aspnet-core\modules\WarehouseManagement\src\WarehouseManagement.HttpApi\StockTasks\StockTasksController.cs:line 207
+   at lambda_method2147(Closure , Object )
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextExceptionFilterAsync>g__Awaited|26_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+2024-03-16 09:44:54.755 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Http.RemoteServiceErrorResponse'.
+2024-03-16 09:44:54.772 +08:00 [INF] Executed action WarehouseManagement.StockTasks.StockTasksController.CallYongYouUp (WarehouseManagement.HttpApi) in 3215.1325ms
+2024-03-16 09:44:54.775 +08:00 [INF] Executed endpoint 'WarehouseManagement.StockTasks.StockTasksController.CallYongYouUp (WarehouseManagement.HttpApi)'
+2024-03-16 09:44:55.270 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StockTasks/callyongyouup - 0 - 500 - application/json;+charset=utf-8 4857.0556ms
+2024-03-16 09:49:30.091 +08:00 [INF] 1 servers were removed due to timeout
+2024-03-16 17:36:00.836 +08:00 [INF] 1 servers were removed due to timeout

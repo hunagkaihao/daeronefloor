@@ -1,0 +1,1080 @@
+2026-06-22 15:33:20.172 +08:00 [INF] Starting default Dispatcher
+2026-06-22 15:33:20.318 +08:00 [INF] Starting the processing server.
+2026-06-22 15:33:20.321 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleEto.Deleted
+2026-06-22 15:33:20.322 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleNameChangedEto
+2026-06-22 15:33:20.323 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 MyApp.StockTask.Completed
+2026-06-22 15:33:20.323 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Lion.AbpPro.NotificationManagement.Notifications.DistributedEvents.CreatedNotificationDistributedEvent
+2026-06-22 15:33:20.355 +08:00 [INF] ### CAP started!
+2026-06-22 15:33:20.358 +08:00 [INF] PreCallTask后台服务已启动，每5秒检查一次库位92-3-1状态
+2026-06-22 15:33:25.321 +08:00 [INF] GroundPreCallTask后台服务已启动，每5秒检查地面93-1-1～93-7-1空位与precalltaskground未完成任务
+2026-06-22 15:33:25.558 +08:00 [INF] Loaded ABP modules:
+2026-06-22 15:33:25.560 +08:00 [INF] - Lion.AbpPro.AbpProHttpApiHostModule
+2026-06-22 15:33:25.561 +08:00 [INF]   - Lion.AbpPro.AbpProHttpApiModule
+2026-06-22 15:33:25.562 +08:00 [INF]     - Lion.AbpPro.AbpProApplicationContractsModule
+2026-06-22 15:33:25.563 +08:00 [INF]       - Lion.AbpPro.AbpProDomainSharedModule
+2026-06-22 15:33:25.563 +08:00 [INF]         - Volo.Abp.AuditLogging.AbpAuditLoggingDomainSharedModule
+2026-06-22 15:33:25.564 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainSharedModule
+2026-06-22 15:33:25.565 +08:00 [INF]         - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainSharedModule
+2026-06-22 15:33:25.566 +08:00 [INF]           - Volo.Abp.Validation.AbpValidationModule
+2026-06-22 15:33:25.566 +08:00 [INF]             - Volo.Abp.Validation.AbpValidationAbstractionsModule
+2026-06-22 15:33:25.567 +08:00 [INF]             - Volo.Abp.Localization.AbpLocalizationModule
+2026-06-22 15:33:25.568 +08:00 [INF]               - Volo.Abp.VirtualFileSystem.AbpVirtualFileSystemModule
+2026-06-22 15:33:25.569 +08:00 [INF]               - Volo.Abp.Settings.AbpSettingsModule
+2026-06-22 15:33:25.570 +08:00 [INF]                 - Volo.Abp.Localization.AbpLocalizationAbstractionsModule
+2026-06-22 15:33:25.570 +08:00 [INF]                 - Volo.Abp.Security.AbpSecurityModule
+2026-06-22 15:33:25.571 +08:00 [INF]                 - Volo.Abp.MultiTenancy.AbpMultiTenancyModule
+2026-06-22 15:33:25.572 +08:00 [INF]                   - Volo.Abp.Data.AbpDataModule
+2026-06-22 15:33:25.573 +08:00 [INF]                     - Volo.Abp.ObjectExtending.AbpObjectExtendingModule
+2026-06-22 15:33:25.573 +08:00 [INF]                     - Volo.Abp.Uow.AbpUnitOfWorkModule
+2026-06-22 15:33:25.574 +08:00 [INF]                     - Volo.Abp.EventBus.Abstractions.AbpEventBusAbstractionsModule
+2026-06-22 15:33:25.575 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityDomainSharedModule
+2026-06-22 15:33:25.575 +08:00 [INF]           - Volo.Abp.Users.AbpUsersDomainSharedModule
+2026-06-22 15:33:25.576 +08:00 [INF]           - Volo.Abp.Features.AbpFeaturesModule
+2026-06-22 15:33:25.576 +08:00 [INF]             - Volo.Abp.Authorization.AbpAuthorizationAbstractionsModule
+2026-06-22 15:33:25.577 +08:00 [INF]         - Volo.Abp.IdentityServer.AbpIdentityServerDomainSharedModule
+2026-06-22 15:33:25.578 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainSharedModule
+2026-06-22 15:33:25.578 +08:00 [INF]         - Volo.Abp.SettingManagement.AbpSettingManagementDomainSharedModule
+2026-06-22 15:33:25.579 +08:00 [INF]         - Volo.Abp.TenantManagement.AbpTenantManagementDomainSharedModule
+2026-06-22 15:33:25.580 +08:00 [INF]         - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainSharedModule
+2026-06-22 15:33:25.580 +08:00 [INF]         - Lion.AbpPro.FileManagement.FileManagementDomainSharedModule
+2026-06-22 15:33:25.581 +08:00 [INF]         - Lion.AbpPro.BookManagement.BookManagementDomainSharedModule
+2026-06-22 15:33:25.582 +08:00 [INF]         - WarehouseManagement.WarehouseManagementDomainSharedModule
+2026-06-22 15:33:25.583 +08:00 [INF]       - Volo.Abp.Account.AbpAccountApplicationContractsModule
+2026-06-22 15:33:25.583 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityApplicationContractsModule
+2026-06-22 15:33:25.584 +08:00 [INF]           - Volo.Abp.Users.AbpUsersAbstractionModule
+2026-06-22 15:33:25.585 +08:00 [INF]             - Volo.Abp.EventBus.AbpEventBusModule
+2026-06-22 15:33:25.585 +08:00 [INF]               - Volo.Abp.Json.AbpJsonModule
+2026-06-22 15:33:25.586 +08:00 [INF]                 - Volo.Abp.Timing.AbpTimingModule
+2026-06-22 15:33:25.587 +08:00 [INF]               - Volo.Abp.Guids.AbpGuidsModule
+2026-06-22 15:33:25.587 +08:00 [INF]               - Volo.Abp.BackgroundWorkers.AbpBackgroundWorkersModule
+2026-06-22 15:33:25.588 +08:00 [INF]                 - Volo.Abp.Threading.AbpThreadingModule
+2026-06-22 15:33:25.589 +08:00 [INF]               - Volo.Abp.DistributedLocking.AbpDistributedLockingAbstractionsModule
+2026-06-22 15:33:25.590 +08:00 [INF]           - Volo.Abp.Authorization.AbpAuthorizationModule
+2026-06-22 15:33:25.590 +08:00 [INF]           - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationContractsModule
+2026-06-22 15:33:25.591 +08:00 [INF]             - Volo.Abp.Application.AbpDddApplicationContractsModule
+2026-06-22 15:33:25.592 +08:00 [INF]               - Volo.Abp.Auditing.AbpAuditingContractsModule
+2026-06-22 15:33:25.592 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationContractsModule
+2026-06-22 15:33:25.593 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementApplicationContractsModule
+2026-06-22 15:33:25.593 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementApplicationContractsModule
+2026-06-22 15:33:25.594 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationContractsModule
+2026-06-22 15:33:25.595 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementApplicationContractsModule
+2026-06-22 15:33:25.595 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementApplicationContractsModule
+2026-06-22 15:33:25.596 +08:00 [INF]       - WarehouseManagement.WarehouseManagementApplicationContractsModule
+2026-06-22 15:33:25.597 +08:00 [INF]     - Volo.Abp.Account.AbpAccountHttpApiModule
+2026-06-22 15:33:25.597 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityHttpApiModule
+2026-06-22 15:33:25.598 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcModule
+2026-06-22 15:33:25.599 +08:00 [INF]           - Volo.Abp.AspNetCore.AbpAspNetCoreModule
+2026-06-22 15:33:25.600 +08:00 [INF]             - Volo.Abp.Auditing.AbpAuditingModule
+2026-06-22 15:33:25.600 +08:00 [INF]             - Volo.Abp.Http.AbpHttpModule
+2026-06-22 15:33:25.601 +08:00 [INF]               - Volo.Abp.Http.AbpHttpAbstractionsModule
+2026-06-22 15:33:25.602 +08:00 [INF]               - Volo.Abp.Minify.AbpMinifyModule
+2026-06-22 15:33:25.602 +08:00 [INF]             - Volo.Abp.ExceptionHandling.AbpExceptionHandlingModule
+2026-06-22 15:33:25.603 +08:00 [INF]           - Volo.Abp.ApiVersioning.AbpApiVersioningAbstractionsModule
+2026-06-22 15:33:25.604 +08:00 [INF]           - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcContractsModule
+2026-06-22 15:33:25.605 +08:00 [INF]           - Volo.Abp.UI.Navigation.AbpUiNavigationModule
+2026-06-22 15:33:25.605 +08:00 [INF]             - Volo.Abp.UI.AbpUiModule
+2026-06-22 15:33:25.606 +08:00 [INF]           - Volo.Abp.GlobalFeatures.AbpGlobalFeaturesModule
+2026-06-22 15:33:25.607 +08:00 [INF]           - Volo.Abp.Application.AbpDddApplicationModule
+2026-06-22 15:33:25.607 +08:00 [INF]             - Volo.Abp.Domain.AbpDddDomainModule
+2026-06-22 15:33:25.608 +08:00 [INF]               - Volo.Abp.ObjectMapping.AbpObjectMappingModule
+2026-06-22 15:33:25.609 +08:00 [INF]               - Volo.Abp.Specifications.AbpSpecificationsModule
+2026-06-22 15:33:25.610 +08:00 [INF]     - Volo.Abp.PermissionManagement.HttpApi.AbpPermissionManagementHttpApiModule
+2026-06-22 15:33:25.610 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementHttpApiModule
+2026-06-22 15:33:25.611 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementHttpApiModule
+2026-06-22 15:33:25.612 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementHttpApiModule
+2026-06-22 15:33:25.613 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementHttpApiModule
+2026-06-22 15:33:25.613 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementHttpApiModule
+2026-06-22 15:33:25.614 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationContractsModule
+2026-06-22 15:33:25.615 +08:00 [INF]         - Lion.AbpPro.NotificationManagement.NotificationManagementDomainSharedModule
+2026-06-22 15:33:25.616 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementHttpApiModule
+2026-06-22 15:33:25.617 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementHttpApiModule
+2026-06-22 15:33:25.619 +08:00 [INF]     - WarehouseManagement.WarehouseManagementHttpApiModule
+2026-06-22 15:33:25.619 +08:00 [INF]   - Lion.AbpPro.Shared.Hosting.Microservices.SharedHostingMicroserviceModule
+2026-06-22 15:33:25.620 +08:00 [INF]     - Volo.Abp.Swashbuckle.AbpSwashbuckleModule
+2026-06-22 15:33:25.621 +08:00 [INF]     - Volo.Abp.Autofac.AbpAutofacModule
+2026-06-22 15:33:25.621 +08:00 [INF]       - Volo.Abp.Castle.AbpCastleCoreModule
+2026-06-22 15:33:25.622 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.MultiTenancy.AbpAspNetCoreMvcUiMultiTenancyModule
+2026-06-22 15:33:25.622 +08:00 [INF]     - Volo.Abp.AspNetCore.Mvc.UI.Theme.Shared.AbpAspNetCoreMvcUiThemeSharedModule
+2026-06-22 15:33:25.623 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Bootstrap.AbpAspNetCoreMvcUiBootstrapModule
+2026-06-22 15:33:25.623 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.AbpAspNetCoreMvcUiModule
+2026-06-22 15:33:25.624 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Packages.AbpAspNetCoreMvcUiPackagesModule
+2026-06-22 15:33:25.625 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingAbstractionsModule
+2026-06-22 15:33:25.625 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Widgets.AbpAspNetCoreMvcUiWidgetsModule
+2026-06-22 15:33:25.626 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingModule
+2026-06-22 15:33:25.627 +08:00 [INF]     - Volo.Abp.AspNetCore.MultiTenancy.AbpAspNetCoreMultiTenancyModule
+2026-06-22 15:33:25.627 +08:00 [INF]   - Lion.AbpPro.EntityFrameworkCore.AbpProEntityFrameworkCoreModule
+2026-06-22 15:33:25.628 +08:00 [INF]     - Lion.AbpPro.AbpProDomainModule
+2026-06-22 15:33:25.628 +08:00 [INF]       - Volo.Abp.AuditLogging.AbpAuditLoggingDomainModule
+2026-06-22 15:33:25.629 +08:00 [INF]       - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainModule
+2026-06-22 15:33:25.630 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsModule
+2026-06-22 15:33:25.631 +08:00 [INF]           - Volo.Abp.BackgroundJobs.AbpBackgroundJobsAbstractionsModule
+2026-06-22 15:33:25.631 +08:00 [INF]         - Volo.Abp.AutoMapper.AbpAutoMapperModule
+2026-06-22 15:33:25.632 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainModule
+2026-06-22 15:33:25.632 +08:00 [INF]         - Volo.Abp.Caching.AbpCachingModule
+2026-06-22 15:33:25.633 +08:00 [INF]           - Volo.Abp.Serialization.AbpSerializationModule
+2026-06-22 15:33:25.634 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityDomainModule
+2026-06-22 15:33:25.635 +08:00 [INF]         - Volo.Abp.Users.AbpUsersDomainModule
+2026-06-22 15:33:25.635 +08:00 [INF]       - Volo.Abp.PermissionManagement.Identity.AbpPermissionManagementDomainIdentityModule
+2026-06-22 15:33:25.636 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainModule
+2026-06-22 15:33:25.636 +08:00 [INF]       - Volo.Abp.IdentityServer.AbpIdentityServerDomainModule
+2026-06-22 15:33:25.637 +08:00 [INF]       - Volo.Abp.PermissionManagement.IdentityServer.AbpPermissionManagementDomainIdentityServerModule
+2026-06-22 15:33:25.637 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementDomainModule
+2026-06-22 15:33:25.638 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementDomainModule
+2026-06-22 15:33:25.638 +08:00 [INF]       - Volo.Abp.Emailing.AbpEmailingModule
+2026-06-22 15:33:25.639 +08:00 [INF]         - Volo.Abp.TextTemplating.AbpTextTemplatingModule
+2026-06-22 15:33:25.639 +08:00 [INF]           - Volo.Abp.TextTemplating.Scriban.AbpTextTemplatingScribanModule
+2026-06-22 15:33:25.640 +08:00 [INF]             - Volo.Abp.TextTemplating.AbpTextTemplatingCoreModule
+2026-06-22 15:33:25.640 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainModule
+2026-06-22 15:33:25.640 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementDomainModule
+2026-06-22 15:33:25.641 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementDomainModule
+2026-06-22 15:33:25.641 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementDomainModule
+2026-06-22 15:33:25.642 +08:00 [INF]       - WarehouseManagement.WarehouseManagementDomainModule
+2026-06-22 15:33:25.642 +08:00 [INF]     - Volo.Abp.Identity.EntityFrameworkCore.AbpIdentityEntityFrameworkCoreModule
+2026-06-22 15:33:25.643 +08:00 [INF]       - Volo.Abp.Users.EntityFrameworkCore.AbpUsersEntityFrameworkCoreModule
+2026-06-22 15:33:25.643 +08:00 [INF]         - Volo.Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule
+2026-06-22 15:33:25.644 +08:00 [INF]     - Volo.Abp.IdentityServer.EntityFrameworkCore.AbpIdentityServerEntityFrameworkCoreModule
+2026-06-22 15:33:25.644 +08:00 [INF]     - Volo.Abp.PermissionManagement.EntityFrameworkCore.AbpPermissionManagementEntityFrameworkCoreModule
+2026-06-22 15:33:25.645 +08:00 [INF]     - Volo.Abp.SettingManagement.EntityFrameworkCore.AbpSettingManagementEntityFrameworkCoreModule
+2026-06-22 15:33:25.645 +08:00 [INF]     - Volo.Abp.EntityFrameworkCore.MySQL.AbpEntityFrameworkCoreMySQLModule
+2026-06-22 15:33:25.646 +08:00 [INF]     - Volo.Abp.BackgroundJobs.EntityFrameworkCore.AbpBackgroundJobsEntityFrameworkCoreModule
+2026-06-22 15:33:25.647 +08:00 [INF]     - Volo.Abp.AuditLogging.EntityFrameworkCore.AbpAuditLoggingEntityFrameworkCoreModule
+2026-06-22 15:33:25.647 +08:00 [INF]     - Volo.Abp.TenantManagement.EntityFrameworkCore.AbpTenantManagementEntityFrameworkCoreModule
+2026-06-22 15:33:25.648 +08:00 [INF]     - Volo.Abp.FeatureManagement.EntityFrameworkCore.AbpFeatureManagementEntityFrameworkCoreModule
+2026-06-22 15:33:25.648 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.EntityFrameworkCore.DataDictionaryManagementEntityFrameworkCoreModule
+2026-06-22 15:33:25.649 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.EntityFrameworkCore.NotificationManagementEntityFrameworkCoreModule
+2026-06-22 15:33:25.650 +08:00 [INF]     - Lion.AbpPro.FileManagement.EntityFrameworkCore.FileManagementEntityFrameworkCoreModule
+2026-06-22 15:33:25.651 +08:00 [INF]     - Lion.AbpPro.BookManagement.EntityFrameworkCore.BookManagementEntityFrameworkCoreModule
+2026-06-22 15:33:25.652 +08:00 [INF]     - WarehouseManagement.EntityFrameworkCore.WarehouseManagementEntityFrameworkCoreModule
+2026-06-22 15:33:25.653 +08:00 [INF]   - Volo.Abp.AspNetCore.Authentication.JwtBearer.AbpAspNetCoreAuthenticationJwtBearerModule
+2026-06-22 15:33:25.653 +08:00 [INF]   - Volo.Abp.AspNetCore.Serilog.AbpAspNetCoreSerilogModule
+2026-06-22 15:33:25.654 +08:00 [INF]   - Volo.Abp.Account.Web.AbpAccountWebModule
+2026-06-22 15:33:25.654 +08:00 [INF]     - Volo.Abp.Identity.AspNetCore.AbpIdentityAspNetCoreModule
+2026-06-22 15:33:25.655 +08:00 [INF]   - Volo.Abp.BackgroundJobs.Hangfire.AbpBackgroundJobsHangfireModule
+2026-06-22 15:33:25.655 +08:00 [INF]     - Volo.Abp.Hangfire.AbpHangfireModule
+2026-06-22 15:33:25.656 +08:00 [INF]   - Lion.AbpPro.AbpProApplicationModule
+2026-06-22 15:33:25.656 +08:00 [INF]     - Volo.Abp.Account.AbpAccountApplicationModule
+2026-06-22 15:33:25.657 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityApplicationModule
+2026-06-22 15:33:25.657 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationModule
+2026-06-22 15:33:25.658 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementApplicationModule
+2026-06-22 15:33:25.658 +08:00 [INF]     - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationModule
+2026-06-22 15:33:25.659 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementApplicationModule
+2026-06-22 15:33:25.659 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationModule
+2026-06-22 15:33:25.660 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationModule
+2026-06-22 15:33:25.660 +08:00 [INF]       - Volo.Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule
+2026-06-22 15:33:25.661 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementApplicationModule
+2026-06-22 15:33:25.662 +08:00 [INF]       - Volo.Abp.BlobStoring.Aliyun.AbpBlobStoringAliyunModule
+2026-06-22 15:33:25.663 +08:00 [INF]         - Volo.Abp.BlobStoring.AbpBlobStoringModule
+2026-06-22 15:33:25.663 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementApplicationModule
+2026-06-22 15:33:25.664 +08:00 [INF]     - WarehouseManagement.WarehouseManagementApplicationModule
+2026-06-22 15:33:25.665 +08:00 [INF]   - Lion.AbpPro.CAP.AbpProAbpCapModule
+2026-06-22 15:33:25.665 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.Theme.Basic.AbpAspNetCoreMvcUiBasicThemeModule
+2026-06-22 15:33:25.666 +08:00 [INF]   - Volo.Abp.Caching.StackExchangeRedis.AbpCachingStackExchangeRedisModule
+2026-06-22 15:33:27.689 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:33:27.689 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:33:27.890 +08:00 [INF] DB tables already exist. Exit install
+2026-06-22 15:33:27.921 +08:00 [INF] Starting Hangfire Server using job storage: 'Server: localhost@daer'
+2026-06-22 15:33:27.922 +08:00 [INF] Using the following options for SQL Server job storage:
+2026-06-22 15:33:27.923 +08:00 [INF]     Queue poll interval: 00:00:15.
+2026-06-22 15:33:27.924 +08:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-06-22 15:33:28.207 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:33:28.253 +08:00 [INF] Server laptop-7ojdk6rl:31936:27be7156 successfully announced in 253.0341 ms
+2026-06-22 15:33:28.260 +08:00 [INF] Server laptop-7ojdk6rl:31936:27be7156 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-06-22 15:33:28.298 +08:00 [INF] 1 servers were removed due to timeout
+2026-06-22 15:33:28.364 +08:00 [INF] Server laptop-7ojdk6rl:31936:27be7156 all the dispatchers started
+2026-06-22 15:33:28.607 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: LAPTOP-7OJDK6RL_8664ee8dc35545318b6d4ad7da679c31
+2026-06-22 15:33:28.650 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: LAPTOP-7OJDK6RL_94d4169b283b42c89ba4c18ba86820ea
+2026-06-22 15:33:28.656 +08:00 [INF] Connected to Redis.
+2026-06-22 15:33:28.675 +08:00 [INF] Connected to Redis.
+2026-06-22 15:33:28.684 +08:00 [INF] Initialized all ABP modules.
+2026-06-22 15:33:28.815 +08:00 [INF] Now listening on: http://[::]:5000
+2026-06-22 15:33:28.948 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-22 15:33:28.950 +08:00 [INF] Hosting environment: Development
+2026-06-22 15:33:28.952 +08:00 [INF] Content root path: D:\XJT\项目20-达尔双层滚筒线\1最新程序\WMS\aspnet-core10\aspnet-core10\services\host\Lion.AbpPro.HttpApi.Host
+2026-06-22 15:33:32.765 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:33:33.234 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:33:33.278 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:33:37.781 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:33:38.291 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:33:38.337 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:33:42.795 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:33:43.349 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:33:43.394 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:33:47.826 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:33:48.413 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:33:48.455 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:33:52.851 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:33:53.473 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:33:53.538 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:33:57.863 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:33:58.557 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:33:58.595 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:34:02.880 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:34:03.615 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:34:03.660 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:34:07.894 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:34:08.668 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:34:08.716 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:34:12.923 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:34:13.746 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:34:13.791 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:34:17.945 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:34:18.809 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:34:18.857 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:34:22.951 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:34:23.875 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:34:23.916 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:34:27.970 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:34:28.937 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:34:28.989 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:34:32.992 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:34:34.005 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:34:34.043 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:34:38.012 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:34:39.075 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:34:39.121 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:34:43.032 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:34:44.149 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:34:44.191 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:34:48.047 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:34:49.207 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:34:49.249 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:34:53.062 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:34:54.261 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:34:54.305 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:34:58.078 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:34:59.330 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:34:59.380 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:35:01.529 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/app/account/login - -
+2026-06-22 15:35:02.041 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2026-06-22 15:35:02.178 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2026-06-22 15:35:02.272 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:35:02.324 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/app/account/login - - - 204 - - 796.9639ms
+2026-06-22 15:35:02.328 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/app/account/login application/json 37
+2026-06-22 15:35:02.334 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:35:02.771 +08:00 [INF] Executing endpoint 'Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi)'
+2026-06-22 15:35:02.816 +08:00 [INF] Route matched with {action = "Login", controller = "Account", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Lion.AbpPro.Users.Dtos.LoginOutput] LoginAsync(Lion.AbpPro.Users.Dtos.LoginInput) on controller Lion.AbpPro.Controllers.Systems.AccountController (Lion.AbpPro.HttpApi).
+2026-06-22 15:35:03.098 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:35:03.602 +08:00 [INF] Executing action method Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi) - Validation state: "Valid"
+2026-06-22 15:35:04.398 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:35:04.453 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:35:04.840 +08:00 [WRN] The cookie '.AspNetCore.Identity.Application' has set 'SameSite=None' and must also set 'Secure'.
+2026-06-22 15:35:04.842 +08:00 [INF] AuthenticationScheme: Identity.Application signed in.
+2026-06-22 15:35:04.976 +08:00 [INF] Executed action method Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 1361.4263ms.
+2026-06-22 15:35:05.015 +08:00 [INF] Executing ObjectResult, writing value of type 'Lion.AbpPro.Users.Dtos.LoginOutput'.
+2026-06-22 15:35:05.037 +08:00 [INF] Executed action Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi) in 2211.0964ms
+2026-06-22 15:35:05.042 +08:00 [INF] Executed endpoint 'Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi)'
+2026-06-22 15:35:05.550 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/app/account/login application/json 37 - 200 - application/json;+charset=utf-8 3222.1038ms
+2026-06-22 15:35:05.553 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/abp/application-configuration - -
+2026-06-22 15:35:05.555 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:35:05.556 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/abp/application-configuration - - - 204 - - 3.1079ms
+2026-06-22 15:35:05.557 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/abp/application-configuration - -
+2026-06-22 15:35:05.559 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:35:05.857 +08:00 [INF] Executing endpoint 'Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc)'
+2026-06-22 15:35:05.870 +08:00 [INF] Route matched with {area = "abp", action = "Get", controller = "AbpApplicationConfiguration", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.ApplicationConfigurationDto] GetAsync() on controller Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController (Volo.Abp.AspNetCore.Mvc).
+2026-06-22 15:35:05.893 +08:00 [INF] Executing action method Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc) - Validation state: "Valid"
+2026-06-22 15:35:05.902 +08:00 [WRN] The cookie 'XSRF-TOKEN' has set 'SameSite=None' and must also set 'Secure'.
+2026-06-22 15:35:06.431 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2026-06-22 15:35:06.537 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2026-06-22 15:35:07.104 +08:00 [INF] Executed action method Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 1209.2212ms.
+2026-06-22 15:35:07.111 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.ApplicationConfigurationDto'.
+2026-06-22 15:35:07.141 +08:00 [INF] Executed action Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc) in 1269.3947ms
+2026-06-22 15:35:07.143 +08:00 [INF] Executed endpoint 'Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc)'
+2026-06-22 15:35:07.179 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2026-06-22 15:35:07.219 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2026-06-22 15:35:07.264 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2026-06-22 15:35:07.299 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2026-06-22 15:35:07.301 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/abp/application-configuration - - - 200 - application/json;+charset=utf-8 1744.1276ms
+2026-06-22 15:35:08.116 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:35:09.476 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:35:09.520 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:35:13.129 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:35:14.545 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:35:14.590 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:35:15.549 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Warehouses/page - -
+2026-06-22 15:35:15.549 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/chatHub?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJMaW9uQWJwUHJvIiwiaXNzIjoiTGlvbkFicFBybyIsInN1YiI6IjNhMGNiMTk0LTkxMGMtZmRmOS01YmQwLTBlNmU0YTc3YjZhNCIsImdpdmVuX25hbWUiOiJhZG1pbiIsIm5hbWUiOiJhZG1pbiIsImVtYWlsIjoiYWRtaW5AYWJwLmlvIiwidGVuYW50aWQiOiIiLCJyb2xlIjoiYWRtaW4iLCJuYmYiOjE3ODIxMTM3MDQsImV4cCI6MTc4MjIwMDEwNCwiaWF0IjoxNzgyMTEzNzA0fQ.FzqWSE5C_ymr0UKfyB4ta66g14vJE4L8aagMEJNkMbw - -
+2026-06-22 15:35:15.551 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:35:15.553 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Warehouses/page - - - 204 - - 4.5003ms
+2026-06-22 15:35:15.554 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Warehouses/page application/json 2
+2026-06-22 15:35:15.556 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:35:15.558 +08:00 [INF] Executing endpoint 'WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:35:15.562 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Warehouses", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Warehouses.Dto.WarehouseDto]] GetPagingListAsync(WarehouseManagement.Warehouses.Dto.PagingWarehouseListInput) on controller WarehouseManagement.Warehouses.WarehousesController (WarehouseManagement.HttpApi).
+2026-06-22 15:35:15.563 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:35:15.583 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/chatHub?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJMaW9uQWJwUHJvIiwiaXNzIjoiTGlvbkFicFBybyIsInN1YiI6IjNhMGNiMTk0LTkxMGMtZmRmOS01YmQwLTBlNmU0YTc3YjZhNCIsImdpdmVuX25hbWUiOiJhZG1pbiIsIm5hbWUiOiJhZG1pbiIsImVtYWlsIjoiYWRtaW5AYWJwLmlvIiwidGVuYW50aWQiOiIiLCJyb2xlIjoiYWRtaW4iLCJuYmYiOjE3ODIxMTM3MDQsImV4cCI6MTc4MjIwMDEwNCwiaWF0IjoxNzgyMTEzNzA0fQ.FzqWSE5C_ymr0UKfyB4ta66g14vJE4L8aagMEJNkMbw - - - 404 0 - 33.4048ms
+2026-06-22 15:35:16.094 +08:00 [INF] Executing action method WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:35:16.232 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2026-06-22 15:35:16.275 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2026-06-22 15:35:16.283 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:35:16.285 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 9.5680ms
+2026-06-22 15:35:16.290 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2026-06-22 15:35:16.292 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 29
+2026-06-22 15:35:16.295 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:35:16.297 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:35:16.301 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2026-06-22 15:35:16.605 +08:00 [INF] Executed action method WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 509.3127ms.
+2026-06-22 15:35:16.624 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Warehouses.Dto.WarehouseDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-22 15:35:16.636 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:35:16.639 +08:00 [INF] Executed action WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi) in 1074.5108ms
+2026-06-22 15:35:16.644 +08:00 [INF] Executed endpoint 'WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:35:16.681 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Warehouses/page application/json 2 - 200 - application/json;+charset=utf-8 1127.4310ms
+2026-06-22 15:35:16.714 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2026-06-22 15:35:16.767 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2026-06-22 15:35:16.966 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 329.0039ms.
+2026-06-22 15:35:16.992 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-22 15:35:16.999 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 696.4475ms
+2026-06-22 15:35:17.000 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:35:17.036 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 29 - 200 - application/json;+charset=utf-8 744.8035ms
+2026-06-22 15:35:18.156 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:35:19.619 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:35:19.663 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:35:22.809 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - -
+2026-06-22 15:35:23.123 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - - - 200 - text/html;charset=utf-8 314.0085ms
+2026-06-22 15:35:23.134 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui.css - -
+2026-06-22 15:35:23.135 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/ui/abp.js - -
+2026-06-22 15:35:23.138 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui-standalone-preset.js - -
+2026-06-22 15:35:23.136 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui-bundle.js - -
+2026-06-22 15:35:23.135 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/ui/abp.swagger.js - -
+2026-06-22 15:35:23.138 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/_framework/aspnetcore-browser-refresh.js - -
+2026-06-22 15:35:23.149 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/_framework/aspnetcore-browser-refresh.js - - - 200 12380 application/javascript;+charset=utf-8 10.8241ms
+2026-06-22 15:35:23.153 +08:00 [INF] Sending file. Request path: '/swagger/ui/abp.js'. Physical path: 'N/A'
+2026-06-22 15:35:23.155 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/ui/abp.js - - - 200 3122 application/javascript 19.8727ms
+2026-06-22 15:35:23.153 +08:00 [INF] Sending file. Request path: '/swagger/ui/abp.swagger.js'. Physical path: 'N/A'
+2026-06-22 15:35:23.157 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/ui/abp.swagger.js - - - 200 1057 application/javascript 22.5272ms
+2026-06-22 15:35:23.192 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:35:23.193 +08:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2026-06-22 15:35:23.196 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui.css - - - 200 143632 text/css 62.1520ms
+2026-06-22 15:35:23.193 +08:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2026-06-22 15:35:23.198 +08:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2026-06-22 15:35:23.199 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui-standalone-preset.js - - - 200 337162 application/javascript 61.4087ms
+2026-06-22 15:35:23.200 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/swagger-ui-bundle.js - - - 200 1092889 application/javascript 63.3330ms
+2026-06-22 15:35:23.412 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/_vs/browserLink - -
+2026-06-22 15:35:23.504 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 91.7265ms
+2026-06-22 15:35:23.885 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/AbpPro/swagger.json - -
+2026-06-22 15:35:24.689 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:35:24.743 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:35:25.544 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/AbpPro/swagger.json - - - 200 - application/json;charset=utf-8 1659.0679ms
+2026-06-22 15:35:28.209 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:35:29.757 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:35:29.798 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:35:33.232 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:35:34.837 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:35:34.891 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:35:38.241 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:35:39.916 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:35:39.960 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:35:43.253 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:35:44.978 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:35:45.040 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:35:48.284 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:35:50.047 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:35:50.095 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:35:53.307 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:35:55.100 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:35:55.163 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:35:58.321 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:36:00.190 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:36:00.245 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:36:03.333 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:36:05.258 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:36:05.351 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:36:08.364 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:36:10.383 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:36:10.428 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:36:13.382 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:36:15.449 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:36:15.508 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:36:18.397 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:36:20.518 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:36:20.566 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:36:23.425 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:36:25.599 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:36:25.647 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:36:28.443 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:36:31.040 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:36:31.140 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:36:33.822 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:36:36.199 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:36:36.249 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:36:38.840 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:36:41.260 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:36:41.304 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:36:43.858 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:36:46.332 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:36:46.379 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:36:48.879 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:36:51.401 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:36:51.446 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:36:53.897 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:36:56.470 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:36:56.515 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:36:58.924 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:37:01.546 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:37:01.590 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:37:03.946 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:37:06.602 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:37:06.650 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:37:08.964 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:37:11.663 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:37:11.710 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:37:13.980 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:37:16.738 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:37:16.787 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:37:18.994 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:37:21.801 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:37:21.848 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:37:24.011 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:37:26.873 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:37:26.922 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:37:29.026 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:37:30.163 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/pageEmptyBoxs - -
+2026-06-22 15:37:30.165 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:37:30.167 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/pageEmptyBoxs - - - 204 - - 4.4568ms
+2026-06-22 15:37:30.168 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/pageEmptyBoxs application/json 2
+2026-06-22 15:37:30.173 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:37:30.176 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:30.179 +08:00 [INF] Route matched with {action = "GetPagingEmptyBoxList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto]] GetPagingEmptyBoxListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxListInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2026-06-22 15:37:30.267 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/GetAllListStorageBoxDetailAsync2 - -
+2026-06-22 15:37:30.270 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:37:30.271 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/GetAllListStorageBoxDetailAsync2 - - - 204 - - 4.0764ms
+2026-06-22 15:37:30.273 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/GetAllListStorageBoxDetailAsync2 application/json 56
+2026-06-22 15:37:30.281 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:37:30.284 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetAllListStorageBoxDetailAsync2 (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:30.293 +08:00 [INF] Route matched with {action = "GetAllListStorageBoxDetailAsync2", controller = "StorageBoxDetails", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.ResultRcljZmcallPCDto]] GetAllListStorageBoxDetailAsync2(WarehouseManagement.StorageBoxs.Dto.RcljZmcallPCDto) on controller WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController (WarehouseManagement.HttpApi).
+2026-06-22 15:37:30.882 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetAllListStorageBoxDetailAsync2 (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:37:31.070 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetAllListStorageBoxDetailAsync2 (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 182.3863ms.
+2026-06-22 15:37:31.076 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.ResultRcljZmcallPCDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-22 15:37:31.104 +08:00 [INF] Executed action WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetAllListStorageBoxDetailAsync2 (WarehouseManagement.HttpApi) in 808.3316ms
+2026-06-22 15:37:31.107 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetAllListStorageBoxDetailAsync2 (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:31.197 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/GetAllListStorageBoxDetailAsync2 application/json 56 - 200 - application/json;+charset=utf-8 923.8996ms
+2026-06-22 15:37:31.795 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/GetAllListStorageBoxDetailAsync2 application/json 56
+2026-06-22 15:37:31.796 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:37:31.800 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetAllListStorageBoxDetailAsync2 (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:31.803 +08:00 [INF] Route matched with {action = "GetAllListStorageBoxDetailAsync2", controller = "StorageBoxDetails", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.ResultRcljZmcallPCDto]] GetAllListStorageBoxDetailAsync2(WarehouseManagement.StorageBoxs.Dto.RcljZmcallPCDto) on controller WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController (WarehouseManagement.HttpApi).
+2026-06-22 15:37:31.848 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetAllListStorageBoxDetailAsync2 (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:37:31.949 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:37:31.960 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetAllListStorageBoxDetailAsync2 (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 108.9393ms.
+2026-06-22 15:37:31.966 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.ResultRcljZmcallPCDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-22 15:37:31.980 +08:00 [INF] Executed action WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetAllListStorageBoxDetailAsync2 (WarehouseManagement.HttpApi) in 173.4889ms
+2026-06-22 15:37:31.983 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetAllListStorageBoxDetailAsync2 (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:32.050 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/GetAllListStorageBoxDetailAsync2 application/json 56 - 200 - application/json;+charset=utf-8 254.7524ms
+2026-06-22 15:37:32.050 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:37:32.763 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/GetAllListStorageBoxDetailAsync2 application/json 57
+2026-06-22 15:37:32.765 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:37:32.769 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetAllListStorageBoxDetailAsync2 (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:32.770 +08:00 [INF] Route matched with {action = "GetAllListStorageBoxDetailAsync2", controller = "StorageBoxDetails", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.ResultRcljZmcallPCDto]] GetAllListStorageBoxDetailAsync2(WarehouseManagement.StorageBoxs.Dto.RcljZmcallPCDto) on controller WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController (WarehouseManagement.HttpApi).
+2026-06-22 15:37:32.821 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetAllListStorageBoxDetailAsync2 (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:37:32.894 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetAllListStorageBoxDetailAsync2 (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 71.5662ms.
+2026-06-22 15:37:32.899 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.ResultRcljZmcallPCDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-22 15:37:32.901 +08:00 [INF] Executed action WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetAllListStorageBoxDetailAsync2 (WarehouseManagement.HttpApi) in 126.412ms
+2026-06-22 15:37:32.902 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetAllListStorageBoxDetailAsync2 (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:32.931 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/GetAllListStorageBoxDetailAsync2 application/json 57 - 200 - application/json;+charset=utf-8 168.2626ms
+2026-06-22 15:37:33.301 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:37:33.414 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 110.8859ms.
+2026-06-22 15:37:33.438 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-22 15:37:33.443 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi) in 3263.0919ms
+2026-06-22 15:37:33.445 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:33.470 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/pageEmptyBoxs application/json 2 - 200 - application/json;+charset=utf-8 3301.1706ms
+2026-06-22 15:37:34.043 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:37:37.070 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:37:37.113 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:37:39.057 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:37:42.135 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:37:42.176 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:37:44.076 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:37:44.914 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/page - -
+2026-06-22 15:37:44.917 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:37:44.918 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/page - - - 204 - - 4.0912ms
+2026-06-22 15:37:44.919 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 55
+2026-06-22 15:37:44.921 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:37:44.922 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:44.925 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto]] GetPagingListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxListInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2026-06-22 15:37:44.948 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:37:45.006 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 54.7099ms.
+2026-06-22 15:37:45.037 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-22 15:37:45.041 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 113.4345ms
+2026-06-22 15:37:45.042 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:45.107 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 55 - 200 - application/json;+charset=utf-8 187.6744ms
+2026-06-22 15:37:46.459 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 59
+2026-06-22 15:37:46.462 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:37:46.465 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:46.466 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto]] GetPagingListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxListInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2026-06-22 15:37:46.490 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:37:46.542 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 48.2167ms.
+2026-06-22 15:37:46.545 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-22 15:37:46.547 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 78.7549ms
+2026-06-22 15:37:46.549 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:46.581 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 59 - 200 - application/json;+charset=utf-8 121.9489ms
+2026-06-22 15:37:47.187 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:37:47.233 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:37:47.328 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/pageDetail - -
+2026-06-22 15:37:47.331 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:37:47.334 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/pageDetail - - - 204 - - 5.2799ms
+2026-06-22 15:37:47.336 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/pageDetail application/json 49
+2026-06-22 15:37:47.338 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:37:47.341 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingDetailListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:47.344 +08:00 [INF] Route matched with {action = "GetPagingDetailList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto]] GetPagingDetailListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxDetailInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2026-06-22 15:37:47.370 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingDetailListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:37:47.488 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingDetailListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 113.6167ms.
+2026-06-22 15:37:47.499 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-22 15:37:47.506 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingDetailListAsync (WarehouseManagement.HttpApi) in 160.3162ms
+2026-06-22 15:37:47.506 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingDetailListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:47.532 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/pageDetail application/json 49 - 200 - application/json;+charset=utf-8 196.7893ms
+2026-06-22 15:37:49.090 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:37:52.226 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/unbindCell - -
+2026-06-22 15:37:52.229 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:37:52.230 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/unbindCell - - - 204 - - 4.3668ms
+2026-06-22 15:37:52.232 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/unbindCell application/json 42
+2026-06-22 15:37:52.233 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:37:52.235 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.UnbindStorageBoxCellAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:52.240 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:37:52.243 +08:00 [INF] Route matched with {action = "UnbindStorageBoxCell", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[WarehouseManagement.StorageBoxs.Dto.UnbindStorageBoxCellResultDto] UnbindStorageBoxCellAsync(WarehouseManagement.StorageBoxs.Dto.UnbindStorageBoxCellDto) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2026-06-22 15:37:52.304 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:37:52.313 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.UnbindStorageBoxCellAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:37:52.320 +08:00 [INF] 开始容器解绑：容器=3824
+2026-06-22 15:37:52.426 +08:00 [INF] 调用RCS解绑：库位=6000250550401, 容器=3824
+2026-06-22 15:37:52.429 +08:00 [INF] RCS解绑成功：库位=6000250550401
+2026-06-22 15:37:52.432 +08:00 [WRN] 库位:2-10-4的库位状态设置为Nohave。方法名：SetCellStatus
+2026-06-22 15:37:52.440 +08:00 [INF] 旧库位状态已更新为无货：6000250550401
+2026-06-22 15:37:52.468 +08:00 [WRN] Box:3824 is SetCell Cell:0。Method：SetCell
+2026-06-22 15:37:52.472 +08:00 [INF] WMS容器已解除库位绑定：3824
+2026-06-22 15:37:52.473 +08:00 [INF] 容器解绑完成：3824
+2026-06-22 15:37:52.474 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.UnbindStorageBoxCellAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 158.9226ms.
+2026-06-22 15:37:52.526 +08:00 [INF] Executing ObjectResult, writing value of type 'WarehouseManagement.StorageBoxs.Dto.UnbindStorageBoxCellResultDto'.
+2026-06-22 15:37:52.531 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.UnbindStorageBoxCellAsync (WarehouseManagement.HttpApi) in 284.8696ms
+2026-06-22 15:37:52.534 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.UnbindStorageBoxCellAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:52.569 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/unbindCell application/json 42 - 200 - application/json;+charset=utf-8 336.7994ms
+2026-06-22 15:37:52.598 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/page - -
+2026-06-22 15:37:52.598 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/pageDetail - -
+2026-06-22 15:37:52.599 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:37:52.600 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:37:52.600 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/page - - - 204 - - 2.3798ms
+2026-06-22 15:37:52.601 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/pageDetail - - - 204 - - 2.8277ms
+2026-06-22 15:37:52.602 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 59
+2026-06-22 15:37:52.603 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/pageDetail application/json 49
+2026-06-22 15:37:52.604 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:37:52.604 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:37:52.605 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:52.606 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingDetailListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:52.606 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto]] GetPagingListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxListInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2026-06-22 15:37:52.607 +08:00 [INF] Route matched with {action = "GetPagingDetailList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto]] GetPagingDetailListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxDetailInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2026-06-22 15:37:52.686 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:37:52.687 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingDetailListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:37:52.720 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingDetailListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 32.1349ms.
+2026-06-22 15:37:52.724 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-22 15:37:52.725 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingDetailListAsync (WarehouseManagement.HttpApi) in 114.5817ms
+2026-06-22 15:37:52.726 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingDetailListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:52.732 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 44.9708ms.
+2026-06-22 15:37:52.734 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-22 15:37:52.735 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 125.9973ms
+2026-06-22 15:37:52.737 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:52.769 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/pageDetail application/json 49 - 200 - application/json;+charset=utf-8 166.1524ms
+2026-06-22 15:37:52.791 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 59 - 200 - application/json;+charset=utf-8 188.7467ms
+2026-06-22 15:37:53.463 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 59
+2026-06-22 15:37:53.464 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:37:53.465 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:53.467 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto]] GetPagingListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxListInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2026-06-22 15:37:53.492 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:37:53.517 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 23.3238ms.
+2026-06-22 15:37:53.519 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-22 15:37:53.520 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 51.2877ms
+2026-06-22 15:37:53.521 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:53.559 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 59 - 200 - application/json;+charset=utf-8 96.1763ms
+2026-06-22 15:37:53.756 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 59
+2026-06-22 15:37:53.758 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:37:53.762 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:53.763 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto]] GetPagingListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxListInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2026-06-22 15:37:53.787 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:37:53.816 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 25.8162ms.
+2026-06-22 15:37:53.818 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-22 15:37:53.819 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 54.0753ms
+2026-06-22 15:37:53.820 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:53.865 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 59 - 200 - application/json;+charset=utf-8 108.5987ms
+2026-06-22 15:37:54.122 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:37:57.331 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:37:57.390 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:37:59.141 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:37:59.556 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/abp/Swashbuckle/SetCsrfCookie application/json -
+2026-06-22 15:37:59.559 +08:00 [INF] Executing endpoint 'Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle)'
+2026-06-22 15:37:59.561 +08:00 [INF] Route matched with {area = "Abp", action = "SetCsrfCookie", controller = "AbpSwashbuckle", page = ""}. Executing controller action with signature Void SetCsrfCookie() on controller Volo.Abp.Swashbuckle.AbpSwashbuckleController (Volo.Abp.Swashbuckle).
+2026-06-22 15:37:59.563 +08:00 [INF] Executing action method Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle) - Validation state: "Valid"
+2026-06-22 15:37:59.564 +08:00 [WRN] The cookie 'XSRF-TOKEN' has set 'SameSite=None' and must also set 'Secure'.
+2026-06-22 15:37:59.566 +08:00 [INF] Executed action method Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle), returned result Microsoft.AspNetCore.Mvc.EmptyResult in 2.4254ms.
+2026-06-22 15:37:59.568 +08:00 [INF] Executed action Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle) in 5.65ms
+2026-06-22 15:37:59.569 +08:00 [INF] Executed endpoint 'Volo.Abp.Swashbuckle.AbpSwashbuckleController.SetCsrfCookie (Volo.Abp.Swashbuckle)'
+2026-06-22 15:37:59.570 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/abp/Swashbuckle/SetCsrfCookie application/json - - 204 - - 14.2938ms
+2026-06-22 15:37:59.611 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StockTasks/createSSXBoxIn application/json 187
+2026-06-22 15:37:59.619 +08:00 [INF] CORS policy execution failed.
+2026-06-22 15:37:59.622 +08:00 [INF] Request origin http://localhost:5000 does not have permission to access the resource.
+2026-06-22 15:37:59.623 +08:00 [INF] Executing endpoint 'WarehouseManagement.StockTasks.StockTasksController.CreateSSXStockInAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:37:59.627 +08:00 [INF] Route matched with {action = "CreateSSXStockIn", controller = "StockTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[WarehouseManagement.StockTasks.Dto.StockTaskDto] CreateSSXStockInAsync(WarehouseManagement.StockTasks.Dto.CreateBindBoxStockTaskDto) on controller WarehouseManagement.StockTasks.StockTasksController (WarehouseManagement.HttpApi).
+2026-06-22 15:37:59.903 +08:00 [INF] Executing action method WarehouseManagement.StockTasks.StockTasksController.CreateSSXStockInAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:43:09.055 +08:00 [INF] Starting default Dispatcher
+2026-06-22 15:43:09.124 +08:00 [INF] Starting the processing server.
+2026-06-22 15:43:09.126 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleEto.Deleted
+2026-06-22 15:43:09.127 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleNameChangedEto
+2026-06-22 15:43:09.128 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 MyApp.StockTask.Completed
+2026-06-22 15:43:09.128 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Lion.AbpPro.NotificationManagement.Notifications.DistributedEvents.CreatedNotificationDistributedEvent
+2026-06-22 15:43:09.153 +08:00 [INF] ### CAP started!
+2026-06-22 15:43:09.156 +08:00 [INF] PreCallTask后台服务已启动，每5秒检查一次库位92-3-1状态
+2026-06-22 15:43:13.525 +08:00 [INF] GroundPreCallTask后台服务已启动，每5秒检查地面93-1-1～93-7-1空位与precalltaskground未完成任务
+2026-06-22 15:43:13.738 +08:00 [INF] Loaded ABP modules:
+2026-06-22 15:43:13.740 +08:00 [INF] - Lion.AbpPro.AbpProHttpApiHostModule
+2026-06-22 15:43:13.740 +08:00 [INF]   - Lion.AbpPro.AbpProHttpApiModule
+2026-06-22 15:43:13.741 +08:00 [INF]     - Lion.AbpPro.AbpProApplicationContractsModule
+2026-06-22 15:43:13.741 +08:00 [INF]       - Lion.AbpPro.AbpProDomainSharedModule
+2026-06-22 15:43:13.742 +08:00 [INF]         - Volo.Abp.AuditLogging.AbpAuditLoggingDomainSharedModule
+2026-06-22 15:43:13.743 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainSharedModule
+2026-06-22 15:43:13.743 +08:00 [INF]         - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainSharedModule
+2026-06-22 15:43:13.744 +08:00 [INF]           - Volo.Abp.Validation.AbpValidationModule
+2026-06-22 15:43:13.744 +08:00 [INF]             - Volo.Abp.Validation.AbpValidationAbstractionsModule
+2026-06-22 15:43:13.745 +08:00 [INF]             - Volo.Abp.Localization.AbpLocalizationModule
+2026-06-22 15:43:13.745 +08:00 [INF]               - Volo.Abp.VirtualFileSystem.AbpVirtualFileSystemModule
+2026-06-22 15:43:13.746 +08:00 [INF]               - Volo.Abp.Settings.AbpSettingsModule
+2026-06-22 15:43:13.746 +08:00 [INF]                 - Volo.Abp.Localization.AbpLocalizationAbstractionsModule
+2026-06-22 15:43:13.747 +08:00 [INF]                 - Volo.Abp.Security.AbpSecurityModule
+2026-06-22 15:43:13.747 +08:00 [INF]                 - Volo.Abp.MultiTenancy.AbpMultiTenancyModule
+2026-06-22 15:43:13.748 +08:00 [INF]                   - Volo.Abp.Data.AbpDataModule
+2026-06-22 15:43:13.748 +08:00 [INF]                     - Volo.Abp.ObjectExtending.AbpObjectExtendingModule
+2026-06-22 15:43:13.749 +08:00 [INF]                     - Volo.Abp.Uow.AbpUnitOfWorkModule
+2026-06-22 15:43:13.749 +08:00 [INF]                     - Volo.Abp.EventBus.Abstractions.AbpEventBusAbstractionsModule
+2026-06-22 15:43:13.750 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityDomainSharedModule
+2026-06-22 15:43:13.750 +08:00 [INF]           - Volo.Abp.Users.AbpUsersDomainSharedModule
+2026-06-22 15:43:13.751 +08:00 [INF]           - Volo.Abp.Features.AbpFeaturesModule
+2026-06-22 15:43:13.752 +08:00 [INF]             - Volo.Abp.Authorization.AbpAuthorizationAbstractionsModule
+2026-06-22 15:43:13.752 +08:00 [INF]         - Volo.Abp.IdentityServer.AbpIdentityServerDomainSharedModule
+2026-06-22 15:43:13.753 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainSharedModule
+2026-06-22 15:43:13.754 +08:00 [INF]         - Volo.Abp.SettingManagement.AbpSettingManagementDomainSharedModule
+2026-06-22 15:43:13.755 +08:00 [INF]         - Volo.Abp.TenantManagement.AbpTenantManagementDomainSharedModule
+2026-06-22 15:43:13.755 +08:00 [INF]         - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainSharedModule
+2026-06-22 15:43:13.756 +08:00 [INF]         - Lion.AbpPro.FileManagement.FileManagementDomainSharedModule
+2026-06-22 15:43:13.756 +08:00 [INF]         - Lion.AbpPro.BookManagement.BookManagementDomainSharedModule
+2026-06-22 15:43:13.757 +08:00 [INF]         - WarehouseManagement.WarehouseManagementDomainSharedModule
+2026-06-22 15:43:13.757 +08:00 [INF]       - Volo.Abp.Account.AbpAccountApplicationContractsModule
+2026-06-22 15:43:13.758 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityApplicationContractsModule
+2026-06-22 15:43:13.758 +08:00 [INF]           - Volo.Abp.Users.AbpUsersAbstractionModule
+2026-06-22 15:43:13.758 +08:00 [INF]             - Volo.Abp.EventBus.AbpEventBusModule
+2026-06-22 15:43:13.759 +08:00 [INF]               - Volo.Abp.Json.AbpJsonModule
+2026-06-22 15:43:13.759 +08:00 [INF]                 - Volo.Abp.Timing.AbpTimingModule
+2026-06-22 15:43:13.760 +08:00 [INF]               - Volo.Abp.Guids.AbpGuidsModule
+2026-06-22 15:43:13.760 +08:00 [INF]               - Volo.Abp.BackgroundWorkers.AbpBackgroundWorkersModule
+2026-06-22 15:43:13.761 +08:00 [INF]                 - Volo.Abp.Threading.AbpThreadingModule
+2026-06-22 15:43:13.761 +08:00 [INF]               - Volo.Abp.DistributedLocking.AbpDistributedLockingAbstractionsModule
+2026-06-22 15:43:13.762 +08:00 [INF]           - Volo.Abp.Authorization.AbpAuthorizationModule
+2026-06-22 15:43:13.762 +08:00 [INF]           - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationContractsModule
+2026-06-22 15:43:13.763 +08:00 [INF]             - Volo.Abp.Application.AbpDddApplicationContractsModule
+2026-06-22 15:43:13.763 +08:00 [INF]               - Volo.Abp.Auditing.AbpAuditingContractsModule
+2026-06-22 15:43:13.764 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationContractsModule
+2026-06-22 15:43:13.765 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementApplicationContractsModule
+2026-06-22 15:43:13.765 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementApplicationContractsModule
+2026-06-22 15:43:13.766 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationContractsModule
+2026-06-22 15:43:13.766 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementApplicationContractsModule
+2026-06-22 15:43:13.767 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementApplicationContractsModule
+2026-06-22 15:43:13.767 +08:00 [INF]       - WarehouseManagement.WarehouseManagementApplicationContractsModule
+2026-06-22 15:43:13.768 +08:00 [INF]     - Volo.Abp.Account.AbpAccountHttpApiModule
+2026-06-22 15:43:13.768 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityHttpApiModule
+2026-06-22 15:43:13.769 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcModule
+2026-06-22 15:43:13.769 +08:00 [INF]           - Volo.Abp.AspNetCore.AbpAspNetCoreModule
+2026-06-22 15:43:13.770 +08:00 [INF]             - Volo.Abp.Auditing.AbpAuditingModule
+2026-06-22 15:43:13.770 +08:00 [INF]             - Volo.Abp.Http.AbpHttpModule
+2026-06-22 15:43:13.771 +08:00 [INF]               - Volo.Abp.Http.AbpHttpAbstractionsModule
+2026-06-22 15:43:13.771 +08:00 [INF]               - Volo.Abp.Minify.AbpMinifyModule
+2026-06-22 15:43:13.772 +08:00 [INF]             - Volo.Abp.ExceptionHandling.AbpExceptionHandlingModule
+2026-06-22 15:43:13.772 +08:00 [INF]           - Volo.Abp.ApiVersioning.AbpApiVersioningAbstractionsModule
+2026-06-22 15:43:13.773 +08:00 [INF]           - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcContractsModule
+2026-06-22 15:43:13.773 +08:00 [INF]           - Volo.Abp.UI.Navigation.AbpUiNavigationModule
+2026-06-22 15:43:13.774 +08:00 [INF]             - Volo.Abp.UI.AbpUiModule
+2026-06-22 15:43:13.774 +08:00 [INF]           - Volo.Abp.GlobalFeatures.AbpGlobalFeaturesModule
+2026-06-22 15:43:13.775 +08:00 [INF]           - Volo.Abp.Application.AbpDddApplicationModule
+2026-06-22 15:43:13.775 +08:00 [INF]             - Volo.Abp.Domain.AbpDddDomainModule
+2026-06-22 15:43:13.776 +08:00 [INF]               - Volo.Abp.ObjectMapping.AbpObjectMappingModule
+2026-06-22 15:43:13.777 +08:00 [INF]               - Volo.Abp.Specifications.AbpSpecificationsModule
+2026-06-22 15:43:13.778 +08:00 [INF]     - Volo.Abp.PermissionManagement.HttpApi.AbpPermissionManagementHttpApiModule
+2026-06-22 15:43:13.778 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementHttpApiModule
+2026-06-22 15:43:13.779 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementHttpApiModule
+2026-06-22 15:43:13.779 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementHttpApiModule
+2026-06-22 15:43:13.780 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementHttpApiModule
+2026-06-22 15:43:13.781 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementHttpApiModule
+2026-06-22 15:43:13.781 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationContractsModule
+2026-06-22 15:43:13.782 +08:00 [INF]         - Lion.AbpPro.NotificationManagement.NotificationManagementDomainSharedModule
+2026-06-22 15:43:13.783 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementHttpApiModule
+2026-06-22 15:43:13.783 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementHttpApiModule
+2026-06-22 15:43:13.784 +08:00 [INF]     - WarehouseManagement.WarehouseManagementHttpApiModule
+2026-06-22 15:43:13.787 +08:00 [INF]   - Lion.AbpPro.Shared.Hosting.Microservices.SharedHostingMicroserviceModule
+2026-06-22 15:43:13.788 +08:00 [INF]     - Volo.Abp.Swashbuckle.AbpSwashbuckleModule
+2026-06-22 15:43:13.789 +08:00 [INF]     - Volo.Abp.Autofac.AbpAutofacModule
+2026-06-22 15:43:13.789 +08:00 [INF]       - Volo.Abp.Castle.AbpCastleCoreModule
+2026-06-22 15:43:13.790 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.MultiTenancy.AbpAspNetCoreMvcUiMultiTenancyModule
+2026-06-22 15:43:13.791 +08:00 [INF]     - Volo.Abp.AspNetCore.Mvc.UI.Theme.Shared.AbpAspNetCoreMvcUiThemeSharedModule
+2026-06-22 15:43:13.791 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Bootstrap.AbpAspNetCoreMvcUiBootstrapModule
+2026-06-22 15:43:13.792 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.AbpAspNetCoreMvcUiModule
+2026-06-22 15:43:13.793 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Packages.AbpAspNetCoreMvcUiPackagesModule
+2026-06-22 15:43:13.794 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingAbstractionsModule
+2026-06-22 15:43:13.794 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Widgets.AbpAspNetCoreMvcUiWidgetsModule
+2026-06-22 15:43:13.795 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingModule
+2026-06-22 15:43:13.796 +08:00 [INF]     - Volo.Abp.AspNetCore.MultiTenancy.AbpAspNetCoreMultiTenancyModule
+2026-06-22 15:43:13.797 +08:00 [INF]   - Lion.AbpPro.EntityFrameworkCore.AbpProEntityFrameworkCoreModule
+2026-06-22 15:43:13.798 +08:00 [INF]     - Lion.AbpPro.AbpProDomainModule
+2026-06-22 15:43:13.799 +08:00 [INF]       - Volo.Abp.AuditLogging.AbpAuditLoggingDomainModule
+2026-06-22 15:43:13.800 +08:00 [INF]       - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainModule
+2026-06-22 15:43:13.801 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsModule
+2026-06-22 15:43:13.802 +08:00 [INF]           - Volo.Abp.BackgroundJobs.AbpBackgroundJobsAbstractionsModule
+2026-06-22 15:43:13.806 +08:00 [INF]         - Volo.Abp.AutoMapper.AbpAutoMapperModule
+2026-06-22 15:43:13.807 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainModule
+2026-06-22 15:43:13.808 +08:00 [INF]         - Volo.Abp.Caching.AbpCachingModule
+2026-06-22 15:43:13.809 +08:00 [INF]           - Volo.Abp.Serialization.AbpSerializationModule
+2026-06-22 15:43:13.810 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityDomainModule
+2026-06-22 15:43:13.811 +08:00 [INF]         - Volo.Abp.Users.AbpUsersDomainModule
+2026-06-22 15:43:13.812 +08:00 [INF]       - Volo.Abp.PermissionManagement.Identity.AbpPermissionManagementDomainIdentityModule
+2026-06-22 15:43:13.812 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainModule
+2026-06-22 15:43:13.813 +08:00 [INF]       - Volo.Abp.IdentityServer.AbpIdentityServerDomainModule
+2026-06-22 15:43:13.814 +08:00 [INF]       - Volo.Abp.PermissionManagement.IdentityServer.AbpPermissionManagementDomainIdentityServerModule
+2026-06-22 15:43:13.814 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementDomainModule
+2026-06-22 15:43:13.815 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementDomainModule
+2026-06-22 15:43:13.816 +08:00 [INF]       - Volo.Abp.Emailing.AbpEmailingModule
+2026-06-22 15:43:13.817 +08:00 [INF]         - Volo.Abp.TextTemplating.AbpTextTemplatingModule
+2026-06-22 15:43:13.818 +08:00 [INF]           - Volo.Abp.TextTemplating.Scriban.AbpTextTemplatingScribanModule
+2026-06-22 15:43:13.818 +08:00 [INF]             - Volo.Abp.TextTemplating.AbpTextTemplatingCoreModule
+2026-06-22 15:43:13.819 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainModule
+2026-06-22 15:43:13.820 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementDomainModule
+2026-06-22 15:43:13.821 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementDomainModule
+2026-06-22 15:43:13.821 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementDomainModule
+2026-06-22 15:43:13.822 +08:00 [INF]       - WarehouseManagement.WarehouseManagementDomainModule
+2026-06-22 15:43:13.823 +08:00 [INF]     - Volo.Abp.Identity.EntityFrameworkCore.AbpIdentityEntityFrameworkCoreModule
+2026-06-22 15:43:13.824 +08:00 [INF]       - Volo.Abp.Users.EntityFrameworkCore.AbpUsersEntityFrameworkCoreModule
+2026-06-22 15:43:13.824 +08:00 [INF]         - Volo.Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule
+2026-06-22 15:43:13.824 +08:00 [INF]     - Volo.Abp.IdentityServer.EntityFrameworkCore.AbpIdentityServerEntityFrameworkCoreModule
+2026-06-22 15:43:13.825 +08:00 [INF]     - Volo.Abp.PermissionManagement.EntityFrameworkCore.AbpPermissionManagementEntityFrameworkCoreModule
+2026-06-22 15:43:13.825 +08:00 [INF]     - Volo.Abp.SettingManagement.EntityFrameworkCore.AbpSettingManagementEntityFrameworkCoreModule
+2026-06-22 15:43:13.826 +08:00 [INF]     - Volo.Abp.EntityFrameworkCore.MySQL.AbpEntityFrameworkCoreMySQLModule
+2026-06-22 15:43:13.827 +08:00 [INF]     - Volo.Abp.BackgroundJobs.EntityFrameworkCore.AbpBackgroundJobsEntityFrameworkCoreModule
+2026-06-22 15:43:13.827 +08:00 [INF]     - Volo.Abp.AuditLogging.EntityFrameworkCore.AbpAuditLoggingEntityFrameworkCoreModule
+2026-06-22 15:43:13.828 +08:00 [INF]     - Volo.Abp.TenantManagement.EntityFrameworkCore.AbpTenantManagementEntityFrameworkCoreModule
+2026-06-22 15:43:13.828 +08:00 [INF]     - Volo.Abp.FeatureManagement.EntityFrameworkCore.AbpFeatureManagementEntityFrameworkCoreModule
+2026-06-22 15:43:13.829 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.EntityFrameworkCore.DataDictionaryManagementEntityFrameworkCoreModule
+2026-06-22 15:43:13.829 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.EntityFrameworkCore.NotificationManagementEntityFrameworkCoreModule
+2026-06-22 15:43:13.830 +08:00 [INF]     - Lion.AbpPro.FileManagement.EntityFrameworkCore.FileManagementEntityFrameworkCoreModule
+2026-06-22 15:43:13.830 +08:00 [INF]     - Lion.AbpPro.BookManagement.EntityFrameworkCore.BookManagementEntityFrameworkCoreModule
+2026-06-22 15:43:13.831 +08:00 [INF]     - WarehouseManagement.EntityFrameworkCore.WarehouseManagementEntityFrameworkCoreModule
+2026-06-22 15:43:13.831 +08:00 [INF]   - Volo.Abp.AspNetCore.Authentication.JwtBearer.AbpAspNetCoreAuthenticationJwtBearerModule
+2026-06-22 15:43:13.831 +08:00 [INF]   - Volo.Abp.AspNetCore.Serilog.AbpAspNetCoreSerilogModule
+2026-06-22 15:43:13.832 +08:00 [INF]   - Volo.Abp.Account.Web.AbpAccountWebModule
+2026-06-22 15:43:13.832 +08:00 [INF]     - Volo.Abp.Identity.AspNetCore.AbpIdentityAspNetCoreModule
+2026-06-22 15:43:13.833 +08:00 [INF]   - Volo.Abp.BackgroundJobs.Hangfire.AbpBackgroundJobsHangfireModule
+2026-06-22 15:43:13.833 +08:00 [INF]     - Volo.Abp.Hangfire.AbpHangfireModule
+2026-06-22 15:43:13.834 +08:00 [INF]   - Lion.AbpPro.AbpProApplicationModule
+2026-06-22 15:43:13.834 +08:00 [INF]     - Volo.Abp.Account.AbpAccountApplicationModule
+2026-06-22 15:43:13.835 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityApplicationModule
+2026-06-22 15:43:13.835 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationModule
+2026-06-22 15:43:13.836 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementApplicationModule
+2026-06-22 15:43:13.837 +08:00 [INF]     - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationModule
+2026-06-22 15:43:13.838 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementApplicationModule
+2026-06-22 15:43:13.839 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationModule
+2026-06-22 15:43:13.840 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationModule
+2026-06-22 15:43:13.840 +08:00 [INF]       - Volo.Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule
+2026-06-22 15:43:13.841 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementApplicationModule
+2026-06-22 15:43:13.841 +08:00 [INF]       - Volo.Abp.BlobStoring.Aliyun.AbpBlobStoringAliyunModule
+2026-06-22 15:43:13.842 +08:00 [INF]         - Volo.Abp.BlobStoring.AbpBlobStoringModule
+2026-06-22 15:43:13.842 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementApplicationModule
+2026-06-22 15:43:13.843 +08:00 [INF]     - WarehouseManagement.WarehouseManagementApplicationModule
+2026-06-22 15:43:13.843 +08:00 [INF]   - Lion.AbpPro.CAP.AbpProAbpCapModule
+2026-06-22 15:43:13.844 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.Theme.Basic.AbpAspNetCoreMvcUiBasicThemeModule
+2026-06-22 15:43:13.844 +08:00 [INF]   - Volo.Abp.Caching.StackExchangeRedis.AbpCachingStackExchangeRedisModule
+2026-06-22 15:43:15.764 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:43:15.837 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:43:16.065 +08:00 [INF] DB tables already exist. Exit install
+2026-06-22 15:43:16.089 +08:00 [INF] Starting Hangfire Server using job storage: 'Server: localhost@daer'
+2026-06-22 15:43:16.093 +08:00 [INF] Using the following options for SQL Server job storage:
+2026-06-22 15:43:16.093 +08:00 [INF]     Queue poll interval: 00:00:15.
+2026-06-22 15:43:16.094 +08:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-06-22 15:43:16.294 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:43:16.413 +08:00 [INF] Server laptop-7ojdk6rl:21144:163e5fd3 successfully announced in 283.943 ms
+2026-06-22 15:43:16.420 +08:00 [INF] Server laptop-7ojdk6rl:21144:163e5fd3 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-06-22 15:43:16.458 +08:00 [INF] 1 servers were removed due to timeout
+2026-06-22 15:43:16.516 +08:00 [INF] Server laptop-7ojdk6rl:21144:163e5fd3 all the dispatchers started
+2026-06-22 15:43:16.610 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: LAPTOP-7OJDK6RL_cd6603e54e4948b98af4387a40353cdf
+2026-06-22 15:43:16.652 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: LAPTOP-7OJDK6RL_d575751adf48496c9449a5ae474fe492
+2026-06-22 15:43:16.671 +08:00 [INF] Connected to Redis.
+2026-06-22 15:43:16.671 +08:00 [INF] Connected to Redis.
+2026-06-22 15:43:16.680 +08:00 [INF] Initialized all ABP modules.
+2026-06-22 15:43:16.752 +08:00 [INF] Now listening on: http://[::]:5000
+2026-06-22 15:43:16.869 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-22 15:43:16.870 +08:00 [INF] Hosting environment: Development
+2026-06-22 15:43:16.872 +08:00 [INF] Content root path: D:\XJT\项目20-达尔双层滚筒线\1最新程序\WMS\aspnet-core10\aspnet-core10\services\host\Lion.AbpPro.HttpApi.Host
+2026-06-22 15:43:16.918 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/page - -
+2026-06-22 15:43:17.687 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2026-06-22 15:43:17.803 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2026-06-22 15:43:17.896 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:43:17.978 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/page - - - 204 - - 1060.0934ms
+2026-06-22 15:43:17.986 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 59
+2026-06-22 15:43:18.005 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:43:19.958 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:43:20.036 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto]] GetPagingListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxListInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2026-06-22 15:43:20.913 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:43:21.315 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:43:21.385 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:43:23.251 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:43:23.565 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 300.0533ms.
+2026-06-22 15:43:23.625 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-22 15:43:23.656 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 3610.9322ms
+2026-06-22 15:43:23.658 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:43:24.185 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 59 - 200 - application/json;+charset=utf-8 6199.6633ms
+2026-06-22 15:43:25.940 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:43:25.963 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/page - -
+2026-06-22 15:43:25.964 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:43:25.965 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/page - - - 204 - - 2.5088ms
+2026-06-22 15:43:25.967 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 59
+2026-06-22 15:43:25.968 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:43:25.972 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:43:25.974 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto]] GetPagingListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxListInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2026-06-22 15:43:26.001 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:43:26.029 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 25.4429ms.
+2026-06-22 15:43:26.031 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-22 15:43:26.033 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 55.4999ms
+2026-06-22 15:43:26.034 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:43:26.061 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 59 - 200 - application/json;+charset=utf-8 94.0408ms
+2026-06-22 15:43:26.407 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:43:26.462 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:43:27.188 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StockTasks/createSSXBoxIn application/json 187
+2026-06-22 15:43:27.193 +08:00 [INF] CORS policy execution failed.
+2026-06-22 15:43:27.195 +08:00 [INF] Request origin http://localhost:5000 does not have permission to access the resource.
+2026-06-22 15:43:27.235 +08:00 [INF] Executing endpoint 'WarehouseManagement.StockTasks.StockTasksController.CreateSSXStockInAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:43:27.241 +08:00 [INF] Route matched with {action = "CreateSSXStockIn", controller = "StockTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[WarehouseManagement.StockTasks.Dto.StockTaskDto] CreateSSXStockInAsync(WarehouseManagement.StockTasks.Dto.CreateBindBoxStockTaskDto) on controller WarehouseManagement.StockTasks.StockTasksController (WarehouseManagement.HttpApi).
+2026-06-22 15:43:27.560 +08:00 [INF] Executing action method WarehouseManagement.StockTasks.StockTasksController.CreateSSXStockInAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:43:28.357 +08:00 [INF] Box:3824 CreateStockIn AllocationEndCell endCell 241 1-3-2
+2026-06-22 15:43:28.805 +08:00 [DBG] Task:65791 Box:3824 CreateStockIn Inserted StockTaskData: {"GoodsTemplateId":null,"PlanId":null,"PlanTypeCode":null,"ManageTypeCode":21,"ManageStatus":1,"StockBarcode":"3824","FullFlag":null,"CellModel":null,"StartCellId":1037,"StartCellCode":"92-1-1","EndCellId":241,"EndCellCode":"1-3-2","ManageOperator":null,"ManageBeginTime":null,"ManageEndTime":null,"ManageLevel":null,"ManageRemark":null,"ManageConfirmTime":null,"ManageLaneWay":null,"SumWeight":0.0,"TenantId":null,"Details":[{"StorageBoxDetailId":18058,"PlanDetailId":0,"StockTaskId":65791,"GoodsId":686,"StorageListQuantity":0.0,"ManageListQuantity":93.00000000000000000000000000,"TaskDetailRemark":null,"BoxBarcode":null,"BackFlag":0,"TenantId":null,"GoodsProperty1":"260323","GoodsProperty2":"1006","GoodsProperty3":null,"GoodsProperty4":null,"GoodsProperty5":null,"GoodsProperty6":null,"GoodsProperty7":null,"GoodsProperty8":null,"EntryTime":null,"ProductionTime":null,"ArrivalDate":null,"Supplier":null,"GoodsBatchNo":null,"InspectResult":null,"StorageListStatus":0,"IsDeleted":false,"DeleterId":null,"DeletionTime":null,"LastModificationTime":null,"LastModifierId":null,"CreationTime":"2026-06-22T15:43:28.5543674+08:00","CreatorId":null,"ExtraProperties":{},"ConcurrencyStamp":"85753083605f4e90847e5d8f606cae3c","Id":37321}],"IsDeleted":false,"DeleterId":null,"DeletionTime":null,"LastModificationTime":null,"LastModifierId":null,"CreationTime":"2026-06-22T15:43:28.4852055+08:00","CreatorId":null,"ExtraProperties":{},"ConcurrencyStamp":"28b10adb45274a368a9aa0e92bd5a8b7","Id":65791}
+2026-06-22 15:43:28.890 +08:00 [DBG] Cell:1-3-2 RunStatus is set Selected Method:SetRunStatus
+2026-06-22 15:43:29.258 +08:00 [DBG] Task:65791 CreateCTUStockInByStockTaskAsync is Insert Data:{"ReqCode":"41072f7ad564485fabfcd178e77d64ce","ReqTime":"2026-06-22 15:43:29","ClientCode":"TTWMS","TokenCode":null,"TaskTyp":"F111","WbCode":null,"PositionCodePath":null,"PodCode":null,"PodDir":null,"PodTyp":null,"MaterialLot":null,"Priority":null,"TaskCode":null,"AgvCode":null,"Data":null,"UserCallCodePath":"[\"SSX0010650101${05}\",\"6000030550201${05}\"]","RefTask":null,"AgvTaskStatus":0,"BoxCode":"3824","CtnrTyp":"3","StartPositionCode":"SSX0010650101","EndPositionCode":"6000030550201","StockTaskId":65791,"IsTurnOn":false,"IsDeleted":false,"DeleterId":null,"DeletionTime":null,"LastModificationTime":null,"LastModifierId":null,"CreationTime":"2026-06-22T15:43:29.1825162+08:00","CreatorId":null,"ExtraProperties":{},"ConcurrencyStamp":"6220bde10bcf4efd88ab995cfc5900dd","Id":65654}。
+2026-06-22 15:43:29.300 +08:00 [INF] 开始创建CTU任务
+2026-06-22 15:43:29.302 +08:00 [DBG] Task:65791 AGVTask:65654 SetAsExecuting is success Data:{"ReqCode":"41072f7ad564485fabfcd178e77d64ce","ReqTime":"2026-06-22 15:43:29","ClientCode":"TTWMS","TokenCode":null,"TaskTyp":"F111","WbCode":null,"PositionCodePath":[],"PodCode":null,"PodDir":null,"PodTyp":null,"MaterialLot":null,"Priority":null,"TaskCode":null,"AgvCode":null,"Data":null,"UserCallCodePath":"[\"SSX0010650101${05}\",\"6000030550201${05}\"]","RefTask":null,"AgvTaskStatus":2,"BoxCode":"3824","CtnrTyp":"3","StartPositionCode":"SSX0010650101","EndPositionCode":"6000030550201","StockTaskId":65791,"IsTurnOn":false,"IsDeleted":false,"DeleterId":null,"DeletionTime":null,"LastModificationTime":null,"LastModifierId":null,"CreationTime":"2026-06-22T15:43:29.1825162+08:00","CreatorId":null,"ExtraProperties":{},"ConcurrencyStamp":"6220bde10bcf4efd88ab995cfc5900dd","Id":65654}。
+2026-06-22 15:43:29.344 +08:00 [INF]  Task:65791 SetAsExecuting is finish。WCSID:
+2026-06-22 15:43:29.347 +08:00 [INF] Task:65791 Box:3824 CreateStockIn SetAsWaitingExecuted
+2026-06-22 15:43:29.419 +08:00 [INF] U8推送功能已关闭，跳过PDA入库推送
+2026-06-22 15:43:29.420 +08:00 [WRN] 完成入库任务
+2026-06-22 15:43:29.421 +08:00 [INF] Executed action method WarehouseManagement.StockTasks.StockTasksController.CreateSSXStockInAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 1859.1488ms.
+2026-06-22 15:43:29.460 +08:00 [INF] Executing ObjectResult, writing value of type 'null'.
+2026-06-22 15:43:29.462 +08:00 [INF] Executed action WarehouseManagement.StockTasks.StockTasksController.CreateSSXStockInAsync (WarehouseManagement.HttpApi) in 2218.6538ms
+2026-06-22 15:43:29.464 +08:00 [INF] Executed endpoint 'WarehouseManagement.StockTasks.StockTasksController.CreateSSXStockInAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:43:29.544 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StockTasks/createSSXBoxIn application/json 187 - 204 0 - 2355.8722ms
+2026-06-22 15:43:30.964 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:43:31.489 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:43:31.536 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:43:35.986 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:43:36.563 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:43:36.605 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:43:41.009 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:43:41.617 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:43:41.656 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:43:46.037 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:43:46.671 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:43:46.714 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:43:51.047 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:43:51.734 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:43:51.786 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:43:56.072 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:43:56.806 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:43:56.863 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:44:01.080 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:44:01.869 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:44:01.912 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:44:06.115 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:44:06.923 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:44:06.973 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:44:11.131 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:44:11.989 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StockTasks/createSSXBoxIn application/json 187
+2026-06-22 15:44:12.021 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:44:12.045 +08:00 [INF] CORS policy execution failed.
+2026-06-22 15:44:12.047 +08:00 [INF] Request origin http://localhost:5000 does not have permission to access the resource.
+2026-06-22 15:44:12.054 +08:00 [INF] Executing endpoint 'WarehouseManagement.StockTasks.StockTasksController.CreateSSXStockInAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:44:12.055 +08:00 [INF] Route matched with {action = "CreateSSXStockIn", controller = "StockTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[WarehouseManagement.StockTasks.Dto.StockTaskDto] CreateSSXStockInAsync(WarehouseManagement.StockTasks.Dto.CreateBindBoxStockTaskDto) on controller WarehouseManagement.StockTasks.StockTasksController (WarehouseManagement.HttpApi).
+2026-06-22 15:44:12.078 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:44:12.088 +08:00 [INF] Executing action method WarehouseManagement.StockTasks.StockTasksController.CreateSSXStockInAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:44:14.755 +08:00 [WRN] ---------- RemoteServiceErrorInfo ----------
+{
+  "code": null,
+  "message": "托盘已存在出入库任务",
+  "details": "UserFriendlyException: 托盘已存在出入库任务\r\nSTACK TRACE:    at WarehouseManagement.Plans.PlanManager.CreateSSXStockInAsync(String manageTypeCode, String storageBoxCode, List`1 goodsInBoxes, String startCellCode, Int32 endCellId, String outWarehouse, String inWarehouse) in D:\\XJT\\项目20-达尔双层滚筒线\\1最新程序\\WMS\\aspnet-core10\\aspnet-core10\\modules\\WarehouseManagement\\src\\WarehouseManagement.Domain\\Plans\\PlanManager.cs:line 521\r\n   at WarehouseManagement.StockTasks.StockTaskAppService.CreateSSXStockInAsync(CreateBindBoxStockTaskDto input) in D:\\XJT\\项目20-达尔双层滚筒线\\1最新程序\\WMS\\aspnet-core10\\aspnet-core10\\modules\\WarehouseManagement\\src\\WarehouseManagement.Application\\StockTasks\\StockTaskAppService.cs:line 168\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.GlobalFeatures.GlobalFeatureInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.Auditing.AuditingInterceptor.ProceedByLoggingAsync(IAbpMethodInvocation invocation, IAuditingHelper auditingHelper, IAuditLogScope auditLogScope)\r\n   at Volo.Abp.Auditing.AuditingInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.Validation.ValidationInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()\r\n   at Volo.Abp.Uow.UnitOfWorkInterceptor.InterceptAsync(IAbpMethodInvocation invocation)\r\n   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)\r\n   at WarehouseManagement.StockTasks.StockTasksController.CreateSSXStockInAsync(CreateBindBoxStockTaskDto input) in D:\\XJT\\项目20-达尔双层滚筒线\\1最新程序\\WMS\\aspnet-core10\\aspnet-core10\\modules\\WarehouseManagement\\src\\WarehouseManagement.HttpApi\\StockTasks\\StockTasksController.cs:line 76\r\n   at lambda_method3166(Closure , Object )\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)\r\n   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextExceptionFilterAsync>g__Awaited|26_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)\r\n",
+  "data": null,
+  "validationErrors": null
+}
+
+2026-06-22 15:44:14.762 +08:00 [WRN] 托盘已存在出入库任务
+Volo.Abp.UserFriendlyException: 托盘已存在出入库任务
+   at WarehouseManagement.Plans.PlanManager.CreateSSXStockInAsync(String manageTypeCode, String storageBoxCode, List`1 goodsInBoxes, String startCellCode, Int32 endCellId, String outWarehouse, String inWarehouse) in D:\XJT\项目20-达尔双层滚筒线\1最新程序\WMS\aspnet-core10\aspnet-core10\modules\WarehouseManagement\src\WarehouseManagement.Domain\Plans\PlanManager.cs:line 521
+   at WarehouseManagement.StockTasks.StockTaskAppService.CreateSSXStockInAsync(CreateBindBoxStockTaskDto input) in D:\XJT\项目20-达尔双层滚筒线\1最新程序\WMS\aspnet-core10\aspnet-core10\modules\WarehouseManagement\src\WarehouseManagement.Application\StockTasks\StockTaskAppService.cs:line 168
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.GlobalFeatures.GlobalFeatureInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.Auditing.AuditingInterceptor.ProceedByLoggingAsync(IAbpMethodInvocation invocation, IAuditingHelper auditingHelper, IAuditLogScope auditLogScope)
+   at Volo.Abp.Auditing.AuditingInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.Validation.ValidationInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at Castle.DynamicProxy.AsyncInterceptorBase.ProceedAsynchronous[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo)
+   at Volo.Abp.Castle.DynamicProxy.CastleAbpMethodInvocationAdapterWithReturnValue`1.ProceedAsync()
+   at Volo.Abp.Uow.UnitOfWorkInterceptor.InterceptAsync(IAbpMethodInvocation invocation)
+   at Volo.Abp.Castle.DynamicProxy.CastleAsyncAbpInterceptorAdapter`1.InterceptAsync[TResult](IInvocation invocation, IInvocationProceedInfo proceedInfo, Func`3 proceed)
+   at WarehouseManagement.StockTasks.StockTasksController.CreateSSXStockInAsync(CreateBindBoxStockTaskDto input) in D:\XJT\项目20-达尔双层滚筒线\1最新程序\WMS\aspnet-core10\aspnet-core10\modules\WarehouseManagement\src\WarehouseManagement.HttpApi\StockTasks\StockTasksController.cs:line 76
+   at lambda_method3166(Closure , Object )
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextExceptionFilterAsync>g__Awaited|26_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+2026-06-22 15:44:14.769 +08:00 [WRN] Code:
+2026-06-22 15:44:14.770 +08:00 [WRN] Details:
+2026-06-22 15:44:14.772 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Http.RemoteServiceErrorResponse'.
+2026-06-22 15:44:14.776 +08:00 [INF] Executed action WarehouseManagement.StockTasks.StockTasksController.CreateSSXStockInAsync (WarehouseManagement.HttpApi) in 2717.6463ms
+2026-06-22 15:44:14.778 +08:00 [INF] Executed endpoint 'WarehouseManagement.StockTasks.StockTasksController.CreateSSXStockInAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:44:14.807 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StockTasks/createSSXBoxIn application/json 187 - 500 - application/json;+charset=utf-8 2818.0797ms
+2026-06-22 15:44:16.150 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:44:17.094 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:44:17.133 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:44:21.176 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:44:21.455 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderPC - -
+2026-06-22 15:44:21.457 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:44:21.458 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderPC - - - 204 - - 2.2573ms
+2026-06-22 15:44:21.459 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderPC application/json 29
+2026-06-22 15:44:21.463 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:44:21.467 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:44:21.470 +08:00 [INF] Route matched with {action = "GetPagingListByOrderPC", controller = "StorageBoxDetails", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto]] GetPagingListByOrderPCAsync(WarehouseManagement.StorageBoxs.Dto.PageStorageBoxDetailByOrderandGoods) on controller WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController (WarehouseManagement.HttpApi).
+2026-06-22 15:44:21.651 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:44:21.915 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 260.3131ms.
+2026-06-22 15:44:21.995 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-22 15:44:22.008 +08:00 [INF] Executed action WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi) in 535.8495ms
+2026-06-22 15:44:22.009 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:44:22.086 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderPC application/json 29 - 200 - application/json;+charset=utf-8 627.6357ms
+2026-06-22 15:44:22.151 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:44:22.204 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:44:23.823 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/page - -
+2026-06-22 15:44:23.826 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:44:23.828 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/page - - - 204 - - 4.3396ms
+2026-06-22 15:44:23.829 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114
+2026-06-22 15:44:23.830 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:44:23.831 +08:00 [INF] Executing endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:44:23.834 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StockTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StockTasks.Dto.StockTaskDto]] GetPagingListAsync(WarehouseManagement.StockTasks.Dto.PagingStockTaskListInput) on controller WarehouseManagement.StockTasks.StockTasksController (WarehouseManagement.HttpApi).
+2026-06-22 15:44:23.881 +08:00 [INF] Executing action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:44:24.141 +08:00 [INF] Executed action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 256.7667ms.
+2026-06-22 15:44:24.147 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StockTasks.Dto.StockTaskDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-22 15:44:24.160 +08:00 [INF] Executed action WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) in 324.1251ms
+2026-06-22 15:44:24.163 +08:00 [INF] Executed endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:44:24.201 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114 - 200 - application/json;+charset=utf-8 371.5751ms
+2026-06-22 15:44:24.552 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114
+2026-06-22 15:44:24.554 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:44:24.556 +08:00 [INF] Executing endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:44:24.558 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StockTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StockTasks.Dto.StockTaskDto]] GetPagingListAsync(WarehouseManagement.StockTasks.Dto.PagingStockTaskListInput) on controller WarehouseManagement.StockTasks.StockTasksController (WarehouseManagement.HttpApi).
+2026-06-22 15:44:24.626 +08:00 [INF] Executing action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:44:24.778 +08:00 [INF] Executed action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 148.6122ms.
+2026-06-22 15:44:24.783 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StockTasks.Dto.StockTaskDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-22 15:44:24.787 +08:00 [INF] Executed action WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) in 227.8208ms
+2026-06-22 15:44:24.789 +08:00 [INF] Executed endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:44:24.815 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114 - 200 - application/json;+charset=utf-8 263.0411ms
+2026-06-22 15:44:25.724 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/pageDetail - -
+2026-06-22 15:44:25.725 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:44:25.726 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/pageDetail - - - 204 - - 1.8756ms
+2026-06-22 15:44:25.727 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StockTasks/pageDetail application/json 49
+2026-06-22 15:44:25.730 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:44:25.733 +08:00 [INF] Executing endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingDetailListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:44:25.736 +08:00 [INF] Route matched with {action = "GetPagingDetailList", controller = "StockTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StockTasks.Dto.StockTaskDetailDto]] GetPagingDetailListAsync(WarehouseManagement.StockTasks.Dto.PagingStockTaskDetailInput) on controller WarehouseManagement.StockTasks.StockTasksController (WarehouseManagement.HttpApi).
+2026-06-22 15:44:25.772 +08:00 [INF] Executing action method WarehouseManagement.StockTasks.StockTasksController.GetPagingDetailListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:44:25.849 +08:00 [INF] Executed action method WarehouseManagement.StockTasks.StockTasksController.GetPagingDetailListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 72.7151ms.
+2026-06-22 15:44:25.854 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StockTasks.Dto.StockTaskDetailDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-22 15:44:25.858 +08:00 [INF] Executed action WarehouseManagement.StockTasks.StockTasksController.GetPagingDetailListAsync (WarehouseManagement.HttpApi) in 120.185ms
+2026-06-22 15:44:25.859 +08:00 [INF] Executed endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingDetailListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:44:25.887 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StockTasks/pageDetail application/json 49 - 200 - application/json;+charset=utf-8 160.2951ms
+2026-06-22 15:44:26.186 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:44:27.217 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:44:27.259 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过
+2026-06-22 15:44:27.498 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/taskCancel - -
+2026-06-22 15:44:27.500 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:44:27.502 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/taskCancel - - - 204 - - 3.7664ms
+2026-06-22 15:44:27.504 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StockTasks/taskCancel application/json 12
+2026-06-22 15:44:27.506 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:44:27.508 +08:00 [INF] Executing endpoint 'WarehouseManagement.StockTasks.StockTasksController.SetAsCancelAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:44:27.512 +08:00 [INF] Route matched with {action = "SetAsCancel", controller = "StockTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[WarehouseManagement.StockTasks.Dto.StockTaskDto] SetAsCancelAsync(Lion.AbpPro.Extension.Customs.Dtos.IdIntInput) on controller WarehouseManagement.StockTasks.StockTasksController (WarehouseManagement.HttpApi).
+2026-06-22 15:44:27.531 +08:00 [INF] Executing action method WarehouseManagement.StockTasks.StockTasksController.SetAsCancelAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:44:27.559 +08:00 [WRN] admin将任务:65791的状态设置为已取消。
+2026-06-22 15:44:27.863 +08:00 [INF] 调用AGV取消任务成功，任务ID65654
+2026-06-22 15:44:27.877 +08:00 [INF] Executed action method WarehouseManagement.StockTasks.StockTasksController.SetAsCancelAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 344.2284ms.
+2026-06-22 15:44:27.880 +08:00 [INF] Executing ObjectResult, writing value of type 'WarehouseManagement.StockTasks.Dto.StockTaskDto'.
+2026-06-22 15:44:27.881 +08:00 [INF] Executed action WarehouseManagement.StockTasks.StockTasksController.SetAsCancelAsync (WarehouseManagement.HttpApi) in 367.8816ms
+2026-06-22 15:44:27.882 +08:00 [INF] Executed endpoint 'WarehouseManagement.StockTasks.StockTasksController.SetAsCancelAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:44:28.172 +08:00 [DBG] Cell:92-1-1 RunStatus is set Enable Method:SetRunStatus
+2026-06-22 15:44:28.173 +08:00 [WRN] 库位:92-1-1的状态设置为Enable。方法名：MoveNext
+2026-06-22 15:44:28.179 +08:00 [DBG] Cell:1-3-2 RunStatus is set Enable Method:SetRunStatus
+2026-06-22 15:44:28.180 +08:00 [WRN] 库位:1-3-2的状态设置为Enable。方法名：MoveNext
+2026-06-22 15:44:28.511 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StockTasks/taskCancel application/json 12 - 200 - application/json;+charset=utf-8 1006.7784ms
+2026-06-22 15:44:28.525 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114
+2026-06-22 15:44:28.528 +08:00 [INF] CORS policy execution successful.
+2026-06-22 15:44:28.530 +08:00 [INF] Executing endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:44:28.531 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StockTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StockTasks.Dto.StockTaskDto]] GetPagingListAsync(WarehouseManagement.StockTasks.Dto.PagingStockTaskListInput) on controller WarehouseManagement.StockTasks.StockTasksController (WarehouseManagement.HttpApi).
+2026-06-22 15:44:28.572 +08:00 [INF] Executing action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:44:28.764 +08:00 [INF] Executed action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 189.029ms.
+2026-06-22 15:44:28.768 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StockTasks.Dto.StockTaskDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-22 15:44:28.769 +08:00 [INF] Executed action WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) in 237.5744ms
+2026-06-22 15:44:28.770 +08:00 [INF] Executed endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:44:28.803 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114 - 200 - application/json;+charset=utf-8 277.8973ms
+2026-06-22 15:44:30.313 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StockTasks/createSSXBoxIn application/json 187
+2026-06-22 15:44:30.316 +08:00 [INF] CORS policy execution failed.
+2026-06-22 15:44:30.317 +08:00 [INF] Request origin http://localhost:5000 does not have permission to access the resource.
+2026-06-22 15:44:30.344 +08:00 [INF] Executing endpoint 'WarehouseManagement.StockTasks.StockTasksController.CreateSSXStockInAsync (WarehouseManagement.HttpApi)'
+2026-06-22 15:44:30.348 +08:00 [INF] Route matched with {action = "CreateSSXStockIn", controller = "StockTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[WarehouseManagement.StockTasks.Dto.StockTaskDto] CreateSSXStockInAsync(WarehouseManagement.StockTasks.Dto.CreateBindBoxStockTaskDto) on controller WarehouseManagement.StockTasks.StockTasksController (WarehouseManagement.HttpApi).
+2026-06-22 15:44:30.366 +08:00 [INF] Executing action method WarehouseManagement.StockTasks.StockTasksController.CreateSSXStockInAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2026-06-22 15:44:48.916 +08:00 [DBG] [PreCallTask后台服务] 热翻斗备料自动下发开关未启用 - LocationCode:0，跳过自动下发
+2026-06-22 15:44:48.924 +08:00 [DBG] [GroundPreCallTask后台服务] 热翻斗地面备料自动下发开关已启用 - LocationCode:1
+2026-06-22 15:44:49.019 +08:00 [DBG] [GroundPreCallTask后台服务] 93-1-1～93-7-1 无满足「无货且未被选定」的库位，跳过

@@ -1,0 +1,764 @@
+2024-03-04 15:28:57.158 +08:00 [INF] Starting default Dispatcher
+2024-03-04 15:28:57.246 +08:00 [INF] Starting the processing server.
+2024-03-04 15:28:57.249 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleEto.Deleted
+2024-03-04 15:28:57.250 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Volo.Abp.Identity.IdentityRoleNameChangedEto
+2024-03-04 15:28:57.250 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 MyApp.StockTask.Completed
+2024-03-04 15:28:57.251 +08:00 [INF] InMemory message queue initialize the topic: cap.queue.lion.abppro.httpapi.host.0.v1 Lion.AbpPro.NotificationManagement.Notifications.DistributedEvents.CreatedNotificationDistributedEvent
+2024-03-04 15:28:57.279 +08:00 [INF] ### CAP started!
+2024-03-04 15:28:57.314 +08:00 [INF] Loaded ABP modules:
+2024-03-04 15:28:57.314 +08:00 [INF] - Lion.AbpPro.AbpProHttpApiHostModule
+2024-03-04 15:28:57.315 +08:00 [INF]   - Lion.AbpPro.AbpProHttpApiModule
+2024-03-04 15:28:57.315 +08:00 [INF]     - Lion.AbpPro.AbpProApplicationContractsModule
+2024-03-04 15:28:57.316 +08:00 [INF]       - Lion.AbpPro.AbpProDomainSharedModule
+2024-03-04 15:28:57.316 +08:00 [INF]         - Volo.Abp.AuditLogging.AbpAuditLoggingDomainSharedModule
+2024-03-04 15:28:57.317 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainSharedModule
+2024-03-04 15:28:57.317 +08:00 [INF]         - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainSharedModule
+2024-03-04 15:28:57.318 +08:00 [INF]           - Volo.Abp.Validation.AbpValidationModule
+2024-03-04 15:28:57.318 +08:00 [INF]             - Volo.Abp.Validation.AbpValidationAbstractionsModule
+2024-03-04 15:28:57.319 +08:00 [INF]             - Volo.Abp.Localization.AbpLocalizationModule
+2024-03-04 15:28:57.320 +08:00 [INF]               - Volo.Abp.VirtualFileSystem.AbpVirtualFileSystemModule
+2024-03-04 15:28:57.320 +08:00 [INF]               - Volo.Abp.Settings.AbpSettingsModule
+2024-03-04 15:28:57.321 +08:00 [INF]                 - Volo.Abp.Localization.AbpLocalizationAbstractionsModule
+2024-03-04 15:28:57.321 +08:00 [INF]                 - Volo.Abp.Security.AbpSecurityModule
+2024-03-04 15:28:57.322 +08:00 [INF]                 - Volo.Abp.MultiTenancy.AbpMultiTenancyModule
+2024-03-04 15:28:57.323 +08:00 [INF]                   - Volo.Abp.Data.AbpDataModule
+2024-03-04 15:28:57.323 +08:00 [INF]                     - Volo.Abp.ObjectExtending.AbpObjectExtendingModule
+2024-03-04 15:28:57.324 +08:00 [INF]                     - Volo.Abp.Uow.AbpUnitOfWorkModule
+2024-03-04 15:28:57.325 +08:00 [INF]                     - Volo.Abp.EventBus.Abstractions.AbpEventBusAbstractionsModule
+2024-03-04 15:28:57.326 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityDomainSharedModule
+2024-03-04 15:28:57.326 +08:00 [INF]           - Volo.Abp.Users.AbpUsersDomainSharedModule
+2024-03-04 15:28:57.327 +08:00 [INF]           - Volo.Abp.Features.AbpFeaturesModule
+2024-03-04 15:28:57.327 +08:00 [INF]             - Volo.Abp.Authorization.AbpAuthorizationAbstractionsModule
+2024-03-04 15:28:57.328 +08:00 [INF]         - Volo.Abp.IdentityServer.AbpIdentityServerDomainSharedModule
+2024-03-04 15:28:57.329 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainSharedModule
+2024-03-04 15:28:57.329 +08:00 [INF]         - Volo.Abp.SettingManagement.AbpSettingManagementDomainSharedModule
+2024-03-04 15:28:57.330 +08:00 [INF]         - Volo.Abp.TenantManagement.AbpTenantManagementDomainSharedModule
+2024-03-04 15:28:57.331 +08:00 [INF]         - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainSharedModule
+2024-03-04 15:28:57.331 +08:00 [INF]         - Lion.AbpPro.FileManagement.FileManagementDomainSharedModule
+2024-03-04 15:28:57.332 +08:00 [INF]         - Lion.AbpPro.BookManagement.BookManagementDomainSharedModule
+2024-03-04 15:28:57.333 +08:00 [INF]         - WarehouseManagement.WarehouseManagementDomainSharedModule
+2024-03-04 15:28:57.335 +08:00 [INF]       - Volo.Abp.Account.AbpAccountApplicationContractsModule
+2024-03-04 15:28:57.336 +08:00 [INF]         - Volo.Abp.Identity.AbpIdentityApplicationContractsModule
+2024-03-04 15:28:57.337 +08:00 [INF]           - Volo.Abp.Users.AbpUsersAbstractionModule
+2024-03-04 15:28:57.337 +08:00 [INF]             - Volo.Abp.EventBus.AbpEventBusModule
+2024-03-04 15:28:57.338 +08:00 [INF]               - Volo.Abp.Json.AbpJsonModule
+2024-03-04 15:28:57.338 +08:00 [INF]                 - Volo.Abp.Timing.AbpTimingModule
+2024-03-04 15:28:57.339 +08:00 [INF]               - Volo.Abp.Guids.AbpGuidsModule
+2024-03-04 15:28:57.339 +08:00 [INF]               - Volo.Abp.BackgroundWorkers.AbpBackgroundWorkersModule
+2024-03-04 15:28:57.340 +08:00 [INF]                 - Volo.Abp.Threading.AbpThreadingModule
+2024-03-04 15:28:57.341 +08:00 [INF]               - Volo.Abp.DistributedLocking.AbpDistributedLockingAbstractionsModule
+2024-03-04 15:28:57.342 +08:00 [INF]           - Volo.Abp.Authorization.AbpAuthorizationModule
+2024-03-04 15:28:57.342 +08:00 [INF]           - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationContractsModule
+2024-03-04 15:28:57.343 +08:00 [INF]             - Volo.Abp.Application.AbpDddApplicationContractsModule
+2024-03-04 15:28:57.344 +08:00 [INF]               - Volo.Abp.Auditing.AbpAuditingContractsModule
+2024-03-04 15:28:57.344 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationContractsModule
+2024-03-04 15:28:57.345 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementApplicationContractsModule
+2024-03-04 15:28:57.345 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementApplicationContractsModule
+2024-03-04 15:28:57.346 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationContractsModule
+2024-03-04 15:28:57.346 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementApplicationContractsModule
+2024-03-04 15:28:57.347 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementApplicationContractsModule
+2024-03-04 15:28:57.348 +08:00 [INF]       - WarehouseManagement.WarehouseManagementApplicationContractsModule
+2024-03-04 15:28:57.350 +08:00 [INF]     - Volo.Abp.Account.AbpAccountHttpApiModule
+2024-03-04 15:28:57.353 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityHttpApiModule
+2024-03-04 15:28:57.354 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcModule
+2024-03-04 15:28:57.355 +08:00 [INF]           - Volo.Abp.AspNetCore.AbpAspNetCoreModule
+2024-03-04 15:28:57.359 +08:00 [INF]             - Volo.Abp.Auditing.AbpAuditingModule
+2024-03-04 15:28:57.360 +08:00 [INF]             - Volo.Abp.Http.AbpHttpModule
+2024-03-04 15:28:57.361 +08:00 [INF]               - Volo.Abp.Http.AbpHttpAbstractionsModule
+2024-03-04 15:28:57.361 +08:00 [INF]               - Volo.Abp.Minify.AbpMinifyModule
+2024-03-04 15:28:57.362 +08:00 [INF]             - Volo.Abp.ExceptionHandling.AbpExceptionHandlingModule
+2024-03-04 15:28:57.363 +08:00 [INF]           - Volo.Abp.ApiVersioning.AbpApiVersioningAbstractionsModule
+2024-03-04 15:28:57.363 +08:00 [INF]           - Volo.Abp.AspNetCore.Mvc.AbpAspNetCoreMvcContractsModule
+2024-03-04 15:28:57.364 +08:00 [INF]           - Volo.Abp.UI.Navigation.AbpUiNavigationModule
+2024-03-04 15:28:57.366 +08:00 [INF]             - Volo.Abp.UI.AbpUiModule
+2024-03-04 15:28:57.367 +08:00 [INF]           - Volo.Abp.GlobalFeatures.AbpGlobalFeaturesModule
+2024-03-04 15:28:57.368 +08:00 [INF]           - Volo.Abp.Application.AbpDddApplicationModule
+2024-03-04 15:28:57.368 +08:00 [INF]             - Volo.Abp.Domain.AbpDddDomainModule
+2024-03-04 15:28:57.369 +08:00 [INF]               - Volo.Abp.ObjectMapping.AbpObjectMappingModule
+2024-03-04 15:28:57.369 +08:00 [INF]               - Volo.Abp.Specifications.AbpSpecificationsModule
+2024-03-04 15:28:57.370 +08:00 [INF]     - Volo.Abp.PermissionManagement.HttpApi.AbpPermissionManagementHttpApiModule
+2024-03-04 15:28:57.370 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementHttpApiModule
+2024-03-04 15:28:57.371 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementHttpApiModule
+2024-03-04 15:28:57.372 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementHttpApiModule
+2024-03-04 15:28:57.372 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementHttpApiModule
+2024-03-04 15:28:57.373 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementHttpApiModule
+2024-03-04 15:28:57.373 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationContractsModule
+2024-03-04 15:28:57.374 +08:00 [INF]         - Lion.AbpPro.NotificationManagement.NotificationManagementDomainSharedModule
+2024-03-04 15:28:57.374 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementHttpApiModule
+2024-03-04 15:28:57.375 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementHttpApiModule
+2024-03-04 15:28:57.375 +08:00 [INF]     - WarehouseManagement.WarehouseManagementHttpApiModule
+2024-03-04 15:28:57.376 +08:00 [INF]   - Lion.AbpPro.Shared.Hosting.Microservices.SharedHostingMicroserviceModule
+2024-03-04 15:28:57.377 +08:00 [INF]     - Volo.Abp.Swashbuckle.AbpSwashbuckleModule
+2024-03-04 15:28:57.377 +08:00 [INF]     - Volo.Abp.Autofac.AbpAutofacModule
+2024-03-04 15:28:57.378 +08:00 [INF]       - Volo.Abp.Castle.AbpCastleCoreModule
+2024-03-04 15:28:57.378 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.MultiTenancy.AbpAspNetCoreMvcUiMultiTenancyModule
+2024-03-04 15:28:57.379 +08:00 [INF]     - Volo.Abp.AspNetCore.Mvc.UI.Theme.Shared.AbpAspNetCoreMvcUiThemeSharedModule
+2024-03-04 15:28:57.379 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Bootstrap.AbpAspNetCoreMvcUiBootstrapModule
+2024-03-04 15:28:57.380 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.AbpAspNetCoreMvcUiModule
+2024-03-04 15:28:57.380 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Packages.AbpAspNetCoreMvcUiPackagesModule
+2024-03-04 15:28:57.381 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingAbstractionsModule
+2024-03-04 15:28:57.382 +08:00 [INF]       - Volo.Abp.AspNetCore.Mvc.UI.Widgets.AbpAspNetCoreMvcUiWidgetsModule
+2024-03-04 15:28:57.383 +08:00 [INF]         - Volo.Abp.AspNetCore.Mvc.UI.Bundling.AbpAspNetCoreMvcUiBundlingModule
+2024-03-04 15:28:57.384 +08:00 [INF]     - Volo.Abp.AspNetCore.MultiTenancy.AbpAspNetCoreMultiTenancyModule
+2024-03-04 15:28:57.384 +08:00 [INF]   - Lion.AbpPro.EntityFrameworkCore.AbpProEntityFrameworkCoreModule
+2024-03-04 15:28:57.385 +08:00 [INF]     - Lion.AbpPro.AbpProDomainModule
+2024-03-04 15:28:57.385 +08:00 [INF]       - Volo.Abp.AuditLogging.AbpAuditLoggingDomainModule
+2024-03-04 15:28:57.386 +08:00 [INF]       - Volo.Abp.BackgroundJobs.AbpBackgroundJobsDomainModule
+2024-03-04 15:28:57.387 +08:00 [INF]         - Volo.Abp.BackgroundJobs.AbpBackgroundJobsModule
+2024-03-04 15:28:57.387 +08:00 [INF]           - Volo.Abp.BackgroundJobs.AbpBackgroundJobsAbstractionsModule
+2024-03-04 15:28:57.388 +08:00 [INF]         - Volo.Abp.AutoMapper.AbpAutoMapperModule
+2024-03-04 15:28:57.389 +08:00 [INF]       - Volo.Abp.FeatureManagement.AbpFeatureManagementDomainModule
+2024-03-04 15:28:57.390 +08:00 [INF]         - Volo.Abp.Caching.AbpCachingModule
+2024-03-04 15:28:57.390 +08:00 [INF]           - Volo.Abp.Serialization.AbpSerializationModule
+2024-03-04 15:28:57.391 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityDomainModule
+2024-03-04 15:28:57.392 +08:00 [INF]         - Volo.Abp.Users.AbpUsersDomainModule
+2024-03-04 15:28:57.393 +08:00 [INF]       - Volo.Abp.PermissionManagement.Identity.AbpPermissionManagementDomainIdentityModule
+2024-03-04 15:28:57.393 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementDomainModule
+2024-03-04 15:28:57.394 +08:00 [INF]       - Volo.Abp.IdentityServer.AbpIdentityServerDomainModule
+2024-03-04 15:28:57.394 +08:00 [INF]       - Volo.Abp.PermissionManagement.IdentityServer.AbpPermissionManagementDomainIdentityServerModule
+2024-03-04 15:28:57.395 +08:00 [INF]       - Volo.Abp.SettingManagement.AbpSettingManagementDomainModule
+2024-03-04 15:28:57.396 +08:00 [INF]       - Volo.Abp.TenantManagement.AbpTenantManagementDomainModule
+2024-03-04 15:28:57.397 +08:00 [INF]       - Volo.Abp.Emailing.AbpEmailingModule
+2024-03-04 15:28:57.397 +08:00 [INF]         - Volo.Abp.TextTemplating.AbpTextTemplatingModule
+2024-03-04 15:28:57.398 +08:00 [INF]           - Volo.Abp.TextTemplating.Scriban.AbpTextTemplatingScribanModule
+2024-03-04 15:28:57.399 +08:00 [INF]             - Volo.Abp.TextTemplating.AbpTextTemplatingCoreModule
+2024-03-04 15:28:57.400 +08:00 [INF]       - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementDomainModule
+2024-03-04 15:28:57.400 +08:00 [INF]       - Lion.AbpPro.NotificationManagement.NotificationManagementDomainModule
+2024-03-04 15:28:57.401 +08:00 [INF]       - Lion.AbpPro.FileManagement.FileManagementDomainModule
+2024-03-04 15:28:57.402 +08:00 [INF]       - Lion.AbpPro.BookManagement.BookManagementDomainModule
+2024-03-04 15:28:57.402 +08:00 [INF]       - WarehouseManagement.WarehouseManagementDomainModule
+2024-03-04 15:28:57.403 +08:00 [INF]     - Volo.Abp.Identity.EntityFrameworkCore.AbpIdentityEntityFrameworkCoreModule
+2024-03-04 15:28:57.403 +08:00 [INF]       - Volo.Abp.Users.EntityFrameworkCore.AbpUsersEntityFrameworkCoreModule
+2024-03-04 15:28:57.404 +08:00 [INF]         - Volo.Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule
+2024-03-04 15:28:57.404 +08:00 [INF]     - Volo.Abp.IdentityServer.EntityFrameworkCore.AbpIdentityServerEntityFrameworkCoreModule
+2024-03-04 15:28:57.405 +08:00 [INF]     - Volo.Abp.PermissionManagement.EntityFrameworkCore.AbpPermissionManagementEntityFrameworkCoreModule
+2024-03-04 15:28:57.405 +08:00 [INF]     - Volo.Abp.SettingManagement.EntityFrameworkCore.AbpSettingManagementEntityFrameworkCoreModule
+2024-03-04 15:28:57.406 +08:00 [INF]     - Volo.Abp.EntityFrameworkCore.MySQL.AbpEntityFrameworkCoreMySQLModule
+2024-03-04 15:28:57.406 +08:00 [INF]     - Volo.Abp.BackgroundJobs.EntityFrameworkCore.AbpBackgroundJobsEntityFrameworkCoreModule
+2024-03-04 15:28:57.407 +08:00 [INF]     - Volo.Abp.AuditLogging.EntityFrameworkCore.AbpAuditLoggingEntityFrameworkCoreModule
+2024-03-04 15:28:57.407 +08:00 [INF]     - Volo.Abp.TenantManagement.EntityFrameworkCore.AbpTenantManagementEntityFrameworkCoreModule
+2024-03-04 15:28:57.408 +08:00 [INF]     - Volo.Abp.FeatureManagement.EntityFrameworkCore.AbpFeatureManagementEntityFrameworkCoreModule
+2024-03-04 15:28:57.408 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.EntityFrameworkCore.DataDictionaryManagementEntityFrameworkCoreModule
+2024-03-04 15:28:57.409 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.EntityFrameworkCore.NotificationManagementEntityFrameworkCoreModule
+2024-03-04 15:28:57.409 +08:00 [INF]     - Lion.AbpPro.FileManagement.EntityFrameworkCore.FileManagementEntityFrameworkCoreModule
+2024-03-04 15:28:57.410 +08:00 [INF]     - Lion.AbpPro.BookManagement.EntityFrameworkCore.BookManagementEntityFrameworkCoreModule
+2024-03-04 15:28:57.410 +08:00 [INF]     - WarehouseManagement.EntityFrameworkCore.WarehouseManagementEntityFrameworkCoreModule
+2024-03-04 15:28:57.411 +08:00 [INF]   - Volo.Abp.AspNetCore.Authentication.JwtBearer.AbpAspNetCoreAuthenticationJwtBearerModule
+2024-03-04 15:28:57.411 +08:00 [INF]   - Volo.Abp.AspNetCore.Serilog.AbpAspNetCoreSerilogModule
+2024-03-04 15:28:57.412 +08:00 [INF]   - Volo.Abp.Account.Web.AbpAccountWebModule
+2024-03-04 15:28:57.413 +08:00 [INF]     - Volo.Abp.Identity.AspNetCore.AbpIdentityAspNetCoreModule
+2024-03-04 15:28:57.413 +08:00 [INF]   - Volo.Abp.BackgroundJobs.Hangfire.AbpBackgroundJobsHangfireModule
+2024-03-04 15:28:57.414 +08:00 [INF]     - Volo.Abp.Hangfire.AbpHangfireModule
+2024-03-04 15:28:57.414 +08:00 [INF]   - Lion.AbpPro.AbpProApplicationModule
+2024-03-04 15:28:57.415 +08:00 [INF]     - Volo.Abp.Account.AbpAccountApplicationModule
+2024-03-04 15:28:57.415 +08:00 [INF]       - Volo.Abp.Identity.AbpIdentityApplicationModule
+2024-03-04 15:28:57.416 +08:00 [INF]         - Volo.Abp.PermissionManagement.AbpPermissionManagementApplicationModule
+2024-03-04 15:28:57.417 +08:00 [INF]     - Volo.Abp.TenantManagement.AbpTenantManagementApplicationModule
+2024-03-04 15:28:57.417 +08:00 [INF]     - Volo.Abp.FeatureManagement.AbpFeatureManagementApplicationModule
+2024-03-04 15:28:57.418 +08:00 [INF]     - Volo.Abp.SettingManagement.AbpSettingManagementApplicationModule
+2024-03-04 15:28:57.418 +08:00 [INF]     - Lion.AbpPro.DataDictionaryManagement.DataDictionaryManagementApplicationModule
+2024-03-04 15:28:57.419 +08:00 [INF]     - Lion.AbpPro.NotificationManagement.NotificationManagementApplicationModule
+2024-03-04 15:28:57.419 +08:00 [INF]       - Volo.Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule
+2024-03-04 15:28:57.420 +08:00 [INF]     - Lion.AbpPro.FileManagement.FileManagementApplicationModule
+2024-03-04 15:28:57.420 +08:00 [INF]       - Volo.Abp.BlobStoring.Aliyun.AbpBlobStoringAliyunModule
+2024-03-04 15:28:57.421 +08:00 [INF]         - Volo.Abp.BlobStoring.AbpBlobStoringModule
+2024-03-04 15:28:57.421 +08:00 [INF]     - Lion.AbpPro.BookManagement.BookManagementApplicationModule
+2024-03-04 15:28:57.421 +08:00 [INF]     - WarehouseManagement.WarehouseManagementApplicationModule
+2024-03-04 15:28:57.422 +08:00 [INF]   - Lion.AbpPro.CAP.AbpProAbpCapModule
+2024-03-04 15:28:57.423 +08:00 [INF]   - Volo.Abp.AspNetCore.Mvc.UI.Theme.Basic.AbpAspNetCoreMvcUiBasicThemeModule
+2024-03-04 15:28:57.423 +08:00 [INF]   - Volo.Abp.Caching.StackExchangeRedis.AbpCachingStackExchangeRedisModule
+2024-03-04 15:28:57.868 +08:00 [INF] DB tables already exist. Exit install
+2024-03-04 15:28:57.899 +08:00 [INF] Starting Hangfire Server using job storage: 'Server: localhost@daer'
+2024-03-04 15:28:57.901 +08:00 [INF] Using the following options for SQL Server job storage:
+2024-03-04 15:28:57.901 +08:00 [INF]     Queue poll interval: 00:00:15.
+2024-03-04 15:28:57.902 +08:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2024-03-04 15:28:58.258 +08:00 [INF] Server laptop-1bo4k28d:15904:fb2d6cf0 successfully announced in 320.0016 ms
+2024-03-04 15:28:58.270 +08:00 [INF] Server laptop-1bo4k28d:15904:fb2d6cf0 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2024-03-04 15:28:58.742 +08:00 [INF] Server laptop-1bo4k28d:15904:fb2d6cf0 all the dispatchers started
+2024-03-04 15:28:58.993 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: LAPTOP-1BO4K28D_b86f9ddb792e462ba8fcc25ee7321812
+2024-03-04 15:28:59.056 +08:00 [INF] Connected to Redis.
+2024-03-04 15:28:59.058 +08:00 [INF] Connecting to Redis endpoints: localhost. Using Server Name: LAPTOP-1BO4K28D_491c00518f9741c2aae3e51af1f10b56
+2024-03-04 15:28:59.077 +08:00 [INF] Connected to Redis.
+2024-03-04 15:28:59.113 +08:00 [INF] Initialized all ABP modules.
+2024-03-04 15:28:59.216 +08:00 [INF] Now listening on: http://[::]:5000
+2024-03-04 15:28:59.223 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2024-03-04 15:28:59.223 +08:00 [INF] Hosting environment: Development
+2024-03-04 15:28:59.224 +08:00 [INF] Content root path: D:\Project\daer\host\aspnet-core\services\host\Lion.AbpPro.HttpApi.Host
+2024-03-04 15:34:04.739 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/app/account/login - -
+2024-03-04 15:34:05.218 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:34:05.369 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:34:05.492 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:34:05.541 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/app/account/login - - - 204 - - 803.6850ms
+2024-03-04 15:34:05.546 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/app/account/login application/json 37
+2024-03-04 15:34:05.554 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:34:06.067 +08:00 [INF] Executing endpoint 'Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi)'
+2024-03-04 15:34:06.113 +08:00 [INF] Route matched with {action = "Login", controller = "Account", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Lion.AbpPro.Users.Dtos.LoginOutput] LoginAsync(Lion.AbpPro.Users.Dtos.LoginInput) on controller Lion.AbpPro.Controllers.Systems.AccountController (Lion.AbpPro.HttpApi).
+2024-03-04 15:34:06.863 +08:00 [INF] Executing action method Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi) - Validation state: "Valid"
+2024-03-04 15:34:07.952 +08:00 [WRN] The cookie '.AspNetCore.Identity.Application' has set 'SameSite=None' and must also set 'Secure'.
+2024-03-04 15:34:07.956 +08:00 [INF] AuthenticationScheme: Identity.Application signed in.
+2024-03-04 15:34:08.059 +08:00 [INF] Executed action method Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 1185.7912ms.
+2024-03-04 15:34:08.086 +08:00 [INF] Executing ObjectResult, writing value of type 'Lion.AbpPro.Users.Dtos.LoginOutput'.
+2024-03-04 15:34:08.105 +08:00 [INF] Executed action Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi) in 1984.0328ms
+2024-03-04 15:34:08.109 +08:00 [INF] Executed endpoint 'Lion.AbpPro.Controllers.Systems.AccountController.LoginAsync (Lion.AbpPro.HttpApi)'
+2024-03-04 15:34:08.446 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/app/account/login application/json 37 - 200 - application/json;+charset=utf-8 2899.8640ms
+2024-03-04 15:34:08.456 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/abp/application-configuration - -
+2024-03-04 15:34:08.459 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:34:08.461 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/abp/application-configuration - - - 204 - - 5.3227ms
+2024-03-04 15:34:08.464 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/abp/application-configuration - -
+2024-03-04 15:34:08.467 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:34:08.513 +08:00 [INF] Executing endpoint 'Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc)'
+2024-03-04 15:34:08.518 +08:00 [INF] Route matched with {area = "abp", action = "Get", controller = "AbpApplicationConfiguration", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.ApplicationConfigurationDto] GetAsync() on controller Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController (Volo.Abp.AspNetCore.Mvc).
+2024-03-04 15:34:08.540 +08:00 [INF] Executing action method Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc) - Validation state: "Valid"
+2024-03-04 15:34:08.548 +08:00 [WRN] The cookie 'XSRF-TOKEN' has set 'SameSite=None' and must also set 'Secure'.
+2024-03-04 15:34:08.900 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:34:08.949 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:34:09.441 +08:00 [INF] Executed action method Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 900.3695ms.
+2024-03-04 15:34:09.450 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.ApplicationConfigurationDto'.
+2024-03-04 15:34:09.480 +08:00 [INF] Executed action Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc) in 959.7762ms
+2024-03-04 15:34:09.482 +08:00 [INF] Executed endpoint 'Volo.Abp.AspNetCore.Mvc.ApplicationConfigurations.AbpApplicationConfigurationController.GetAsync (Volo.Abp.AspNetCore.Mvc)'
+2024-03-04 15:34:09.486 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:34:09.491 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:34:09.497 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:34:09.503 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:34:09.504 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/abp/application-configuration - - - 200 - application/json;+charset=utf-8 1039.7710ms
+2024-03-04 15:34:18.713 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Warehouses/page - -
+2024-03-04 15:34:18.713 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/chatHub?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJMaW9uQWJwUHJvIiwiaXNzIjoiTGlvbkFicFBybyIsInN1YiI6IjNhMGNiMTk0LTkxMGMtZmRmOS01YmQwLTBlNmU0YTc3YjZhNCIsImdpdmVuX25hbWUiOiJhZG1pbiIsIm5hbWUiOiJhZG1pbiIsImVtYWlsIjoiYWRtaW5AYWJwLmlvIiwidGVuYW50aWQiOiIiLCJyb2xlIjoiYWRtaW4iLCJuYmYiOjE3MDk1Mzc2NDgsImV4cCI6MTcwOTYyNDA0NywiaWF0IjoxNzA5NTM3NjQ4fQ.4BS_pYtPyuGVkCSK2O8iyVzDIXytIpTDBzNLL8I8Jvo - -
+2024-03-04 15:34:18.715 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:34:18.716 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Warehouses/page - - - 204 - - 2.9007ms
+2024-03-04 15:34:18.718 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Warehouses/page application/json 2
+2024-03-04 15:34:18.722 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:34:18.725 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:34:18.726 +08:00 [INF] Executing endpoint 'WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:34:18.732 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Warehouses", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Warehouses.Dto.WarehouseDto]] GetPagingListAsync(WarehouseManagement.Warehouses.Dto.PagingWarehouseListInput) on controller WarehouseManagement.Warehouses.WarehousesController (WarehouseManagement.HttpApi).
+2024-03-04 15:34:18.735 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/chatHub?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJMaW9uQWJwUHJvIiwiaXNzIjoiTGlvbkFicFBybyIsInN1YiI6IjNhMGNiMTk0LTkxMGMtZmRmOS01YmQwLTBlNmU0YTc3YjZhNCIsImdpdmVuX25hbWUiOiJhZG1pbiIsIm5hbWUiOiJhZG1pbiIsImVtYWlsIjoiYWRtaW5AYWJwLmlvIiwidGVuYW50aWQiOiIiLCJyb2xlIjoiYWRtaW4iLCJuYmYiOjE3MDk1Mzc2NDgsImV4cCI6MTcwOTYyNDA0NywiaWF0IjoxNzA5NTM3NjQ4fQ.4BS_pYtPyuGVkCSK2O8iyVzDIXytIpTDBzNLL8I8Jvo - - - 404 0 - 21.6077ms
+2024-03-04 15:34:18.917 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2024-03-04 15:34:18.920 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:34:18.921 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 4.2968ms
+2024-03-04 15:34:18.926 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 29
+2024-03-04 15:34:18.932 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:34:18.936 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:34:18.948 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2024-03-04 15:34:19.607 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:34:19.627 +08:00 [INF] Executing action method WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:34:19.739 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:34:19.740 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:34:19.778 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:34:19.780 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:34:20.465 +08:00 [INF] Executed action method WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 836.9828ms.
+2024-03-04 15:34:20.483 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Warehouses.Dto.WarehouseDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:34:20.518 +08:00 [INF] Executed action WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi) in 1785.0484ms
+2024-03-04 15:34:20.521 +08:00 [INF] Executed endpoint 'WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:34:20.568 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Warehouses/page application/json 2 - 200 - application/json;+charset=utf-8 1849.9796ms
+2024-03-04 15:34:20.577 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 967.9815ms.
+2024-03-04 15:34:20.612 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:34:20.632 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 1681.3906ms
+2024-03-04 15:34:20.633 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:34:20.671 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 29 - 200 - application/json;+charset=utf-8 1745.1190ms
+2024-03-04 15:34:31.758 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/pageEmptyBoxs - -
+2024-03-04 15:34:31.761 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:34:31.763 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/pageEmptyBoxs - - - 204 - - 4.9390ms
+2024-03-04 15:34:31.765 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/pageEmptyBoxs application/json 2
+2024-03-04 15:34:31.770 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:34:31.772 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:34:31.775 +08:00 [INF] Route matched with {action = "GetPagingEmptyBoxList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto]] GetPagingEmptyBoxListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxListInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2024-03-04 15:34:31.926 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderPC - -
+2024-03-04 15:34:31.927 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:34:31.929 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderPC - - - 204 - - 3.1087ms
+2024-03-04 15:34:31.931 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderPC application/json 29
+2024-03-04 15:34:31.934 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:34:31.941 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:34:31.948 +08:00 [INF] Route matched with {action = "GetPagingListByOrderPC", controller = "StorageBoxDetails", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto]] GetPagingListByOrderPCAsync(WarehouseManagement.StorageBoxs.Dto.PageStorageBoxDetailByOrderandGoods) on controller WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController (WarehouseManagement.HttpApi).
+2024-03-04 15:34:32.741 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:34:33.397 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 653.0627ms.
+2024-03-04 15:34:33.497 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:34:33.532 +08:00 [INF] Executed action WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi) in 1581.8668ms
+2024-03-04 15:34:33.538 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:34:33.603 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderPC application/json 29 - 200 - application/json;+charset=utf-8 1672.0532ms
+2024-03-04 15:34:34.301 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:34:34.362 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 60.0035ms.
+2024-03-04 15:34:34.366 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:34:34.371 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi) in 2594.5582ms
+2024-03-04 15:34:34.372 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:34:34.395 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/pageEmptyBoxs application/json 2 - 200 - application/json;+charset=utf-8 2630.1666ms
+2024-03-04 15:34:35.757 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2024-03-04 15:34:35.758 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:34:35.759 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 2.1089ms
+2024-03-04 15:34:35.762 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 29
+2024-03-04 15:34:35.764 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:34:35.766 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:34:35.767 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2024-03-04 15:34:35.816 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:34:35.867 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:34:35.891 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:34:35.907 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 90.0944ms.
+2024-03-04 15:34:35.910 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:34:35.911 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 140.6541ms
+2024-03-04 15:34:35.912 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:34:35.941 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 29 - 200 - application/json;+charset=utf-8 179.9009ms
+2024-03-04 15:34:37.431 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/pageEmptyBoxs - -
+2024-03-04 15:34:37.432 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:34:37.434 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/pageEmptyBoxs - - - 204 - - 2.7483ms
+2024-03-04 15:34:37.435 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/pageEmptyBoxs application/json 2
+2024-03-04 15:34:37.436 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:34:37.439 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:34:37.440 +08:00 [INF] Route matched with {action = "GetPagingEmptyBoxList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto]] GetPagingEmptyBoxListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxListInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2024-03-04 15:34:37.464 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:34:37.492 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 26.2683ms.
+2024-03-04 15:34:37.496 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:34:37.497 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi) in 54.1425ms
+2024-03-04 15:34:37.498 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:34:37.552 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/pageEmptyBoxs application/json 2 - 200 - application/json;+charset=utf-8 117.0734ms
+2024-03-04 15:34:37.565 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderPC - -
+2024-03-04 15:34:37.565 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:34:37.566 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderPC - - - 204 - - 1.5214ms
+2024-03-04 15:34:37.568 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderPC application/json 29
+2024-03-04 15:34:37.569 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:34:37.571 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:34:37.571 +08:00 [INF] Route matched with {action = "GetPagingListByOrderPC", controller = "StorageBoxDetails", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto]] GetPagingListByOrderPCAsync(WarehouseManagement.StorageBoxs.Dto.PageStorageBoxDetailByOrderandGoods) on controller WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController (WarehouseManagement.HttpApi).
+2024-03-04 15:34:37.592 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:34:37.627 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 33.9768ms.
+2024-03-04 15:34:37.635 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:34:37.637 +08:00 [INF] Executed action WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi) in 63.786ms
+2024-03-04 15:34:37.638 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:34:37.672 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderPC application/json 29 - 200 - application/json;+charset=utf-8 104.4985ms
+2024-03-04 15:34:44.902 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderPC - -
+2024-03-04 15:34:44.903 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:34:44.905 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderPC - - - 204 - - 2.9342ms
+2024-03-04 15:34:44.906 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderPC application/json 29
+2024-03-04 15:34:44.907 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:34:44.909 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:34:44.910 +08:00 [INF] Route matched with {action = "GetPagingListByOrderPC", controller = "StorageBoxDetails", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto]] GetPagingListByOrderPCAsync(WarehouseManagement.StorageBoxs.Dto.PageStorageBoxDetailByOrderandGoods) on controller WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController (WarehouseManagement.HttpApi).
+2024-03-04 15:34:44.931 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:34:44.971 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 38.0007ms.
+2024-03-04 15:34:44.979 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:34:44.983 +08:00 [INF] Executed action WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi) in 71.148ms
+2024-03-04 15:34:44.984 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:34:45.027 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderPC application/json 29 - 200 - application/json;+charset=utf-8 120.6728ms
+2024-03-04 15:35:21.074 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderPC - -
+2024-03-04 15:35:21.077 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:35:21.080 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderPC - - - 204 - - 5.5432ms
+2024-03-04 15:35:21.081 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderPC application/json 29
+2024-03-04 15:35:21.081 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:35:21.083 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:35:21.083 +08:00 [INF] Route matched with {action = "GetPagingListByOrderPC", controller = "StorageBoxDetails", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto]] GetPagingListByOrderPCAsync(WarehouseManagement.StorageBoxs.Dto.PageStorageBoxDetailByOrderandGoods) on controller WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController (WarehouseManagement.HttpApi).
+2024-03-04 15:35:21.098 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:35:21.133 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 33.0726ms.
+2024-03-04 15:35:21.141 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:35:21.143 +08:00 [INF] Executed action WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi) in 58.2969ms
+2024-03-04 15:35:21.144 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:35:21.184 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderPC application/json 29 - 200 - application/json;+charset=utf-8 103.6734ms
+2024-03-04 15:35:26.092 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderPC - -
+2024-03-04 15:35:26.094 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:35:26.096 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderPC - - - 204 - - 3.4385ms
+2024-03-04 15:35:26.097 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderPC application/json 29
+2024-03-04 15:35:26.099 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:35:26.101 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:35:26.102 +08:00 [INF] Route matched with {action = "GetPagingListByOrderPC", controller = "StorageBoxDetails", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto]] GetPagingListByOrderPCAsync(WarehouseManagement.StorageBoxs.Dto.PageStorageBoxDetailByOrderandGoods) on controller WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController (WarehouseManagement.HttpApi).
+2024-03-04 15:35:26.119 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:35:26.147 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 25.4399ms.
+2024-03-04 15:35:26.158 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:35:26.163 +08:00 [INF] Executed action WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi) in 60.0162ms
+2024-03-04 15:35:26.165 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:35:26.201 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderPC application/json 29 - 200 - application/json;+charset=utf-8 103.2441ms
+2024-03-04 15:35:37.724 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderPC - -
+2024-03-04 15:35:37.725 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:35:37.728 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderPC - - - 204 - - 4.0099ms
+2024-03-04 15:35:37.729 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderPC application/json 29
+2024-03-04 15:35:37.730 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:35:37.732 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:35:37.733 +08:00 [INF] Route matched with {action = "GetPagingListByOrderPC", controller = "StorageBoxDetails", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto]] GetPagingListByOrderPCAsync(WarehouseManagement.StorageBoxs.Dto.PageStorageBoxDetailByOrderandGoods) on controller WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController (WarehouseManagement.HttpApi).
+2024-03-04 15:35:37.751 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:35:37.785 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 31.8266ms.
+2024-03-04 15:35:37.793 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:35:37.795 +08:00 [INF] Executed action WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi) in 60.8444ms
+2024-03-04 15:35:37.797 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:35:37.836 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderPC application/json 29 - 200 - application/json;+charset=utf-8 106.6697ms
+2024-03-04 15:35:51.456 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/chatHub?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJMaW9uQWJwUHJvIiwiaXNzIjoiTGlvbkFicFBybyIsInN1YiI6IjNhMGNiMTk0LTkxMGMtZmRmOS01YmQwLTBlNmU0YTc3YjZhNCIsImdpdmVuX25hbWUiOiJhZG1pbiIsIm5hbWUiOiJhZG1pbiIsImVtYWlsIjoiYWRtaW5AYWJwLmlvIiwidGVuYW50aWQiOiIiLCJyb2xlIjoiYWRtaW4iLCJuYmYiOjE3MDk1Mzc2NDgsImV4cCI6MTcwOTYyNDA0NywiaWF0IjoxNzA5NTM3NjQ4fQ.4BS_pYtPyuGVkCSK2O8iyVzDIXytIpTDBzNLL8I8Jvo - -
+2024-03-04 15:35:51.456 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/pageEmptyBoxs - -
+2024-03-04 15:35:51.456 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Warehouses/page - -
+2024-03-04 15:35:51.459 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:35:51.460 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:35:51.461 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:35:51.462 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/pageEmptyBoxs - - - 204 - - 5.8164ms
+2024-03-04 15:35:51.462 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Warehouses/page - - - 204 - - 6.4657ms
+2024-03-04 15:35:51.463 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/chatHub?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJMaW9uQWJwUHJvIiwiaXNzIjoiTGlvbkFicFBybyIsInN1YiI6IjNhMGNiMTk0LTkxMGMtZmRmOS01YmQwLTBlNmU0YTc3YjZhNCIsImdpdmVuX25hbWUiOiJhZG1pbiIsIm5hbWUiOiJhZG1pbiIsImVtYWlsIjoiYWRtaW5AYWJwLmlvIiwidGVuYW50aWQiOiIiLCJyb2xlIjoiYWRtaW4iLCJuYmYiOjE3MDk1Mzc2NDgsImV4cCI6MTcwOTYyNDA0NywiaWF0IjoxNzA5NTM3NjQ4fQ.4BS_pYtPyuGVkCSK2O8iyVzDIXytIpTDBzNLL8I8Jvo - - - 404 0 - 6.6929ms
+2024-03-04 15:35:51.464 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/pageEmptyBoxs application/json 2
+2024-03-04 15:35:51.464 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Warehouses/page application/json 2
+2024-03-04 15:35:51.466 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:35:51.466 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:35:51.468 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:35:51.468 +08:00 [INF] Executing endpoint 'WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:35:51.470 +08:00 [INF] Route matched with {action = "GetPagingEmptyBoxList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto]] GetPagingEmptyBoxListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxListInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2024-03-04 15:35:51.470 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Warehouses", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Warehouses.Dto.WarehouseDto]] GetPagingListAsync(WarehouseManagement.Warehouses.Dto.PagingWarehouseListInput) on controller WarehouseManagement.Warehouses.WarehousesController (WarehouseManagement.HttpApi).
+2024-03-04 15:35:51.491 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:35:51.493 +08:00 [INF] Executing action method WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:35:51.537 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 44.2868ms.
+2024-03-04 15:35:51.557 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:35:51.562 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:35:51.563 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi) in 91.5096ms
+2024-03-04 15:35:51.566 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:35:51.600 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/pageEmptyBoxs application/json 2 - 200 - application/json;+charset=utf-8 136.0773ms
+2024-03-04 15:35:51.603 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:35:51.621 +08:00 [INF] Executed action method WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 124.6666ms.
+2024-03-04 15:35:51.623 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Warehouses.Dto.WarehouseDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:35:51.624 +08:00 [INF] Executed action WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi) in 151.3882ms
+2024-03-04 15:35:51.625 +08:00 [INF] Executed endpoint 'WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:35:51.640 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderPC - -
+2024-03-04 15:35:51.642 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:35:51.647 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderPC - - - 204 - - 7.3311ms
+2024-03-04 15:35:51.649 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderPC application/json 29
+2024-03-04 15:35:51.651 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:35:51.656 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:35:51.657 +08:00 [INF] Route matched with {action = "GetPagingListByOrderPC", controller = "StorageBoxDetails", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto]] GetPagingListByOrderPCAsync(WarehouseManagement.StorageBoxs.Dto.PageStorageBoxDetailByOrderandGoods) on controller WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController (WarehouseManagement.HttpApi).
+2024-03-04 15:35:51.658 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Warehouses/page application/json 2 - 200 - application/json;+charset=utf-8 193.1288ms
+2024-03-04 15:35:51.683 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:35:51.716 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 32.0732ms.
+2024-03-04 15:35:51.724 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:35:51.725 +08:00 [INF] Executed action WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi) in 66.5916ms
+2024-03-04 15:35:51.726 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:35:51.763 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderPC application/json 29 - 200 - application/json;+charset=utf-8 114.6157ms
+2024-03-04 15:36:00.466 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Users/page - -
+2024-03-04 15:36:00.468 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:00.470 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Users/page - - - 204 - - 4.1577ms
+2024-03-04 15:36:00.471 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Users/page application/json 29
+2024-03-04 15:36:00.474 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:00.477 +08:00 [INF] Executing endpoint 'Lion.AbpPro.Controllers.Systems.UserContoller.ListAsync (Lion.AbpPro.HttpApi)'
+2024-03-04 15:36:00.481 +08:00 [INF] Route matched with {action = "List", controller = "UserContoller", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[Volo.Abp.Identity.IdentityUserDto]] ListAsync(Lion.AbpPro.Users.Dtos.PagingUserListInput) on controller Lion.AbpPro.Controllers.Systems.UserContoller (Lion.AbpPro.HttpApi).
+2024-03-04 15:36:00.600 +08:00 [INF] Executing action method Lion.AbpPro.Controllers.Systems.UserContoller.ListAsync (Lion.AbpPro.HttpApi) - Validation state: "Valid"
+2024-03-04 15:36:00.672 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:36:00.694 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:36:01.181 +08:00 [INF] Executed action method Lion.AbpPro.Controllers.Systems.UserContoller.ListAsync (Lion.AbpPro.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 579.3532ms.
+2024-03-04 15:36:01.186 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[Volo.Abp.Identity.IdentityUserDto, Volo.Abp.Identity.Application.Contracts, Version=5.1.3.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:36:01.195 +08:00 [INF] Executed action Lion.AbpPro.Controllers.Systems.UserContoller.ListAsync (Lion.AbpPro.HttpApi) in 712.8533ms
+2024-03-04 15:36:01.197 +08:00 [INF] Executed endpoint 'Lion.AbpPro.Controllers.Systems.UserContoller.ListAsync (Lion.AbpPro.HttpApi)'
+2024-03-04 15:36:01.221 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Users/page application/json 29 - 200 - application/json;+charset=utf-8 749.3690ms
+2024-03-04 15:36:03.409 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Roles/page - -
+2024-03-04 15:36:03.411 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:03.413 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Roles/page - - - 204 - - 3.9400ms
+2024-03-04 15:36:03.415 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Roles/page application/json 29
+2024-03-04 15:36:03.417 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:03.420 +08:00 [INF] Executing endpoint 'Lion.AbpPro.Controllers.Systems.RoleController.ListAsync (Lion.AbpPro.HttpApi)'
+2024-03-04 15:36:03.425 +08:00 [INF] Route matched with {action = "List", controller = "Role", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[Volo.Abp.Identity.IdentityRoleDto]] ListAsync(Lion.AbpPro.Roles.Dtos.PagingRoleListInput) on controller Lion.AbpPro.Controllers.Systems.RoleController (Lion.AbpPro.HttpApi).
+2024-03-04 15:36:03.512 +08:00 [INF] Executing action method Lion.AbpPro.Controllers.Systems.RoleController.ListAsync (Lion.AbpPro.HttpApi) - Validation state: "Valid"
+2024-03-04 15:36:03.552 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:36:03.571 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:36:03.615 +08:00 [INF] Executed action method Lion.AbpPro.Controllers.Systems.RoleController.ListAsync (Lion.AbpPro.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 101.0848ms.
+2024-03-04 15:36:03.619 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[Volo.Abp.Identity.IdentityRoleDto, Volo.Abp.Identity.Application.Contracts, Version=5.1.3.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:36:03.623 +08:00 [INF] Executed action Lion.AbpPro.Controllers.Systems.RoleController.ListAsync (Lion.AbpPro.HttpApi) in 196.6813ms
+2024-03-04 15:36:03.626 +08:00 [INF] Executed endpoint 'Lion.AbpPro.Controllers.Systems.RoleController.ListAsync (Lion.AbpPro.HttpApi)'
+2024-03-04 15:36:03.657 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Roles/page application/json 29 - 200 - application/json;+charset=utf-8 242.4118ms
+2024-03-04 15:36:04.864 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/AuditLogs/page - -
+2024-03-04 15:36:04.866 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:04.867 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/AuditLogs/page - - - 204 - - 3.8549ms
+2024-03-04 15:36:04.869 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/AuditLogs/page application/json 29
+2024-03-04 15:36:04.871 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:04.874 +08:00 [INF] Executing endpoint 'Lion.AbpPro.Controllers.Systems.AuditLogController.GetListAsync (Lion.AbpPro.HttpApi)'
+2024-03-04 15:36:04.879 +08:00 [INF] Route matched with {action = "GetList", controller = "AuditLog", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[Lion.AbpPro.AuditLogs.GetAuditLogPageListOutput]] GetListAsync(Lion.AbpPro.AuditLogs.PagingAuditLogListInput) on controller Lion.AbpPro.Controllers.Systems.AuditLogController (Lion.AbpPro.HttpApi).
+2024-03-04 15:36:04.934 +08:00 [INF] Executing action method Lion.AbpPro.Controllers.Systems.AuditLogController.GetListAsync (Lion.AbpPro.HttpApi) - Validation state: "Valid"
+2024-03-04 15:36:04.979 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:36:05.004 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:36:05.214 +08:00 [INF] Executed action method Lion.AbpPro.Controllers.Systems.AuditLogController.GetListAsync (Lion.AbpPro.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 279.6266ms.
+2024-03-04 15:36:05.219 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[Lion.AbpPro.AuditLogs.GetAuditLogPageListOutput, Lion.AbpPro.Application.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:36:05.227 +08:00 [INF] Executed action Lion.AbpPro.Controllers.Systems.AuditLogController.GetListAsync (Lion.AbpPro.HttpApi) in 344.5228ms
+2024-03-04 15:36:05.228 +08:00 [INF] Executed endpoint 'Lion.AbpPro.Controllers.Systems.AuditLogController.GetListAsync (Lion.AbpPro.HttpApi)'
+2024-03-04 15:36:05.255 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/AuditLogs/page application/json 29 - 200 - application/json;+charset=utf-8 385.8645ms
+2024-03-04 15:36:07.451 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderPC - -
+2024-03-04 15:36:07.453 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:07.455 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderPC - - - 204 - - 3.8953ms
+2024-03-04 15:36:07.457 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderPC application/json 29
+2024-03-04 15:36:07.458 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:07.460 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:36:07.461 +08:00 [INF] Route matched with {action = "GetPagingListByOrderPC", controller = "StorageBoxDetails", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto]] GetPagingListByOrderPCAsync(WarehouseManagement.StorageBoxs.Dto.PageStorageBoxDetailByOrderandGoods) on controller WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController (WarehouseManagement.HttpApi).
+2024-03-04 15:36:07.475 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:36:07.511 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 35.4291ms.
+2024-03-04 15:36:07.519 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:36:07.521 +08:00 [INF] Executed action WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi) in 58.1678ms
+2024-03-04 15:36:07.522 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:36:07.561 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderPC application/json 29 - 200 - application/json;+charset=utf-8 104.3805ms
+2024-03-04 15:36:13.053 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderdetailPC - -
+2024-03-04 15:36:13.054 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:13.056 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderdetailPC - - - 204 - - 2.3671ms
+2024-03-04 15:36:13.057 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderdetailPC application/json 29
+2024-03-04 15:36:13.058 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:13.060 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListBydetailOrderPCAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:36:13.062 +08:00 [INF] Route matched with {action = "GetPagingListBydetailOrderPC", controller = "StorageBoxDetails", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto]] GetPagingListBydetailOrderPCAsync(WarehouseManagement.StorageBoxs.Dto.PageStorageBoxDetailByOrderandGoods) on controller WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController (WarehouseManagement.HttpApi).
+2024-03-04 15:36:13.093 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListBydetailOrderPCAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:36:13.165 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListBydetailOrderPCAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 70.8182ms.
+2024-03-04 15:36:13.174 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:36:13.175 +08:00 [INF] Executed action WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListBydetailOrderPCAsync (WarehouseManagement.HttpApi) in 111.5075ms
+2024-03-04 15:36:13.176 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListBydetailOrderPCAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:36:13.207 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderdetailPC application/json 29 - 200 - application/json;+charset=utf-8 150.4904ms
+2024-03-04 15:36:22.979 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - -
+2024-03-04 15:36:22.982 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:22.983 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Cells/page - - - 204 - - 3.7586ms
+2024-03-04 15:36:22.986 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64
+2024-03-04 15:36:22.989 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:22.991 +08:00 [INF] Executing endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:36:22.995 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Cells", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Cells.Dto.CellDto]] GetPagingListAsync(WarehouseManagement.Cells.Dto.PagingCellListInput) on controller WarehouseManagement.Cells.CellsController (WarehouseManagement.HttpApi).
+2024-03-04 15:36:23.071 +08:00 [INF] Executing action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:36:23.112 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:36:23.136 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:36:23.185 +08:00 [INF] Executed action method WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 110.8443ms.
+2024-03-04 15:36:23.189 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Cells.Dto.CellDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:36:23.194 +08:00 [INF] Executed action WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 198.719ms
+2024-03-04 15:36:23.196 +08:00 [INF] Executed endpoint 'WarehouseManagement.Cells.CellsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:36:23.225 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Cells/page application/json 64 - 200 - application/json;+charset=utf-8 238.8713ms
+2024-03-04 15:36:25.042 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/page - -
+2024-03-04 15:36:25.043 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:25.044 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/page - - - 204 - - 2.2153ms
+2024-03-04 15:36:25.046 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 41
+2024-03-04 15:36:25.047 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:25.050 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:36:25.054 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto]] GetPagingListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxListInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2024-03-04 15:36:25.079 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:36:25.133 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 51.1473ms.
+2024-03-04 15:36:25.150 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:36:25.152 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi) in 95.7677ms
+2024-03-04 15:36:25.154 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:36:25.202 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/page application/json 41 - 200 - application/json;+charset=utf-8 156.3632ms
+2024-03-04 15:36:26.943 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/TaskHiss/page - -
+2024-03-04 15:36:26.945 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:26.947 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/TaskHiss/page - - - 204 - - 3.9400ms
+2024-03-04 15:36:26.951 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/TaskHiss/page application/json 137
+2024-03-04 15:36:26.953 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:26.956 +08:00 [INF] Executing endpoint 'WarehouseManagement.TaskHiss.TaskHissController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:36:26.960 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "TaskHiss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.TaskHiss.Dto.TaskHisDto]] GetPagingListAsync(WarehouseManagement.TaskHiss.Dto.PagingTaskHisListInput) on controller WarehouseManagement.TaskHiss.TaskHissController (WarehouseManagement.HttpApi).
+2024-03-04 15:36:27.366 +08:00 [INF] Executing action method WarehouseManagement.TaskHiss.TaskHissController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:36:27.419 +08:00 [INF] Executed action method WarehouseManagement.TaskHiss.TaskHissController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 50.5158ms.
+2024-03-04 15:36:27.422 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.TaskHiss.Dto.TaskHisDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:36:27.428 +08:00 [INF] Executed action WarehouseManagement.TaskHiss.TaskHissController.GetPagingListAsync (WarehouseManagement.HttpApi) in 466.1034ms
+2024-03-04 15:36:27.429 +08:00 [INF] Executed endpoint 'WarehouseManagement.TaskHiss.TaskHissController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:36:27.461 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/TaskHiss/page application/json 137 - 200 - application/json;+charset=utf-8 510.4340ms
+2024-03-04 15:36:29.189 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/page - -
+2024-03-04 15:36:29.193 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:29.194 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/page - - - 204 - - 4.8110ms
+2024-03-04 15:36:29.197 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114
+2024-03-04 15:36:29.201 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:29.202 +08:00 [INF] Executing endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:36:29.207 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StockTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StockTasks.Dto.StockTaskDto]] GetPagingListAsync(WarehouseManagement.StockTasks.Dto.PagingStockTaskListInput) on controller WarehouseManagement.StockTasks.StockTasksController (WarehouseManagement.HttpApi).
+2024-03-04 15:36:29.398 +08:00 [INF] Executing action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:36:29.488 +08:00 [INF] Executed action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 87.6669ms.
+2024-03-04 15:36:29.493 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StockTasks.Dto.StockTaskDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:36:29.496 +08:00 [INF] Executed action WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) in 288.0136ms
+2024-03-04 15:36:29.497 +08:00 [INF] Executed endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:36:29.527 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114 - 200 - application/json;+charset=utf-8 330.0739ms
+2024-03-04 15:36:31.344 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/AgvTasks/page - -
+2024-03-04 15:36:31.346 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:31.347 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/AgvTasks/page - - - 204 - - 3.4214ms
+2024-03-04 15:36:31.349 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/AgvTasks/page application/json 115
+2024-03-04 15:36:31.353 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:31.356 +08:00 [INF] Executing endpoint 'WarehouseManagement.AgvTasks.AgvTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:36:31.361 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "AgvTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.AgvTasks.Dto.AgvTaskDto]] GetPagingListAsync(WarehouseManagement.AgvTasks.Dto.PagingAgvTaskListInput) on controller WarehouseManagement.AgvTasks.AgvTasksController (WarehouseManagement.HttpApi).
+2024-03-04 15:36:31.504 +08:00 [INF] Executing action method WarehouseManagement.AgvTasks.AgvTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:36:31.557 +08:00 [INF] Executed action method WarehouseManagement.AgvTasks.AgvTasksController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 51.4416ms.
+2024-03-04 15:36:31.559 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.AgvTasks.Dto.AgvTaskDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:36:31.565 +08:00 [INF] Executed action WarehouseManagement.AgvTasks.AgvTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) in 202.4867ms
+2024-03-04 15:36:31.567 +08:00 [INF] Executed endpoint 'WarehouseManagement.AgvTasks.AgvTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:36:31.591 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/AgvTasks/page application/json 115 - 200 - application/json;+charset=utf-8 242.3978ms
+2024-03-04 15:36:35.062 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2024-03-04 15:36:35.063 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:35.064 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 2.6271ms
+2024-03-04 15:36:35.066 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 29
+2024-03-04 15:36:35.068 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:35.070 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:36:35.071 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2024-03-04 15:36:35.089 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:36:35.142 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:36:35.170 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:36:35.189 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 96.9188ms.
+2024-03-04 15:36:35.192 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:36:35.193 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 121.1259ms
+2024-03-04 15:36:35.194 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:36:35.232 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 29 - 200 - application/json;+charset=utf-8 166.6550ms
+2024-03-04 15:36:35.797 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/pageEmptyBoxs - -
+2024-03-04 15:36:35.799 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:35.801 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/pageEmptyBoxs - - - 204 - - 3.0845ms
+2024-03-04 15:36:35.802 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/pageEmptyBoxs application/json 2
+2024-03-04 15:36:35.803 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:35.805 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:36:35.806 +08:00 [INF] Route matched with {action = "GetPagingEmptyBoxList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto]] GetPagingEmptyBoxListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxListInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2024-03-04 15:36:35.832 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:36:35.858 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 24.0721ms.
+2024-03-04 15:36:35.862 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:36:35.863 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi) in 53.2393ms
+2024-03-04 15:36:35.865 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingEmptyBoxListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:36:35.954 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/pageEmptyBoxs application/json 2 - 200 - application/json;+charset=utf-8 152.4974ms
+2024-03-04 15:36:35.973 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderPC - -
+2024-03-04 15:36:35.974 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:35.974 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderPC - - - 204 - - 1.4563ms
+2024-03-04 15:36:35.975 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderPC application/json 29
+2024-03-04 15:36:35.976 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:36:35.980 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:36:35.981 +08:00 [INF] Route matched with {action = "GetPagingListByOrderPC", controller = "StorageBoxDetails", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto]] GetPagingListByOrderPCAsync(WarehouseManagement.StorageBoxs.Dto.PageStorageBoxDetailByOrderandGoods) on controller WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController (WarehouseManagement.HttpApi).
+2024-03-04 15:36:36.003 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:36:36.031 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 27.1897ms.
+2024-03-04 15:36:36.038 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:36:36.039 +08:00 [INF] Executed action WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi) in 57.2902ms
+2024-03-04 15:36:36.041 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListByOrderPCAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:36:36.077 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderPC application/json 29 - 200 - application/json;+charset=utf-8 101.7052ms
+2024-03-04 15:55:48.846 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/page - -
+2024-03-04 15:55:48.848 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:55:48.849 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StockTasks/page - - - 204 - - 3.1262ms
+2024-03-04 15:55:48.851 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114
+2024-03-04 15:55:48.852 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:55:48.855 +08:00 [INF] Executing endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:55:48.856 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "StockTasks", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StockTasks.Dto.StockTaskDto]] GetPagingListAsync(WarehouseManagement.StockTasks.Dto.PagingStockTaskListInput) on controller WarehouseManagement.StockTasks.StockTasksController (WarehouseManagement.HttpApi).
+2024-03-04 15:55:48.892 +08:00 [INF] Executing action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:55:48.917 +08:00 [INF] Executed action method WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 22.6284ms.
+2024-03-04 15:55:48.919 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StockTasks.Dto.StockTaskDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:55:48.920 +08:00 [INF] Executed action WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi) in 62.8695ms
+2024-03-04 15:55:48.922 +08:00 [INF] Executed endpoint 'WarehouseManagement.StockTasks.StockTasksController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:55:48.952 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StockTasks/page application/json 114 - 200 - application/json;+charset=utf-8 101.3785ms
+2024-03-04 15:55:54.662 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/pageDetail - -
+2024-03-04 15:55:54.664 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:55:54.666 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxs/pageDetail - - - 204 - - 3.7971ms
+2024-03-04 15:55:54.667 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxs/pageDetail application/json 46
+2024-03-04 15:55:54.668 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:55:54.671 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingDetailListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:55:54.674 +08:00 [INF] Route matched with {action = "GetPagingDetailList", controller = "StorageBoxs", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto]] GetPagingDetailListAsync(WarehouseManagement.StorageBoxs.Dto.PagingStorageBoxDetailInput) on controller WarehouseManagement.StorageBoxs.StorageBoxsController (WarehouseManagement.HttpApi).
+2024-03-04 15:55:54.701 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingDetailListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:55:54.763 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingDetailListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 60.119ms.
+2024-03-04 15:55:54.766 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:55:54.769 +08:00 [INF] Executed action WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingDetailListAsync (WarehouseManagement.HttpApi) in 93.8711ms
+2024-03-04 15:55:54.771 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxs.StorageBoxsController.GetPagingDetailListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:55:54.800 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxs/pageDetail application/json 46 - 200 - application/json;+charset=utf-8 132.3737ms
+2024-03-04 15:55:59.293 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - -
+2024-03-04 15:55:59.294 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:55:59.298 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Goodss/page - - - 204 - - 4.3425ms
+2024-03-04 15:55:59.299 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 29
+2024-03-04 15:55:59.299 +08:00 [INF] CORS policy execution successful.
+2024-03-04 15:55:59.301 +08:00 [INF] Executing endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:55:59.303 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Goodss", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Goodss.Dto.GoodsDto]] GetPagingListAsync(WarehouseManagement.Goodss.Dto.PagingGoodsListInput) on controller WarehouseManagement.Goodss.GoodssController (WarehouseManagement.HttpApi).
+2024-03-04 15:55:59.322 +08:00 [INF] Executing action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 15:55:59.365 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:55:59.410 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 15:55:59.425 +08:00 [INF] Executed action method WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 100.7449ms.
+2024-03-04 15:55:59.428 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Goodss.Dto.GoodsDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 15:55:59.429 +08:00 [INF] Executed action WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi) in 123.737ms
+2024-03-04 15:55:59.430 +08:00 [INF] Executed endpoint 'WarehouseManagement.Goodss.GoodssController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 15:55:59.458 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Goodss/page application/json 29 - 200 - application/json;+charset=utf-8 159.7779ms
+2024-03-04 16:34:20.643 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/chatHub?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJMaW9uQWJwUHJvIiwiaXNzIjoiTGlvbkFicFBybyIsInN1YiI6IjNhMGNiMTk0LTkxMGMtZmRmOS01YmQwLTBlNmU0YTc3YjZhNCIsImdpdmVuX25hbWUiOiJhZG1pbiIsIm5hbWUiOiJhZG1pbiIsImVtYWlsIjoiYWRtaW5AYWJwLmlvIiwidGVuYW50aWQiOiIiLCJyb2xlIjoiYWRtaW4iLCJuYmYiOjE3MDk1Mzc2NDgsImV4cCI6MTcwOTYyNDA0NywiaWF0IjoxNzA5NTM3NjQ4fQ.4BS_pYtPyuGVkCSK2O8iyVzDIXytIpTDBzNLL8I8Jvo - -
+2024-03-04 16:34:20.649 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/Warehouses/page - -
+2024-03-04 16:34:20.650 +08:00 [INF] CORS policy execution successful.
+2024-03-04 16:34:20.653 +08:00 [INF] CORS policy execution successful.
+2024-03-04 16:34:20.655 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/chatHub?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJMaW9uQWJwUHJvIiwiaXNzIjoiTGlvbkFicFBybyIsInN1YiI6IjNhMGNiMTk0LTkxMGMtZmRmOS01YmQwLTBlNmU0YTc3YjZhNCIsImdpdmVuX25hbWUiOiJhZG1pbiIsIm5hbWUiOiJhZG1pbiIsImVtYWlsIjoiYWRtaW5AYWJwLmlvIiwidGVuYW50aWQiOiIiLCJyb2xlIjoiYWRtaW4iLCJuYmYiOjE3MDk1Mzc2NDgsImV4cCI6MTcwOTYyNDA0NywiaWF0IjoxNzA5NTM3NjQ4fQ.4BS_pYtPyuGVkCSK2O8iyVzDIXytIpTDBzNLL8I8Jvo - - - 404 0 - 11.9630ms
+2024-03-04 16:34:20.661 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/Warehouses/page - - - 204 - - 11.3393ms
+2024-03-04 16:34:20.662 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/Warehouses/page application/json 2
+2024-03-04 16:34:20.663 +08:00 [INF] CORS policy execution successful.
+2024-03-04 16:34:20.666 +08:00 [INF] Executing endpoint 'WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 16:34:20.668 +08:00 [INF] Route matched with {action = "GetPagingList", controller = "Warehouses", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.Warehouses.Dto.WarehouseDto]] GetPagingListAsync(WarehouseManagement.Warehouses.Dto.PagingWarehouseListInput) on controller WarehouseManagement.Warehouses.WarehousesController (WarehouseManagement.HttpApi).
+2024-03-04 16:34:20.696 +08:00 [INF] Executing action method WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 16:34:20.745 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 16:34:20.828 +08:00 [WRN] ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+StackExchange.Redis.RedisServerException: ERR Error running script (call to f_3915ee22fda531a1d5661f2523d0443fd35ff0a4): @user_script:2: @user_script: 2: Wrong number of args calling Redis command From Lua script 
+   at Volo.Abp.Caching.StackExchangeRedis.AbpRedisCache.SetManyAsync(IEnumerable`1 items, DistributedCacheEntryOptions options, CancellationToken token)
+   at Volo.Abp.Caching.DistributedCache`2.<>c__DisplayClass54_0.<<SetManyAsync>g__SetRealCache|0>d.MoveNext()
+2024-03-04 16:34:20.857 +08:00 [INF] Executed action method WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 160.0094ms.
+2024-03-04 16:34:20.860 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.Warehouses.Dto.WarehouseDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 16:34:20.861 +08:00 [INF] Executed action WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi) in 191.6559ms
+2024-03-04 16:34:20.863 +08:00 [INF] Executed endpoint 'WarehouseManagement.Warehouses.WarehousesController.GetPagingListAsync (WarehouseManagement.HttpApi)'
+2024-03-04 16:34:20.916 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/Warehouses/page application/json 2 - 200 - application/json;+charset=utf-8 253.5894ms
+2024-03-04 16:34:21.321 +08:00 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderdetailPC - -
+2024-03-04 16:34:21.322 +08:00 [INF] CORS policy execution successful.
+2024-03-04 16:34:21.323 +08:00 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/StorageBoxDetails/pageByOrderdetailPC - - - 204 - - 1.8695ms
+2024-03-04 16:34:21.325 +08:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderdetailPC application/json 29
+2024-03-04 16:34:21.325 +08:00 [INF] CORS policy execution successful.
+2024-03-04 16:34:21.327 +08:00 [INF] Executing endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListBydetailOrderPCAsync (WarehouseManagement.HttpApi)'
+2024-03-04 16:34:21.328 +08:00 [INF] Route matched with {action = "GetPagingListBydetailOrderPC", controller = "StorageBoxDetails", area = "", page = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Volo.Abp.Application.Dtos.PagedResultDto`1[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto]] GetPagingListBydetailOrderPCAsync(WarehouseManagement.StorageBoxs.Dto.PageStorageBoxDetailByOrderandGoods) on controller WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController (WarehouseManagement.HttpApi).
+2024-03-04 16:34:21.347 +08:00 [INF] Executing action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListBydetailOrderPCAsync (WarehouseManagement.HttpApi) - Validation state: "Valid"
+2024-03-04 16:34:21.383 +08:00 [INF] Executed action method WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListBydetailOrderPCAsync (WarehouseManagement.HttpApi), returned result Microsoft.AspNetCore.Mvc.ObjectResult in 35.1819ms.
+2024-03-04 16:34:21.394 +08:00 [INF] Executing ObjectResult, writing value of type 'Volo.Abp.Application.Dtos.PagedResultDto`1[[WarehouseManagement.StorageBoxs.Dto.StorageBoxDetailDto, WarehouseManagement.Application.Contracts, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2024-03-04 16:34:21.395 +08:00 [INF] Executed action WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListBydetailOrderPCAsync (WarehouseManagement.HttpApi) in 65.4222ms
+2024-03-04 16:34:21.396 +08:00 [INF] Executed endpoint 'WarehouseManagement.StorageBoxDetails.StorageBoxDetailsController.GetPagingListBydetailOrderPCAsync (WarehouseManagement.HttpApi)'
+2024-03-04 16:34:21.426 +08:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/StorageBoxDetails/pageByOrderdetailPC application/json 29 - 200 - application/json;+charset=utf-8 100.8857ms
