@@ -1,0 +1,2 @@
+﻿Add-Migration init -c PlcServer.Devices.DeviceServices.DeviceServiceByMySql.Repositories.PlcDbContext -o DeviceServices/DeviceServiceByMySql/Migrations
+update-database init

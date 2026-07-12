@@ -1,0 +1,242 @@
+{
+  "Log配置说明1": "LoggerClass表示日志的实现类，可填值为：Log4NetLogger或MySqlLogger，分别表示通过Log4Net和MySQL记录日志",
+  "Log配置说明2": "若选择Log4NetLogger，则需从log4net.config文件中进行进一步的配置，若选择MySqlLogger，则数据库连接为LogDbConnString",
+  "LogDbConnString": "Server=localhost;user id=root;password=123456;database=base_plclog_db;charset=utf8;port=3306;allow user variables=true",
+  "LoggerClass": "Log4NetLogger",
+
+  "RedisConnString": "127.0.0.1:6379",
+  "RedisDBNumForPlcCache": 1,
+  "RedisDBNumForSimPlc": 2,
+
+  "PLC配置说明：": "PlcSettingSource表示配置信息来源，可填值为：File或MySQL，分别表示来自文件（即当前文件），以及MySQL数据库（PlcSvrDbConnString配置的连接）",
+  "PlcSettingSource": "File",
+  "PlcSvrDbConnString": "Server=localhost;user id=root;password=123456;database=base_plcsvr_db;charset=utf8;port=3306;allow user variables=true",
+  "PlcSettings": [
+    {
+      "PlcId": 1,
+      "PlcName": "Plc1",
+      //"DriverAssemblyName": "PlcServer.Driver.Simulation",
+      //"DriverClassName": "SimulationPlc",
+      "DriverAssemblyName": "PlcServer.Driver.Siemens",
+      "DriverClassName": "SiemensPlc",
+      "ConnectParameter": "S71200;192.168.200.10;0;0"
+    },
+
+    {
+      "PlcId": 2,
+      "PlcName": "Plc2",
+      "DriverAssemblyName": "PlcServer.Driver.Simulation",
+      "DriverClassName": "SimulationPlc",
+      //"DriverAssemblyName": "PlcServer.Driver.Siemens",
+      //"DriverClassName": "SiemensPlc",
+      "ConnectParameter": "S71200;192.168.11.42;0;0"
+    }
+  ],
+  "PlcNodeSettings": [
+
+
+    //----------------------------------------达尔双层输送线  下层
+
+    {
+      "NodeId": 1,
+      "NodeName": "XQPosition", //下前到位信号
+      "NodeAddr": "DB50.DBB0",
+      "NodeType": "U8",
+      "NodeAccess": "ReadWrite",
+      "IsPublish": 1,
+      "PlcName": "Plc1",
+      "Remark": ""
+    },
+    {
+      "NodeId": 2,
+      "NodeName": "XQScanOver", //下前扫码完成
+      "NodeAddr": "DB50.DBB3",
+      "NodeType": "U8",
+      "NodeAccess": "ReadWrite",
+      "IsPublish": 1,
+      "PlcName": "Plc1",
+      "Remark": ""
+    },
+    {
+      "NodeId": 3,
+      "NodeName": "XHPosition", //下后到位信号
+      "NodeAddr": "DB50.DBB1",
+      "NodeType": "U8",
+      "NodeAccess": "ReadWrite",
+      "IsPublish": 1,
+      "PlcName": "Plc1",
+      "Remark": ""
+    },
+    {
+      "NodeId": 4,
+      "NodeName": "XHScanOver", //下后扫码完成
+      "NodeAddr": "DB50.DBB4",
+      "NodeType": "U8",
+      "NodeAccess": "ReadWrite",
+      "IsPublish": 1,
+      "PlcName": "Plc1",
+      "Remark": ""
+    },
+
+    //----------------------------------------达尔双层输送线  上层
+
+    {
+      "NodeId": 5,
+      "NodeName": "SPosition", //上前到位信号
+      "NodeAddr": "DB50.DBB2",
+      "NodeType": "U8",
+      "NodeAccess": "ReadWrite",
+      "IsPublish": 1,
+      "PlcName": "Plc1",
+      "Remark": ""
+    },
+    {
+      "NodeId": 6,
+      "NodeName": "SScanOver", //上扫码完成
+      "NodeAddr": "DB50.DBB5",
+      "NodeType": "U8",
+      "NodeAccess": "ReadWrite",
+      "IsPublish": 1,
+      "PlcName": "Plc1",
+      "Remark": ""
+    },
+    {
+      "NodeId": 7,
+      "NodeName": "SSXAllow", //允许放料 ，输送线上层补 空箱 位置
+      "NodeAddr": "DB50.DBB13",
+      "NodeType": "U8",
+      "NodeAccess": "ReadWrite",
+      "IsPublish": 1,
+      "PlcName": "Plc1",
+      "Remark": ""
+    },
+
+    //----------------------------------------滑道   (满料框，自加1，0无效)
+    {
+      "NodeId": 8,
+      "NodeName": "HdOnePosition", //滑道1料框到位
+      "NodeAddr": "DB50.DBB36",
+      "NodeType": "U8",
+      "NodeAccess": "ReadWrite",
+      "IsPublish": 1,
+      "PlcName": "Plc1",
+      "Remark": ""
+    },
+    {
+      "NodeId": 9,
+      "NodeName": "HdTwoPosition", //滑道2料框到位
+      "NodeAddr": "DB50.DBB37",
+      "NodeType": "U8",
+      "NodeAccess": "ReadWrite",
+      "IsPublish": 1,
+      "PlcName": "Plc1",
+      "Remark": ""
+    },
+
+    //----------------------------------------(空料框，1表示这地方有料)
+    {
+      "NodeId": 10,
+      "NodeName": "HdThreeHave", //滑道3有料框
+      "NodeAddr": "DB50.DBX12.2",
+      "NodeType": "Bit",
+      "NodeAccess": "ReadWrite",
+      "IsPublish": 1,
+      "PlcName": "Plc1",
+      "Remark": ""
+    },
+    {
+      "NodeId": 11,
+      "NodeName": "HdFourHave", //滑道4有料框
+      "NodeAddr": "DB50.DBX12.3",
+      "NodeType": "Bit",
+      "NodeAccess": "ReadWrite",
+      "IsPublish": 1,
+      "PlcName": "Plc1",
+      "Remark": ""
+    },
+
+
+    {
+      "NodeId": 14,
+      "NodeName": "HdOneHave", //滑道1有料框
+      "NodeAddr": "DB50.DBB38",
+      "NodeType": "U8",
+      "NodeAccess": "ReadWrite",
+      "IsPublish": 1,
+      "PlcName": "Plc1",
+      "Remark": ""
+    },
+    {
+      "NodeId": 15,
+      "NodeName": "HdTwoHave", //滑道2有料框
+      "NodeAddr": "DB50.DBB39",
+      "NodeType": "U8",
+      "NodeAccess": "ReadWrite",
+      "IsPublish": 1,
+      "PlcName": "Plc1",
+      "Remark": ""
+    },
+
+
+    //----------------------------------------缓存滚筒线的线
+
+    {
+      "NodeId": 12,
+      "NodeName": "HcState", //缓存输送线状态   0  1  2  ； 2 为俩位置都空，0为全有箱
+      "NodeAddr": "DB3.DBB0",
+      "NodeType": "U8",
+      "NodeAccess": "ReadWrite",
+      "IsPublish": 1,
+      "PlcName": "Plc2",
+      "Remark": ""
+    },
+    {
+      "NodeId": 13,
+      "NodeName": "HcPosition", //缓存线到位 +1
+      "NodeAddr": "DB3.DBB1",
+      "NodeType": "U8",
+      "NodeAccess": "ReadWrite",
+      "IsPublish": 1,
+      "PlcName": "Plc2",
+      "Remark": ""
+    }
+
+
+
+  ],
+
+  "Job配置说明1": "若需要PlcServer执行后台工作，则在BackGroundJobs中指定相应的Job名，若不需要执行，则不要填任何Job名",
+  "Job配置说明2": "目前可用的Job名包括：AgvJob",
+  "BackGroundJobs": [
+    {
+      "//BGJobName": "AgvJob"
+    },
+    {
+      "//BGJobName": "WcsLmJob"
+    },
+    {
+      "//BGJobName": "WcsDoor1Job"
+    },
+    {
+      "//BGJobName": "WcsDoor2Job"
+    },
+    {
+      "//BGJobName": "WcsDoor3Job"
+    },
+    {
+      "//BGJobName": "WcsDoor4Job"
+    },
+    {
+      "//BGJobName": "WcsDoor5Job"
+    }
+  ],
+
+  "AgvJobConfigs": [
+    {
+      "Trigger": "Plc1.Node1",
+      "StartPoint": 0,
+      "EndPoint": "Plc1.Node2"
+    }
+  ]
+
+}
