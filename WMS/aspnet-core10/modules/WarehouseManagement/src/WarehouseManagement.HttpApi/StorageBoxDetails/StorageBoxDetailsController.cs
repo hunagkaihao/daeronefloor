@@ -127,5 +127,12 @@ namespace WarehouseManagement.StorageBoxDetails
         {
             return await _storageBoxAppService.GetUncompletedGroundPreCallTasksAsync(input);
         }
+
+        [HttpPost("deletePreCallTaskGround")]
+        [SwaggerOperation(summary: "删除地面缓存位预叫料任务及其对应库位数据（precalltaskground）", Tags = new[] { "StorageBoxDetails" })]
+        public async Task DeletePreCallTaskGroundAsync([FromBody] int id)
+        {
+            await _storageBoxAppService.DeletePreCallTaskGroundAsync(id);
+        }
     }
 }

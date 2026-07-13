@@ -805,5 +805,13 @@ namespace WarehouseManagement.StorageBoxs
 
             return new PagedResultDto<PreCallTaskDto>(totalCount, taskDtos);
         }
+
+        /// <summary>
+        /// 删除地面缓存位预叫料任务及其对应库位数据
+        /// </summary>
+        public async Task DeletePreCallTaskGroundAsync(int id)
+        {
+            await _preCallTaskGroundManager.DeleteAsync(id);
+        }
     }
 }

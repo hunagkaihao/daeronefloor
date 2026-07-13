@@ -53,5 +53,16 @@ namespace WarehouseManagement.PreCallTasks
             task.SetAsCompleted();
             return await _preCallTaskGroundRepository.UpdateAsync(task);
         }
+
+        public async Task DeleteAsync(int id)
+        {
+            var task = await _preCallTaskGroundRepository.GetAsync(id);
+            if (task == null)
+            {
+                throw new UserFriendlyException("地面预叫料任务不存在");
+            }
+
+            await _preCallTaskGroundRepository.DeleteAsync(task);
+        }
     }
 }

@@ -65,5 +65,10 @@ namespace WarehouseManagement.StorageBoxs
         /// 分页获取未完成的地面缓存位预叫料任务列表（precalltaskground，逻辑同 GetUncompletedPreCallTasksAsync）
         /// </summary>
         Task<PagedResultDto<PreCallTaskDto>> GetUncompletedGroundPreCallTasksAsync(PagingUncompletedPreCallTaskInput input);
+
+        /// <summary>
+        /// 删除地面缓存位预叫料任务及其对应库位数据
+        /// </summary>
+        Task DeletePreCallTaskGroundAsync(int id);
     }
 }
