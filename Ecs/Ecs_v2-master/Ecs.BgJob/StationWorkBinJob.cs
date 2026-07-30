@@ -414,6 +414,12 @@ namespace Ecs.BgJob
                         continue;
                     }
 
+                    if (_stationService.IsNotifierValChanged($"ForceScan_{StationCode}") == true)
+                    {
+                        StationInfo = $"强制扫码已触发，跳过到位检测";
+                        _logger.Info($"{StepName[Step]}: {StationInfo}", GetType().FullName);
+                        break;
+                    }
 
 
                     if (_plcService.IsPlcTagValueChange(plcName, "XQPosition"))

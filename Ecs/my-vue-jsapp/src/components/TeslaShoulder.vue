@@ -219,6 +219,9 @@
               </el-card>
             </el-col>
           </el-row>
+          <div class="monitor-footer">
+              <el-button type="warning" @click="forceScan" :loading="forceScanLoading">强制扫码</el-button>
+          </div>
         </div>
       </el-tab-pane>
 
@@ -339,6 +342,7 @@ export default {
       outBoxSubmitting: false,
       pendingBoxRecords: [],
       pendingBoxLoading: false,
+      forceScanLoading: false,
 
     }
   },
@@ -811,6 +815,34 @@ export default {
       }
     },
 
+    forceScan() {
+      this.$confirm('强制扫码将跳过到位检测，确认执行？', '确认操作', {
+        confirmButtonText: '确定',
+        cancelButtonText: '取消',
+        type: 'warning'
+      }).then(() => {
+        this.forceScanLoading = true;
+        const stationCode = 'StationWorkBinJob';
+        fetch('http://192.168.20.93:327/Ecs/Station/forceScan?stationCode=' + stationCode, {
+          method: 'POST'
+        })
+        .then(response => response.json())
+        .then(data => {
+          this.forceScanLoading = false;
+          if (data.success) {
+            this.$message({ message: '强制扫码已触发', type: 'success' });
+          } else {
+            this.$message({ message: '触发失败：' + data.message, type: 'error' });
+          }
+        })
+        .catch(error => {
+          this.forceScanLoading = false;
+          console.error('forceScan error:', error);
+          this.$message({ message: '请求失败', type: 'error' });
+        });
+      }).catch(() => {});
+    },
+
     async fetchTaskListexcute() {
       try {
         const response = await fetch('http://192.168.20.93:327/ecs/daerssx/getAllBoxRecordsByTaskIdAsync', {
@@ -1105,6 +1137,14 @@ export default {
 .asn-pagination {
   margin-top: 16px;
   justify-content: flex-end;
+}
+
+.monitor-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #e4e7ed;
 }
 
 @media (max-width: 768px) {

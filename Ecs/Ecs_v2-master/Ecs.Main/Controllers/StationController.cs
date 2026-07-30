@@ -40,5 +40,22 @@ namespace Ecs.Main.Controllers
                 return new ResultDto() { success = false, message = $"触发失败: {ex.Message}" };
             }
         }
+
+        /// <summary>
+        /// 强制扫码，跳过PLC到位检测直接进入扫码步骤
+        /// </summary>
+        [HttpPost("forceScan")]
+        public ResultDto ForceScan(string stationCode)
+        {
+            try
+            {
+                _stationService.NotifyStation($"ForceScan_{stationCode}");
+                return new ResultDto() { success = true, message = "强制扫码通知触发成功" };
+            }
+            catch (Exception ex)
+            {
+                return new ResultDto() { success = false, message = $"触发失败: {ex.Message}" };
+            }
+        }
     }
 }
