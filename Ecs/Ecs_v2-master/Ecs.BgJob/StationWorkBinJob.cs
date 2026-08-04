@@ -449,7 +449,6 @@ namespace Ecs.BgJob
         {
             await Task.Run(async () =>
             {
-
                 while (true)
                 {
                     if (StepCancelToken.IsCancellationRequested)
@@ -467,12 +466,10 @@ namespace Ecs.BgJob
                         continue;
                     }
 
-
                     StationInfo = $"等待下层线头扫码完成完成和称重数据获取完成";
                     _logger.Info($"{StepName[Step]}: {StationInfo}", GetType().FullName);
                     string zscanRslt = string.Empty;
                     string yscanRslt = string.Empty;
-
 
                     //第一步开始 左右扫码
                     int leftCount = 0; //下层线头左扫码次数
@@ -482,12 +479,8 @@ namespace Ecs.BgJob
                     double weight = 0;
                     bool abnormalWeight = false;
 
-
-
-
                     while (true)
                     {
-
                         if (abnormalWeight)
                         {
                             break;
@@ -524,7 +517,6 @@ namespace Ecs.BgJob
                                 leftScanSuc = true;
                             }
                         }
-
 
                         if (!rightScanSuc)
                         {
@@ -575,7 +567,6 @@ namespace Ecs.BgJob
                         await Task.Delay(1000).ConfigureAwait(false);
                         continue;
                     }
-
 
                     var material = await GetGoodsByCodeAsync(mcode.Substring(0, 9));
                     string[] materialgysph = mcode.Split(',');
@@ -670,8 +661,6 @@ namespace Ecs.BgJob
                     }
 
                     break;
-
-
                 }
             });
         }

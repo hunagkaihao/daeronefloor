@@ -11,6 +11,7 @@ export interface StockLocationDto {
 }
 
 const ECS_API_ROOT_DEFAULT = 'http://192.168.20.93:327';
+// 192.168.20.93:327
 
 /** ECS 根地址，与 .env 中 VITE_GLOB_ECS_API_URL 一致 */
 export function getEcsApiRoot(): string {
@@ -55,6 +56,17 @@ export function ecsCommandMessage(res: Recordable | null | undefined): string {
   return m != null ? String(m) : '';
 }
 
+/** 确认有货：将库位 LocationStatus 置为 Have（POST） */
+export async function confirmStockLocationHave(locationCode: string): Promise<EcsCommandResult> {
+  return defHttp.post<EcsCommandResult>(
+    {
+      url: `${getEcsApiRoot()}/Ecs/StockLocation/confirm`,
+      data: { locationCode },
+    },
+    ecsHttpOptions
+  );
+}
+
 /** 按点位编码复位（POST） */
 export async function resetStockLocationByCode(locationCode: string): Promise<EcsCommandResult> {
   return defHttp.post<EcsCommandResult>(
@@ -96,6 +108,18 @@ export interface LocationTaskDto {
 export async function fetchIncompleteLocationTasks(): Promise<LocationTaskDto[]> {
   return defHttp.get<LocationTaskDto[]>(
     { url: `${getEcsApiRoot()}/Ecs/LocationTask/incomplete` },
+    ecsHttpOptions
+  );
+}
+
+/** 滑道 RCS 创建搬运任务（POST，body: { locationCode, destination? }）。
+ *  后端只写库为「待下发」，由后台任务按 FIFO 择机下发 RCS；destination 为空时后端默认用 SSXXCode。 */
+export async function createSlideTask(locationCode: string, destination?: string): Promise<EcsCommandResult> {
+  return defHttp.post<EcsCommandResult>(
+    {
+      url: `${getEcsApiRoot()}/Ecs/Rcs/CreateTask`,
+      data: destination ? { locationCode, destination } : { locationCode },
+    },
     ecsHttpOptions
   );
 }

@@ -1,3 +1,4 @@
+using Ecs.Domain.DaerSsx.Models;
 using Ecs.Main.Dto;
 using Ecs.Main.Services;
 using Ecs.EfCore.Repositories;
@@ -97,6 +98,78 @@ namespace Ecs.Main.Controllers
             }
 
             return result;
+        }
+
+        /// <summary>
+        /// 创建滑道/巷道搬运任务（只写库为「待下发」，不立即调用 RCS）。
+        /// 校验规则：
+        ///  1) 库位存在且 RunStatus=enable；
+        ///  2) LocationStatus 必须为 Have（已确认有货）；
+        ///  3) 巷道内层库位要求其所有外侧库位 LocationStatus=NoHave（顺序校验，只看货位状态）；
+        ///  4) 同一库位不允许存在「待下发/执行中」的在途任务。
+        /// 目标点位默认取配置 SSXXCode（双层线下层入口），也可由请求指定 Destination。
+        /// 实际下发由后台任务 SlideTaskDispatchJob 按创建时间 FIFO 完成。
+        /// </summary>
+        [HttpPost("CreateTask")]
+        public async Task<ResultDto> CreateSlideTaskAsync([FromBody] CreateSlideTaskRequestDto request)
+        {
+            if (request == null || string.IsNullOrWhiteSpace(request.LocationCode))
+            {
+                return new ResultDto { success = false, message = "LocationCode 不能为空" };
+            }
+
+            var code = request.LocationCode.Trim();
+            var location = await _dbContext.StockLocations
+                .FirstOrDefaultAsync(l => l.LocationCode == code);
+            if (location == null)
+            {
+                return new ResultDto { success = false, message = $"未找到库位: {code}" };
+            }
+            if (location.RunStatus != "enable")
+            {
+                return new ResultDto { success = false, message = $"库位 {code} 未启用，无法创建任务" };
+            }
+            if (location.LocationStatus != "Have")
+            {
+                return new ResultDto { success = false, message = $"库位 {code} 尚未确认有货，请先点击「确认有货」" };
+            }
+
+            var outerCodes = SlideLaneConfig.GetOuterCodes(code);
+            if (outerCodes.Count > 0)
+            {
+                var blocked = await _dbContext.StockLocations
+                    .Where(l => outerCodes.Contains(l.LocationCode) && l.LocationStatus == "Have")
+                    .Select(l => l.LocationCode)
+                    .ToListAsync();
+                if (blocked.Count > 0)
+                {
+                    return new ResultDto { success = false, message = $"外层库位 {string.Join("、", blocked)} 仍有货，无法创建巷道内任务" };
+                }
+            }
+
+            bool exists = await _dbContext.LocationTasks
+                .AnyAsync(t => t.PointA == code && (t.TaskStatus == "待下发" || t.TaskStatus == "执行中"));
+            if (exists)
+            {
+                return new ResultDto { success = false, message = $"库位 {code} 已有在途任务，请勿重复创建" };
+            }
+
+            string destination = string.IsNullOrWhiteSpace(request.Destination)
+                ? Shared.Config.Settings.ConfigData.SSXXCode
+                : request.Destination.Trim();
+
+            var task = new LocationTask
+            {
+                TaskCode = Guid.NewGuid().ToString("N"),
+                PointA = code,
+                PointD = destination,
+                TaskStatus = "待下发",
+                CreatedAt = DateTime.UtcNow
+            };
+            _dbContext.LocationTasks.Add(task);
+            await _dbContext.SaveChangesAsync();
+
+            return new ResultDto { success = true, message = $"任务已创建（{task.TaskCode}），等待后台下发 RCS" };
         }
 
         /// <summary>

@@ -252,7 +252,6 @@ namespace Ecs.BgJob
                         Step_ResetStep();
                     }
 
-
                     if (Step == EnumStep.WaitGotoBranchDone)
                     {
                         await Step_WaitGotoBranchDone().ConfigureAwait(false);
@@ -299,8 +298,6 @@ namespace Ecs.BgJob
         {
             await Task.Run(async () =>
             {
-
-
                 while (true)
                 {
                     if (StepCancelToken.IsCancellationRequested)
@@ -318,13 +315,8 @@ namespace Ecs.BgJob
                         continue;
                     }*/
 
-
-
                     if (_plcService.IsPlcTagValueChange(plcName, "HdOnePosition"))
                     {
-
-
-
                         var plcva = await _plcService.ReadPlcTagAsync(plcName, "HdOnePosition").ConfigureAwait(false);
 
                         StationInfo = $"收到Plc的到达入库位的信号";
@@ -446,8 +438,6 @@ namespace Ecs.BgJob
                         aCodeEnabled = await dbContext.StockLocations
                             .AnyAsync(l => l.LocationCode == aCode && l.RunStatus == "enable");
                     }
-
-                   
 
                     // 如果A点不是enable状态，等待并跳过本次循环
                     if (!aCodeEnabled)

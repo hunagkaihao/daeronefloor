@@ -61,8 +61,10 @@
     fetchStockLocationList,
     fetchIncompleteLocationTasks,
     cancelEcsRcsTask,
+    createSlideTask,
     ecsCommandSucceeded,
     ecsCommandMessage,
+    confirmStockLocationHave,
     resetStockLocationByCode,
     resetAllStockLocations,
     formatStockLocationStatus,
@@ -126,6 +128,58 @@
         }
       }
 
+      function handleConfirmHave(record: StockLocationDto) {
+        const code = record?.locationCode as string;
+        if (!code) {
+          message.error('缺少点位编码');
+          return;
+        }
+        createConfirm({
+          iconType: 'warning',
+          title: t('common.tip'),
+          content: `确定要标记点位「${code}」为有货吗？`,
+          onOk: async () => {
+            try {
+              const res = await confirmStockLocationHave(code);
+              if (ecsCommandSucceeded(res)) {
+                message.success(ecsCommandMessage(res) || '已确认有货');
+                await reload();
+              } else {
+                message.error(ecsCommandMessage(res) || '确认失败');
+              }
+            } catch (e: any) {
+              message.error(e?.message || e?.toString?.() || '确认请求失败');
+            }
+          },
+        });
+      }
+
+      function handleCreateTask(record: StockLocationDto) {
+        const code = record?.locationCode as string;
+        if (!code) {
+          message.error('缺少点位编码');
+          return;
+        }
+        createConfirm({
+          iconType: 'warning',
+          title: t('common.tip'),
+          content: `确定为点位「${code}」创建搬运任务吗？`,
+          onOk: async () => {
+            try {
+              const res = await createSlideTask(code);
+              if (ecsCommandSucceeded(res)) {
+                message.success(ecsCommandMessage(res) || '任务创建成功');
+                await reload();
+              } else {
+                message.error(ecsCommandMessage(res) || '任务创建失败');
+              }
+            } catch (e: any) {
+              message.error(e?.message || e?.toString?.() || '任务创建请求失败');
+            }
+          },
+        });
+      }
+
       function handleResetRow(record: StockLocationDto) {
         const code = record?.locationCode as string;
         if (!code) {
@@ -158,7 +212,7 @@
         const wRemark = narrow ? 88 : 160;
         const wLoc = narrow ? 80 : 110;
         const wRun = narrow ? 80 : 110;
-        const wAction = narrow ? 72 : 100;
+        const wAction = 180;
         return [
           {
             title: remarkTitle,
@@ -166,8 +220,17 @@
             key: 'remark',
             ellipsis: true,
             width: wRemark,
-            customRender: ({ text, record }: { text: string; record: StockLocationDto }) =>
-              text || record.locationCode || '—',
+            customRender: ({ text }: { text: string}) =>
+              text || '|———|',
+          },
+          {
+            title: '滑道点位',
+            dataIndex: 'locationCode',
+            key: 'locationCode',
+            ellipsis: true,
+            width: wLoc,
+            customRender: ({ text }: { text: string }) =>
+              text || '—',
           },
           {
             title: '货位状态',
@@ -198,16 +261,24 @@
             key: 'action',
             width: wAction,
             fixed: 'right' as const,
-            customRender: ({ record }: { record: StockLocationDto }) =>
-              h(
-                Button,
-                {
-                  type: 'primary',
-                  size: 'small',
-                  onClick: () => handleResetRow(record),
-                },
-                { default: () => '复位' }
-              ),
+            customRender: ({ record }: { record: StockLocationDto }) => {
+              const isLane = Number(record?.id) > 6;
+              const actionButtons = [
+                h(Button, { type: 'primary', size: 'small', onClick: () => handleResetRow(record) },
+                  { default: () => '复位' }),
+              ];
+              if (isLane) {
+                // 确认有货
+                actionButtons.push(h(Button, { type: 'primary', size: 'small',
+                    onClick: () => handleConfirmHave(record) }, { default: () => '确认有货' }));
+                // 创建任务（沿用之前的决定：不再受 narrow 限制）
+                actionButtons.push(h(Button, { type: 'primary', size: 'small',
+                    disabled: record?.locationStatus !== 'Have',
+                    onClick: () => handleCreateTask(record) }, { default: () => '创建任务' }));
+              }
+
+              return h('div', { style: { display: 'flex', gap: '6px' } }, actionButtons);
+            },
           },
         ];
       });

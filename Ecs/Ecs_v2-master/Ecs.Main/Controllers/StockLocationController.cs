@@ -29,7 +29,7 @@ namespace Ecs.Main.Controllers
         {
             var list = await _dbContext.StockLocations
                 .AsNoTracking()
-                .OrderBy(l => l.LocationCode)
+                .OrderBy(l => l.Id) // 原是按点位码排序 l => l.LocationCode，现改为根据 Id 排序、、
                 .ToListAsync();
             return list;
         }
@@ -73,6 +73,33 @@ namespace Ecs.Main.Controllers
             }
 
             return new ResultDto { success = true, message = "复位成功" };
+        }
+
+        /// <summary>
+        /// 确认有货：按 LocationCode 将 LocationStatus 置为 Have（不改 RunStatus）。
+        /// </summary>
+        [HttpPost("confirm")]
+        public async Task<ResultDto> ConfirmLocationAsync([FromBody] ResetStockLocationDto request)
+        {
+            if (string.IsNullOrWhiteSpace(request.LocationCode))
+            {
+                return new ResultDto { success = false, message = "LocationCode 不能为空" };
+            }
+
+            var code = request.LocationCode.Trim();
+            var location = await _dbContext.StockLocations
+                .FirstOrDefaultAsync(l => l.LocationCode == code);
+
+            if (location == null)
+            {
+                return new ResultDto { success = false, message = $"未找到库位: {code}" };
+            }
+
+            location.LocationStatus = "Have";
+            location.UpdatedAt = DateTime.UtcNow;
+            await _dbContext.SaveChangesAsync();
+
+            return new ResultDto { success = true, message = "已确认有货" };
         }
 
         /// <summary>

@@ -264,7 +264,6 @@ namespace Ecs.BgJob
                         Step_ResetStep();
                     }
 
-
                     if (Step == EnumStep.WaitGotoBranchDone)
                     {
                         await Step_WaitGotoBranchDone().ConfigureAwait(false);
@@ -422,9 +421,6 @@ namespace Ecs.BgJob
                             hd4codeNoTask = await dbContext.StockLocations
                                 .AnyAsync(l => l.LocationCode == Settings.ConfigData.HdFourCode && l.RunStatus == "enable");
                         }
-
-
-
 
                         //hdThreeHave 1 表示有货
                         if (hdThreeHave != null && hdThreeHave.Value != "1" && hd3codeNoTask == true)
