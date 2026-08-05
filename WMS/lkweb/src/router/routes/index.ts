@@ -334,6 +334,17 @@ export const hotFlipperEmptyReturnConveyorRoute: AppRouteRecordRaw = {
   },
 };
 
+/** 移动端：滑道3/4 AGV任务下发 */
+export const mobileSlideTask34Route: AppRouteRecordRaw = {
+  path: '/mobileSlideTask34',
+  name: 'MobileSlideTask34',
+  component: () => import('/@/views/mobile/business/MobileSlideTask34.vue'),
+  meta: {
+    title: t('滑道3/4任务下发'),
+    ignoreAuth: true,
+  },
+};
+
 /** 移动端：滑道任务（内容与 PC 滑道点位管理一致） */
 export const mobileSlideTaskRoute: AppRouteRecordRaw = {
   path: '/mobileSlideTask',
@@ -371,6 +382,7 @@ export const basicRoutes = [
   preCallTaskListGround,
   hotFlipperEmptyReturnConveyorRoute,
   mobileSlideTaskRoute,
+  mobileSlideTask34Route,
   outCellPC,
   EmptyinCell,
   EmptyinCellPC,

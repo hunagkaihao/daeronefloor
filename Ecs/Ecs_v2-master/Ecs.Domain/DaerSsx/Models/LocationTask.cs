@@ -27,7 +27,7 @@ namespace Ecs.Domain.DaerSsx.Models
         public string? PointD { get; set; }
         
         /// <summary>
-        /// 任务状态：执行中，已完成
+        /// 任务状态：执行中，已完成， 已取消
         /// </summary>
         public string TaskStatus { get; set; } = "执行中";
         

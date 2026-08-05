@@ -124,6 +124,17 @@ export async function createSlideTask(locationCode: string, destination?: string
   );
 }
 
+/** 一键下发：为整条巷道（lane=3/4）按外→内批量创建搬运任务（POST，body: { lane }） */
+export async function createLaneBatchTasks(lane: string): Promise<EcsCommandResult> {
+  return defHttp.post<EcsCommandResult>(
+    {
+      url: `${getEcsApiRoot()}/Ecs/Rcs/CreateBatchTasks`,
+      data: { lane },
+    },
+    ecsHttpOptions
+  );
+}
+
 /** 滑道 RCS 任务取消（POST，body: { taskCode }） */
 export async function cancelEcsRcsTask(taskCode: string): Promise<EcsCommandResult> {
   return defHttp.post<EcsCommandResult>(
@@ -148,9 +159,11 @@ export function formatStockLocationStatus(text: string) {
 /** 运行状态展示 */
 export function formatStockRunStatus(text: string) {
   const map: Record<string, string> = {
-    enable: '可用',
+    enable: '空闲',
+    select: '搬运',
     disable: '禁用',
-    Enable: '可用',
+    Enable: '空闲',
+    Select: '搬运',
     Disable: '禁用',
   };
   return map[text] ?? text;

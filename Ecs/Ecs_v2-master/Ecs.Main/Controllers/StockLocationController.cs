@@ -59,6 +59,24 @@ namespace Ecs.Main.Controllers
             location.LocationStatus = "NoHave";
             location.RunStatus = "enable";
             location.UpdatedAt = DateTime.UtcNow;
+
+            // 复位时删除该点位的「待下发」任务，避免后台再次下发
+            var pendingTasks = await _dbContext.LocationTasks
+                .Where(t => t.PointA == code && t.TaskStatus == "待下发")
+                .ToListAsync();
+            if (pendingTasks.Count > 0)
+            {
+                // 原硬删除 AGV 任务
+                //_dbContext.LocationTasks.RemoveRange(pendingTasks);
+
+                // 软删除 AGV 任务
+                foreach (var t in pendingTasks)
+                {
+                    t.TaskStatus = "已取消";
+                    t.UpdatedAt = DateTime.UtcNow;
+                }
+            }
+
             await _dbContext.SaveChangesAsync();
 
             string reqCode = Guid.NewGuid().ToString("N");
@@ -121,6 +139,23 @@ namespace Ecs.Main.Controllers
                 .SetProperty(l => l.LocationStatus, "NoHave")
                 .SetProperty(l => l.RunStatus, "enable")
                 .SetProperty(l => l.UpdatedAt, now));
+
+            // 全部复位时一并清除所有「待下发」任务，避免后台再次下发
+            var pendingTasks = await _dbContext.LocationTasks
+                .Where(t => t.TaskStatus == "待下发")
+                .ToListAsync();
+            if (pendingTasks.Count > 0)
+            {
+                // 原硬删除 AGV 任务
+                //_dbContext.LocationTasks.RemoveRange(pendingTasks);
+                foreach (var t in pendingTasks)
+                {
+                    t.TaskStatus = " 已取消";
+                    t.UpdatedAt = DateTime.UtcNow;
+                    t.UpdatedAt = DateTime.UtcNow;
+                }
+                await _dbContext.SaveChangesAsync();
+            }
 
             var rcsFailDetails = new List<string>();
             foreach (var code in codes)

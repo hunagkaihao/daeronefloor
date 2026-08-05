@@ -35,6 +35,24 @@
           <div class="stock-location-section__title">滑道任务管理</div>
      
         </div>
+        <a-space>
+          <a-button
+            preIcon="ant-design:thunderbolt-outlined"
+            type="primary"
+            :loading="batchLane3Loading"
+            @click="handleBatchCreate('3')"
+          >
+            滑道3一键下发任务
+          </a-button>
+          <a-button
+            preIcon="ant-design:thunderbolt-outlined"
+            type="primary"
+            :loading="batchLane4Loading"
+            @click="handleBatchCreate('4')"
+          >
+            滑道4一键下发任务
+          </a-button>
+        </a-space>
       </div>
       <a-table
         size="small"
@@ -51,7 +69,7 @@
 </template>
 
 <script lang="ts">
-  import { defineComponent, h, onMounted, ref, computed } from 'vue';
+  import { defineComponent, h, onMounted, onUnmounted, ref, computed } from 'vue';
   import { useI18n } from '/@/hooks/web/useI18n';
   import { useMessage } from '/@/hooks/web/useMessage';
   import { message, Button } from 'ant-design-vue';
@@ -62,6 +80,7 @@
     fetchIncompleteLocationTasks,
     cancelEcsRcsTask,
     createSlideTask,
+    createLaneBatchTasks,
     ecsCommandSucceeded,
     ecsCommandMessage,
     confirmStockLocationHave,
@@ -74,11 +93,11 @@
   const COLOR_OK = '#52c41a';
   const COLOR_BAD = '#ff4d4f';
 
-  /** 允许状态：接口值为 Enable/enable 或展示文案为「可用」时为绿色 */
+  /** 允许状态：接口值为 Enable/enable 或展示文案为「空闲」时为绿色 */
   function allowStatusTextColor(runStatus: string | undefined) {
     const s = String(runStatus ?? '');
     if (s === 'Enable' || s.toLowerCase() === 'enable') return COLOR_OK;
-    if (formatStockRunStatus(s) === '可用') return COLOR_OK;
+    if (formatStockRunStatus(s) === '空闲') return COLOR_OK;
     return COLOR_BAD;
   }
 
@@ -107,6 +126,8 @@
       const loading = ref(false);
       const tasksLoading = ref(false);
       const resetAllLoading = ref(false);
+      const batchLane3Loading = ref(false);
+      const batchLane4Loading = ref(false);
 
       async function reload() {
         loading.value = true;
@@ -125,6 +146,22 @@
         } finally {
           loading.value = false;
           tasksLoading.value = false;
+        }
+      }
+
+      let pollTimer: number | null = null;
+
+      /** 静默轮询：任务状态由后台任务异步推进（待下发→执行中→完成），定时刷新以实时展示 */
+      async function pollRefresh() {
+        try {
+          const [locations, tasks] = await Promise.all([
+            fetchStockLocationList(),
+            fetchIncompleteLocationTasks(),
+          ]);
+          list.value = locations;
+          taskList.value = tasks;
+        } catch (e: any) {
+          // 轮询失败静默忽略，等待下次轮询
         }
       }
 
@@ -175,6 +212,36 @@
               }
             } catch (e: any) {
               message.error(e?.message || e?.toString?.() || '任务创建请求失败');
+            }
+          },
+        });
+      }
+
+      function handleBatchCreate(lane: string) {
+        const laneName = lane === '3' ? '滑道3' : '滑道4';
+        createConfirm({
+          iconType: 'warning',
+          title: t('common.tip'),
+          content: `确定为${laneName}一键下发任务吗？将由外到内依次创建并下发搬运任务。`,
+          onOk: async () => {
+            if (lane === '3') {
+              batchLane3Loading.value = true;
+            } else {
+              batchLane4Loading.value = true;
+            }
+            try {
+              const res = await createLaneBatchTasks(lane);
+              if (ecsCommandSucceeded(res)) {
+                message.success(ecsCommandMessage(res) || `${laneName}任务已创建`);
+                await reload();
+              } else {
+                message.error(ecsCommandMessage(res) || `${laneName}一键下发失败`);
+              }
+            } catch (e: any) {
+              message.error(e?.message || e?.toString?.() || `${laneName}一键下发请求失败`);
+            } finally {
+              batchLane3Loading.value = false;
+              batchLane4Loading.value = false;
             }
           },
         });
@@ -245,7 +312,7 @@
               ),
           },
           {
-            title: '允许状态',
+            title: '运行状态',
             dataIndex: 'runStatus',
             key: 'runStatus',
             width: wRun,
@@ -331,7 +398,19 @@
           });
         }
         cols.push(
-          { title: '起点', dataIndex: 'pointA', key: 'pointA', width: wPoint },
+          {
+            title: '起点',
+            dataIndex: 'pointA',
+            key: 'pointA',
+            width: wPoint,
+            ellipsis: true,
+            customRender: ({ text, record }: { text: string; record: LocationTaskDto }) => {
+              const code = text || record?.pointA || '';
+              const loc = list.value.find((l) => l.locationCode === code);
+              const remark = loc?.remark;
+              return remark ? `${remark} (${code})` : code || '—';
+            },
+          },
           { title: '任务状态', dataIndex: 'taskStatus', key: 'taskStatus', width: wStatus },
           {
             title: '操作',
@@ -355,6 +434,14 @@
 
       onMounted(() => {
         reload();
+        pollTimer = window.setInterval(pollRefresh, 3000);
+      });
+
+      onUnmounted(() => {
+        if (pollTimer !== null) {
+          window.clearInterval(pollTimer);
+          pollTimer = null;
+        }
       });
 
       function handleResetAll() {
@@ -392,6 +479,9 @@
         reload,
         handleResetAll,
         resetAllLoading,
+        handleBatchCreate,
+        batchLane3Loading,
+        batchLane4Loading,
       };
     },
   });
@@ -437,6 +527,11 @@
   }
 
   .stock-location-section__head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
     margin-bottom: 14px;
   }
 

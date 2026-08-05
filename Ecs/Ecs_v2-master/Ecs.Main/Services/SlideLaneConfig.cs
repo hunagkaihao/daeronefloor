@@ -12,11 +12,13 @@ namespace Ecs.Main.Services
     {
         /// <summary>巷道3：1F0131(外) ~ 1F0137(内)</summary>
         public static readonly string[] Lane3Codes =
-            { "1F0131", "1F0132", "1F0133", "1F0134", "1F0135", "1F0136", "1F0137" };
+            { "1F01310350101", "1F01320350101", "1F01330350101", "1F01340350101", 
+                               "1F01350350101", "1F01360350101", "1F01370350101" };
 
         /// <summary>巷道4：1F0138(外) ~ 1F0144(内)</summary>
         public static readonly string[] Lane4Codes =
-            { "1F0138", "1F0139", "1F0140", "1F0141", "1F0142", "1F0143", "1F0144" };
+            { "1F01380350101", "1F01390350101", "1F01400350101", "1F01410350101",
+                               "1F01420350101", "1F01430350101", "1F01440350101" };
 
         private static readonly string[][] Lanes = { Lane3Codes, Lane4Codes };
 

@@ -95,6 +95,12 @@ namespace Ecs.BgJob
                     if (ok)
                     {
                         Console.WriteLine($"时间：{DateTime.Now:yyyy-MM-dd HH:mm:ss}，任务 {pending.TaskCode} 已下发 RCS，状态置为执行中");
+
+                        // 等该任务物料通过称重位后再取下一个，避免连续下发导致压料
+                        if (Settings.ConfigData.DispatchCheckWeighEmpty)
+                        {
+                            await WaitForBoxPassWeighAsync(token, pending.TaskCode);
+                        }
                     }
                     else
                     {
@@ -115,13 +121,49 @@ namespace Ecs.BgJob
             }
         }
 
+        /// <summary>
+        /// 等上一任务的物料到达称重位并通过（有料→清空），期间不取下一个任务。
+        /// 保证同一时刻称重线上只有一个物料，避免连续下发导致压料。
+        /// </summary>
+        private async Task WaitForBoxPassWeighAsync(CancellationToken token, string taskCode)
+        {
+            // 阶段1：等称重位有料（该任务的物料到达）
+            while (true)
+            {
+                token.ThrowIfCancellationRequested();
+                var w = await WorkBinScaleReader.TryReadWeightSnapshotAsync(_logger, token).ConfigureAwait(false);
+                if (!w.HasValue)
+                {
+                    Console.WriteLine($"时间：{DateTime.Now:yyyy-MM-dd HH:mm:ss}，任务{taskCode}等待物料到达称重位（读取失败，5秒后重试）");
+                    await Task.Delay(5000, token).ConfigureAwait(false);
+                    continue;
+                }
+                if (w.Value > WorkBinScaleReader.WeighPositionEmptyThresholdKg)
+                {
+                    Console.WriteLine($"任务{taskCode}物料已到达称重位（{w.Value:F1}kg），等待通过");
+                    break;
+                }
+                await Task.Delay(5000, token).ConfigureAwait(false);
+            }
+
+            // 阶段2：等物料通过称重位（清空）
+            await WorkBinScaleReader.WaitUntilWeighPositionEmptyAsync(
+                _logger,
+                token,
+                _ => { },
+                "SlideTaskDispatchJob",
+                GetType().FullName).ConfigureAwait(false);
+
+            Console.WriteLine($"任务{taskCode}已通过称重位，可下发下一个任务");
+        }
+
         private async Task<LocationTask?> GetOldestPendingTaskAsync(CancellationToken token)
         {
             using var scope = _serviceScopeFactory.CreateScope();
             var dbContext = scope.ServiceProvider.GetRequiredService<EcsDbContext>();
             return await dbContext.LocationTasks
                 .Where(t => t.TaskStatus == PendingStatus)
-                .OrderBy(t => t.CreatedAt)
+                .OrderBy(t => t.Id)
                 .FirstOrDefaultAsync(token);
         }
 
@@ -179,14 +221,6 @@ namespace Ecs.BgJob
                 {
                     startLocation.RunStatus = "select";
                     startLocation.UpdatedAt = DateTime.UtcNow;
-                }
-
-                var endLocation = await dbContext.StockLocations
-                    .FirstOrDefaultAsync(l => l.LocationCode == endCode);
-                if (endLocation != null)
-                {
-                    endLocation.RunStatus = "select";
-                    endLocation.UpdatedAt = DateTime.UtcNow;
                 }
 
                 await dbContext.SaveChangesAsync();

@@ -71,7 +71,16 @@ export default [
   {
     url: '/ecs/Ecs/StockLocation/reset',
     method: 'post',
-    response: () => ({ success: true, message: '复位成功' }),
+    response: ({ body }) => {
+      const { locationCode } = body;
+      const pos = slidePositions.find(p => p.locationCode === locationCode);
+      if (pos) {
+        pos.locationStatus = 'NoHave';
+        pos.runStatus = 'Enable';
+      }
+      delete activeTasks[locationCode];
+      return { success: true, message: '复位成功' };
+    },
   },
   {
     url: '/ecs/Ecs/StockLocation/confirm',
@@ -87,7 +96,14 @@ export default [
   {
     url: '/ecs/Ecs/StockLocation/resetAll',
     method: 'post',
-    response: () => ({ success: true, message: '全部复位成功' }),
+    response: () => {
+      Object.keys(activeTasks).forEach(k => delete activeTasks[k]);
+      slidePositions.forEach(p => {
+        p.locationStatus = 'NoHave';
+        p.runStatus = 'Enable';
+      });
+      return { success: true, message: '全部复位成功' };
+    },
   },
   {
     url: '/ecs/Ecs/Rcs/CancelTask',
@@ -98,7 +114,10 @@ export default [
       if (entry) {
         delete activeTasks[entry[0]];
         const pos = slidePositions.find(p => p.locationCode === entry[1].locationCode);
-        if (pos) pos.locationStatus = 'Have';
+        if (pos) {
+          pos.locationStatus = 'Have';
+          pos.runStatus = 'Enable';
+        }
         return { success: true, message: '任务已取消' };
       }
       return { success: false, message: '任务不存在' };
@@ -128,7 +147,54 @@ export default [
         destination: destination || DEFAULT_DESTINATION,
         status: '待下发',
       };
+      pos.runStatus = 'Select';
       return { success: true, message: `任务已创建（${taskCode}），等待后台下发 RCS` };
+    },
+  },
+  {
+    url: '/ecs/Ecs/Rcs/CreateBatchTasks',
+    method: 'post',
+    response: ({ body }) => {
+      const { lane } = body;
+      const laneCodes = lane === '3' ? LANE3_CODES : lane === '4' ? LANE4_CODES : [];
+      if (!laneCodes.length) return { success: false, message: `未知滑道: ${lane}` };
+
+      const created: string[] = [];
+      const skipped: string[] = [];
+      for (const code of laneCodes) {
+        const pos = slidePositions.find(p => p.locationCode === code);
+        if (!pos) {
+          skipped.push(`${code}(不存在)`);
+          continue;
+        }
+        if (pos.runStatus !== 'Enable') {
+          skipped.push(`${code}(未启用)`);
+          continue;
+        }
+        if (pos.locationStatus !== 'Have') {
+          pos.locationStatus = 'Have';
+        }
+        if (activeTasks[code]) {
+          skipped.push(`${code}(已有在途任务)`);
+          continue;
+        }
+        taskIdCounter += 1;
+        const taskCode = `AGV${String(taskIdCounter).padStart(6, '0')}`;
+        activeTasks[code] = {
+          taskCode,
+          locationCode: code,
+          destination: DEFAULT_DESTINATION,
+          status: '待下发',
+        };
+        pos.runStatus = 'Select';
+        created.push(code);
+      }
+      const message =
+        created.length > 0
+          ? `已创建 ${created.length} 个任务（由外到内）：${created.join('、')}` +
+            (skipped.length ? `；跳过：${skipped.join('、')}` : '')
+          : `未创建任务` + (skipped.length ? `；跳过：${skipped.join('、')}` : '');
+      return { success: created.length > 0, message };
     },
   },
 ] as MockMethod[];

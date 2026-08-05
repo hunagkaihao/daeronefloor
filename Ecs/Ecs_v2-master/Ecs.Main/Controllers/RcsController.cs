@@ -78,6 +78,7 @@ namespace Ecs.Main.Controllers
         /// <summary>
         /// 取消 RCS 任务（转发至 CMSServer/rcms/services/rest/hikRpcService/cancelTask）；
         /// RCS 返回成功时同步删除本系统 LocationTasks 中 TaskCode 相同的记录。
+        /// 若任务仍处于「待下发」（尚未进入 RCS），则本地直接删除并复位起点，不再调用 RCS。
         /// </summary>
         /// <param name="request">TaskCode 为 RCS 侧任务单号（本系统常为 AGV 任务主键 Id 字符串）</param>
         [HttpPost("CancelTask")]
@@ -89,6 +90,38 @@ namespace Ecs.Main.Controllers
             }
 
             string taskCode = request.TaskCode.Trim();
+
+            // 待下发任务尚未进入 RCS，本地删除并复位起点即可
+            var localTask = await _dbContext.LocationTasks
+                .FirstOrDefaultAsync(t => t.TaskCode == taskCode);
+            if (localTask != null && localTask.TaskStatus == "待下发")
+            {
+                string sourceCode = localTask.PointA ?? string.Empty;
+                // AGV 任务硬删除
+                //_dbContext.LocationTasks.Remove(localTask);
+
+                // AGV 任务软删除
+                localTask.TaskStatus = "已取消";
+                localTask.UpdatedAt = DateTime.UtcNow;
+
+                // 更新点位状态
+                if (!string.IsNullOrEmpty(sourceCode))
+                {
+                    var source = await _dbContext.StockLocations
+                        .FirstOrDefaultAsync(l => l.LocationCode == sourceCode);
+                    if (source != null)
+                    {
+                        source.RunStatus = "enable";
+                        source.LocationStatus = "NoHave";
+                        source.UpdatedAt = DateTime.UtcNow;
+                    }
+                }
+
+                await _dbContext.SaveChangesAsync();
+                Console.WriteLine($"待下发任务本地取消: {taskCode}, 起点 {sourceCode} 已复位");
+                return new ResultAgvTaskDto("0", "待下发任务已取消", string.Empty, string.Empty);
+            }
+
             string reqCode = Guid.NewGuid().ToString("N");
             var result = await _rcsService.CancelTaskAsync(reqCode, taskCode);
 
@@ -127,7 +160,7 @@ namespace Ecs.Main.Controllers
             }
             if (location.RunStatus != "enable")
             {
-                return new ResultDto { success = false, message = $"库位 {code} 未启用，无法创建任务" };
+                return new ResultDto { success = false, message = $"库位 {code} 为搬运状态，无法创建任务" };
             }
             if (location.LocationStatus != "Have")
             {
@@ -138,7 +171,7 @@ namespace Ecs.Main.Controllers
             if (outerCodes.Count > 0)
             {
                 var blocked = await _dbContext.StockLocations
-                    .Where(l => outerCodes.Contains(l.LocationCode) && l.LocationStatus == "Have")
+                    .Where(l => outerCodes.Contains(l.LocationCode) && l.LocationStatus == "Have" && l.RunStatus == "enable")
                     .Select(l => l.LocationCode)
                     .ToListAsync();
                 if (blocked.Count > 0)
@@ -167,13 +200,100 @@ namespace Ecs.Main.Controllers
                 CreatedAt = DateTime.UtcNow
             };
             _dbContext.LocationTasks.Add(task);
+
+            // 任务已创建，起点立即置为 select（搬运），界面刷新即生效
+            location.RunStatus = "select";
+            location.UpdatedAt = DateTime.UtcNow;
+
             await _dbContext.SaveChangesAsync();
 
             return new ResultDto { success = true, message = $"任务已创建（{task.TaskCode}），等待后台下发 RCS" };
         }
 
         /// <summary>
-        /// RCS 取消成功后删除本地任务记录（与 TaskCode 一致）
+        /// 一键下发：按 外→内 顺序为整条巷道（滑道3/4）中已启用且无在途任务的点位批量创建待下发任务；
+        /// 先将对应库位置为有货(Have)再创建，跳过未启用或有在途任务的点位。
+        /// 不校验「外层无货」顺序（由后台按创建顺序 FIFO 逐个下发保证外层先清空再发内层）。
+        /// 实际下发 RCS 前由 SlideTaskDispatchJob 等待称重位（输送线头下层）无物料。
+        /// </summary>
+        [HttpPost("CreateBatchTasks")]
+        public async Task<ResultDto> CreateBatchTasksAsync([FromBody] CreateBatchSlideTaskRequestDto request)
+        {
+            if (request == null || string.IsNullOrWhiteSpace(request.Lane))
+            {
+                return new ResultDto { success = false, message = "Lane 不能为空（3=滑道3，4=滑道4）" };
+            }
+
+            string[] laneCodes = request.Lane.Trim().ToUpperInvariant() switch
+            {
+                "3" or "LANE3" => SlideLaneConfig.Lane3Codes,
+                "4" or "LANE4" => SlideLaneConfig.Lane4Codes,
+                _ => Array.Empty<string>()
+            };
+            if (laneCodes.Length == 0)
+            {
+                return new ResultDto { success = false, message = $"未知滑道: {request.Lane}" };
+            }
+
+            var now = DateTime.UtcNow;
+            var created = new List<string>();
+            var skipped = new List<string>();
+
+            foreach (var code in laneCodes)
+            {
+                var location = await _dbContext.StockLocations
+                    .FirstOrDefaultAsync(l => l.LocationCode == code);
+                if (location == null)
+                {
+                    skipped.Add($"{code}(不存在)");
+                    continue;
+                }
+                if (location.RunStatus == "disable" || location.RunStatus == "Disable")
+                {
+                    skipped.Add($"{code}(未启用)");
+                    continue;
+                }
+                if (location.LocationStatus != "Have")
+                {
+                    location.LocationStatus = "Have";
+                }
+
+                bool exists = await _dbContext.LocationTasks
+                    .AnyAsync(t => t.PointA == code && (t.TaskStatus == "待下发" || t.TaskStatus == "执行中"));
+                if (exists)
+                {
+                    skipped.Add($"{code}(已有在途任务)");
+                    continue;
+                }
+
+                _dbContext.LocationTasks.Add(new LocationTask
+                {
+                    TaskCode = Guid.NewGuid().ToString("N"),
+                    PointA = code,
+                    PointD = Shared.Config.Settings.ConfigData.SSXXCode,
+                    TaskStatus = "待下发",
+                    CreatedAt = now
+                });
+                location.RunStatus = "select";
+                location.UpdatedAt = now;
+                created.Add(code);
+            }
+
+            await _dbContext.SaveChangesAsync();
+
+            string message = created.Count > 0
+                ? $"已创建 {created.Count} 个任务（由外到内）：{string.Join("、", created)}"
+                : "未创建任务";
+            if (skipped.Count > 0)
+            {
+                message += $"；跳过：{string.Join("、", skipped)}";
+            }
+
+            return new ResultDto { success = created.Count > 0, message = message };
+        }
+
+        /// <summary>
+        /// RCS 取消成功后删除本地任务记录（与 TaskCode 一致），并将起点库位复位为 enable
         /// </summary>
         private async Task DeleteLocationTaskIfExistsAsync(string taskCode)
         {
@@ -186,7 +306,25 @@ namespace Ecs.Main.Controllers
                     return;
                 }
 
-                _dbContext.LocationTasks.Remove(task);
+                string sourceCode = task.PointA ?? string.Empty;
+                // 原硬取消本地 AGV 任务数据
+                //_dbContext.LocationTasks.Remove(task);
+
+                task.TaskStatus = "已取消";
+                task.UpdatedAt = DateTime.UtcNow;
+
+                if (!string.IsNullOrEmpty(sourceCode))
+                {
+                    var source = await _dbContext.StockLocations
+                        .FirstOrDefaultAsync(l => l.LocationCode == sourceCode);
+                    if (source != null)
+                    {
+                        source.RunStatus = "enable";
+                        source.LocationStatus = "NoHave";
+                        source.UpdatedAt = DateTime.UtcNow;
+                    }
+                }
+
                 await _dbContext.SaveChangesAsync();
             }
             catch (Exception ex)
@@ -388,8 +526,9 @@ namespace Ecs.Main.Controllers
                     foreach (var location in locations)
                     {
                         location.RunStatus = "enable";
+                        location.LocationStatus = "NoHave";
                         location.UpdatedAt = DateTime.UtcNow;
-                        Console.WriteLine($"更新库位状态为enable: {location.LocationCode}");
+                        Console.WriteLine($"更新库位状态为enable,更新库位货物为NoHave: {location.LocationCode}");
                     }
 
                     await _dbContext.SaveChangesAsync();

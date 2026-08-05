@@ -179,6 +179,14 @@
             <span class="mobile-home-label">滑道任务</span>
           </a-row>
         </a-col>
+      <!--   <a-col :span="12">
+          <a-row justify="center">
+            <MinusSquareTwoTone @click="mobileSlideTask34" class="mobile-home-icon" />
+          </a-row>
+          <a-row justify="center">
+            <span class="mobile-home-label">滑道3/4任务下发</span>
+          </a-row>
+        </a-col> -->
       </a-row>
     </div>
 
@@ -327,6 +335,10 @@ export default defineComponent({
       await router.replace('/mobileSlideTask');
     };
 
+    const mobileSlideTask34 = async () => {
+      await router.replace('/mobileSlideTask34');
+    };
+
     function handleLoginOut() {
       userStore.mobilelogout(true);
     }
@@ -355,6 +367,7 @@ export default defineComponent({
       preCallTaskListGround,
       hotFlipperEmptyReturnConveyor,
       mobileSlideTask,
+      mobileSlideTask34,
     };
   },
 });

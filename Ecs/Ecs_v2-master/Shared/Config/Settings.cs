@@ -110,6 +110,12 @@ namespace Shared.Config
         public string RCSOutStockSingleDirectionTaskType { get; set; } = "F017";
         public string RCSContainerType { get; set; } = "3";
 
+        /// <summary>
+        /// 滑道任务（SlideTaskDispatchJob）下发 RCS 前是否等待下层称重位清空；
+        /// 测试环境如称重设备不可达可置 false 跳过。默认 true。
+        /// </summary>
+        public bool DispatchCheckWeighEmpty { get; set; } = true;
+
         /// <summary>ERP 登录获取 Token 的完整 URL（如 http://host:port/Login）。</summary>
         public string ErpLoginUrl { get; set; } = "";
         /// <summary>ERP 采购 ASN 列表接口完整 URL（如 http://host:port/PuAsnList/Get）。</summary>

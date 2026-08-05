@@ -7,13 +7,13 @@
   "LogClearInterval": 86400000,
 
   "持久化配置": "Redis以及数据库",
-  "RedisConnString": "127.0.0.1:6379",
+  //"RedisConnString": "127.0.0.1:6379",
+  "RedisConnString": "localhost:9736,password=Hik12345+",
   "RedisDBNumForEcs": 0,
   "RedisDBNumForPlcCache": 1,
 
-
-
-  "EcsDbConnString": "Server=localhost;user id=root;password=123456;database=daerecs;charset=utf8;port=3306;allow user variables=true",
+  //"EcsDbConnString": "Server=localhost;user id=root;password=123456;database=daerecs;charset=utf8;port=3306;allow user variables=true",
+  "EcsDbConnString": "Server=localhost;user id=root;password=root;database=daerecs;charset=utf8;port=33370;allow user variables=true",
 
   "PLC配置": "",
   "RemovePlcTagTempValueOnStart": true,
@@ -51,8 +51,10 @@
 
     //{ "BGJobName": "StationHCStockJob" }, //缓存后台
 
-    //{ "BGJobName": "StationHdOneDXStockJob" }, //滑道1后台-单向
-    //{ "BGJobName": "StationHdTwoDXStockJob" } //滑道2后台-单向
+    { "BGJobName": "StationHdOneDXStockJob" }, //滑道1后台-单向
+    { "BGJobName": "StationHdTwoDXStockJob" }, //滑道2后台-单向
+
+    { "BGJobName": "SlideTaskDispatchJob" } //滑道/巷道任务下发（FIFO）
   ],
 
 
@@ -84,12 +86,12 @@
   "WeightSvrPort": "26",
 
 
-  "HdOneCode": "DG10010750101",
-  "HdTwoCode": "DG10020750101",
-  "HdThreeCode": "DG20010850101",
-  "HdFourCode": "DG20020850101",
-  "SSXXCode": "SSX0020650101",
-  "SSXSCode": "SSX0020650201",
+  "HdOneCode": "DG10010750101", // 滑道1点位
+  "HdTwoCode": "DG10020750101", // 滑道2点位
+  "HdThreeCode": "DG20010850101", // 滑道3点位（已弃用）
+  "HdFourCode": "DG20020850101", // 滑道4点位（已弃用）
+  "SSXXCode": "SSX0020650101", // 输送线下层
+  "SSXSCode": "SSX0020650201", // 输送线上层
 
   "RCS调度任务配置": "",
   "CMSServer": "http://192.168.20.93:8182",
@@ -98,6 +100,8 @@
   "RCSSingleDirectionTaskType": "F015",
   "RCSOutStockSingleDirectionTaskType": "F017",
   "RCSContainerType": "3",
+
+  "DispatchCheckWeighEmpty": "false", // 滑道任务下发前是否等称重位清空；本机称重设备不可达时置 false 跳过
 
 
   //新加------
