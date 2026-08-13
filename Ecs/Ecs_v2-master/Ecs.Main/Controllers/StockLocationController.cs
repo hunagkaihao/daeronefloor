@@ -1,3 +1,4 @@
+using Ecs.BgJob;
 using Ecs.Domain.DaerSsx.Models;
 using Ecs.EfCore.Repositories;
 using Ecs.Main.Dto;
@@ -80,6 +81,10 @@ namespace Ecs.Main.Controllers
             await _dbContext.SaveChangesAsync();
 
             string reqCode = Guid.NewGuid().ToString("N");
+
+            // 清除绑定容器标志位
+            SlideTaskDispatchJob.ClearBoundLocation(code);
+
             var rcsResult = await _rcsService.BindCtnrAndBinAsync(reqCode, code, "3", null, null, "0");
             if (rcsResult.Code != "0")
             {
@@ -165,6 +170,8 @@ namespace Ecs.Main.Controllers
                 {
                     continue;
                 }
+                // 清除绑定容器标志位
+                SlideTaskDispatchJob.ClearBoundLocation(trimmed);
 
                 string reqCode = Guid.NewGuid().ToString("N");
                 var rcsResult = await _rcsService.BindCtnrAndBinAsync(reqCode, trimmed, "3", null, null, "0");

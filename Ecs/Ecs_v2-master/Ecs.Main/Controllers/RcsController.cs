@@ -7,6 +7,7 @@ using Microsoft.EntityFrameworkCore;
 using System;
 using System.Linq;
 using System.Threading.Tasks;
+using Ecs.BgJob;
 
 namespace Ecs.Main.Controllers
 {
@@ -541,6 +542,7 @@ namespace Ecs.Main.Controllers
                     {
                         Console.WriteLine("A点直接更新数据库为NoHave（不调用RCS解绑）");
                         await UpdateLocationStatusAsync(pointA, "NoHave");
+                        SlideTaskDispatchJob.ClearBoundLocation(pointA);
                     }
 
                     // 解锁B点
@@ -614,6 +616,7 @@ namespace Ecs.Main.Controllers
                     {
                         Console.WriteLine("A点直接更新数据库为NoHave（不调用RCS解绑）");
                         await UpdateLocationStatusAsync(pointA, "NoHave");
+                        SlideTaskDispatchJob.ClearBoundLocation(pointA);
                     }
 
                     // 解锁B点
@@ -663,6 +666,7 @@ namespace Ecs.Main.Controllers
                     {
                         Console.WriteLine("A点直接更新数据库为NoHave（不调用RCS解绑）");
                         await UpdateLocationStatusAsync(pointA, "NoHave");
+                        SlideTaskDispatchJob.ClearBoundLocation(pointA);
                     }
 
                     if (!string.IsNullOrEmpty(pointB))

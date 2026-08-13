@@ -7,6 +7,7 @@ using Shared.Config;
 using Shared.HttpHelp;
 using Shared.Logger.ILogger;
 using System;
+using System.Collections.Concurrent;
 using System.Linq;
 using System.Threading;
 using System.Threading.Tasks;
@@ -27,6 +28,12 @@ namespace Ecs.BgJob
         private readonly ILog _logger;
         private readonly IServiceScopeFactory _serviceScopeFactory;
         private readonly CancellationTokenSource _cancelSource = new();
+
+        /// <summary>本进程内已成功绑定容器类型3的库位（避免重复绑定导致 RCS 拒绝）。</summary>
+        private static readonly ConcurrentDictionary<string, bool> _boundLocations = new();
+
+        /// <summary>任务下发连续失败次数（用于退避，避免高频重试）。</summary>
+        private readonly ConcurrentDictionary<string, int> _failCount = new();
 
         private const string PendingStatus = "待下发";
         private const string ExecutingStatus = "执行中";
@@ -94,6 +101,7 @@ namespace Ecs.BgJob
                     bool ok = await DispatchToRcsAsync(pending);
                     if (ok)
                     {
+                        _failCount.TryRemove(pending.TaskCode, out _);
                         Console.WriteLine($"时间：{DateTime.Now:yyyy-MM-dd HH:mm:ss}，任务 {pending.TaskCode} 已下发 RCS，状态置为执行中");
 
                         // 等该任务物料通过称重位后再取下一个，避免连续下发导致压料
@@ -104,9 +112,11 @@ namespace Ecs.BgJob
                     }
                     else
                     {
-                        Console.WriteLine($"任务 {pending.TaskCode} 下发 RCS 失败，稍后重试");
-                        _logger.Error($"SlideTaskDispatchJob：任务 {pending.TaskCode} 下发失败", GetType().FullName);
-                        await Task.Delay(2000, token).ConfigureAwait(false);
+                        int fails = _failCount.AddOrUpdate(pending.TaskCode, 1, (_, c) => c + 1);
+                        int delay = Math.Min(2000 * (1 << Math.Min(fails - 1, 4)), 30000); // 2s→4s→8s→16s→30s 封顶
+                        Console.WriteLine($"任务 {pending.TaskCode} 下发 RCS 失败(第{fails}次)，{delay}毫秒后重试");
+                        _logger.Error($"SlideTaskDispatchJob：任务 {pending.TaskCode} 下发失败(第{fails}次)", GetType().FullName);
+                        await Task.Delay(delay, token).ConfigureAwait(false);
                     }
                 }
                 catch (OperationCanceledException)
@@ -181,11 +191,33 @@ namespace Ecs.BgJob
             string startCode = task.PointA ?? string.Empty;
             string endCode = string.IsNullOrWhiteSpace(task.PointD) ? Settings.ConfigData.SSXXCode : task.PointD;
 
-            // 绑定 A 点
-            bool bound = await BindAPointAsync(startCode);
-            if (!bound)
+            // 绑定 A 点：已绑定过的库位不再重复绑定，避免 RCS 拒绝重复绑定把任务卡死
+            if (!_boundLocations.ContainsKey(startCode))
             {
-                return false;
+                var bindResult = await BindAPointAsync(startCode);
+                if (!bindResult.Success)
+                {
+                    if (IsAlreadyBoundError(bindResult.Message))
+                    {
+                        Console.WriteLine($"库位 {startCode} 在 RCS 已绑定（{bindResult.Message}），视为绑定成功，不再绑定");
+                        _boundLocations[startCode] = true;
+                    }
+                    else
+                    {
+                        _logger.Error($"绑定 A 点失败: {bindResult.Message}", GetType().FullName);
+                        Console.WriteLine($"绑定 A 点失败: {bindResult.Message}");
+                        return false;
+                    }
+                }
+                else
+                {
+                    _boundLocations[startCode] = true;
+                    Console.WriteLine($"库位 {startCode} 绑定容器类型3成功");
+                }
+            }
+            else
+            {
+                Console.WriteLine($"库位 {startCode} 本进程已绑定过，跳过绑定，直接创建任务");
             }
 
             var result = await CreateRcsTaskLocalAsync(
@@ -233,8 +265,8 @@ namespace Ecs.BgJob
             }
         }
 
-        /// <summary>绑定 A 点（容器与仓位绑定，IndBind=1）。</summary>
-        private async Task<bool> BindAPointAsync(string aCode)
+        /// <summary>绑定 A 点（容器与仓位绑定，IndBind=1）。返回是否成功及 RCS 返回消息。</summary>
+        private async Task<(bool Success, string Message)> BindAPointAsync(string aCode)
         {
             var result = await BindRcsTaskAsync(
                 Guid.NewGuid().ToString("N"),
@@ -246,11 +278,30 @@ namespace Ecs.BgJob
             if (result.Code != "0")
             {
                 _logger.Error($"绑定 A 点失败: {result.Message}", GetType().FullName);
-                return false;
+                return (false, result.Message);
             }
-            return true;
+            return (true, result.Message);
         }
 
+        /// <summary>判断 RCS 返回是否属于"该库位已绑定容器"类错误（重复绑定视为幂等成功）。</summary>
+        private static bool IsAlreadyBoundError(string? message)
+        {
+            if (string.IsNullOrWhiteSpace(message))
+            {
+                return false;
+            }
+            string m = message.ToLowerInvariant();
+            return m.Contains("已经绑定") || m.Contains("已占用") || m.Contains("已存在")
+                || m.Contains("already bound") || m.Contains("occupied") || m.Contains("exist");
+        }
+
+        // 清除某库位的"已绑定"标记（任务完成/复位等场景，使下次下发重新绑定）
+        public static void ClearBoundLocation(string? locationCode)
+        {
+            if (string.IsNullOrWhiteSpace(locationCode))
+                return;
+            _boundLocations.TryRemove(locationCode, out _);
+        }
         private async Task<ResultAgvTaskDto> CreateRcsTaskLocalAsync(string reqCode, string taskTyp, string ctnrTyp, string[] userCallCodePath, string taskCode, string? boxCode)
         {
             var dto = new GenAgvTaskDto
