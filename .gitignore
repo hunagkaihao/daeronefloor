@@ -1,0 +1,2 @@
+# Codex 等开发代理使用的本地隔离工作区；目录内容由 Git worktree 管理，不能作为项目源码提交。
+.worktrees/
