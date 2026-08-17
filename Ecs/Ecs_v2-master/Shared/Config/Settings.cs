@@ -43,6 +43,36 @@ namespace Shared.Config
         public int LogMaxVolume { get; set; }
         public int LogClearInterval { get; set; }
 
+        /// <summary>
+        /// 是否把运行日志写入本地文件。关闭后仍保留现有日志接口调用，避免业务代码因日志开关而发生变化。
+        /// </summary>
+        public bool LogFileEnabled { get; set; } = true;
+
+        /// <summary>
+        /// 日志文件存储目录。支持绝对路径；若配置为相对路径，则以程序运行目录为基准进行解析。
+        /// </summary>
+        public string LogDirectory { get; set; } = @"D:\Log\daer";
+
+        /// <summary>
+        /// 文件日志的最低记录级别，可配置 DEBUG、INFO、WARN、ERROR 或 FATAL；未识别的值按 INFO 处理。
+        /// </summary>
+        public string LogMinimumLevel { get; set; } = "INFO";
+
+        /// <summary>
+        /// 日志文件滚动周期。当前业务要求一天一份，因此仅支持 Day，其他值会安全回退为 Day。
+        /// </summary>
+        public string LogRollingPeriod { get; set; } = "Day";
+
+        /// <summary>
+        /// 历史日志保留天数。超过该天数的 ECS 日志文件由后台任务定期删除，非法值按 30 天处理。
+        /// </summary>
+        public int LogRetentionDays { get; set; } = 30;
+
+        /// <summary>
+        /// 单个日志文件允许的最大容量，单位为 MB；当天日志超过上限后自动生成同日期的分卷文件。
+        /// </summary>
+        public int LogMaxFileSizeMB { get; set; } = 100;
+
         public string RedisConnString { get; set; } = "";
         public int RedisDBNumForEcs { get; set; } = 0;
         public int RedisDBNumForPlcCache { get; set; } = 0;
