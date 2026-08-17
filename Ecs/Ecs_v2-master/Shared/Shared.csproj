@@ -33,9 +33,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <None Update="ConfigFiles\log4net.config">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </None>
     <None Update="ConfigFiles\globalsettings.json">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
