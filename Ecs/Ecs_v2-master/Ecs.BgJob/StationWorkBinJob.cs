@@ -345,8 +345,7 @@ namespace Ecs.BgJob
                     {
                         Step_ResetStep();
                     }
-
-
+                    
                     if (Step == EnumStep.WaitGotoBranchDone)
                     {
                         await Step_WaitGotoBranchDone().ConfigureAwait(false);
@@ -379,14 +378,9 @@ namespace Ecs.BgJob
             OrderCode = "";
 
             JumpStep = EnumStep.NoStep;
-
-
-
-
+            
             _redisClient.SetHashValue($"{StationCode}.RealTime", "LLPosPalletCode", "");
-
-
-
+            
             StepCancelSource = new CancellationTokenSource();
             StepCancelToken = StepCancelSource.Token;
         }
@@ -395,8 +389,6 @@ namespace Ecs.BgJob
         {
             await Task.Run(async () =>
             {
-
-
                 while (true)
                 {
                     if (StepCancelToken.IsCancellationRequested)
@@ -420,13 +412,9 @@ namespace Ecs.BgJob
                         _logger.Info($"{StepName[Step]}: {StationInfo}", GetType().FullName);
                         break;
                     }
-
-
+                    
                     if (_plcService.IsPlcTagValueChange(plcName, "XQPosition"))
                     {
-
-
-
                         var plcva = await _plcService.ReadPlcTagAsync(plcName, "XQPosition").ConfigureAwait(false);
 
                         StationInfo = $"收到Plc的到达入库位的信号";

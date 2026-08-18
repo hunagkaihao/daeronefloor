@@ -239,9 +239,20 @@ namespace Ecs.BgJob
                 Step = nextStep;
             else
                 Step = JumpStep;
+
+            JumpStep = EnumStep.NoStep;
         }
 
-
+        private void ForceReinitScanStep()
+        {
+            StepCancelSource.Cancel();
+            JumpStep = EnumStep.WaitWorkbinScanComplete;
+            StepCancelSource = new CancellationTokenSource();
+            StepCancelToken = StepCancelSource.Token;
+            StationInfo = $"强制扫码已触发，重新扫码并重新下发入库任务";
+            _logger.Info($"{StepName[Step]}: {StationInfo}", GetType().FullName);
+        }
+        
         public async Task WorkAsync()
         {
             await Task.Run(async () =>
@@ -292,12 +303,9 @@ namespace Ecs.BgJob
             OrderCode = "";
 
             JumpStep = EnumStep.NoStep;
-
-
+            
             _redisClient.SetHashValue($"{StationCode}.RealTime", "LLPosPalletCode", "");
-
-
-
+            
             StepCancelSource = new CancellationTokenSource();
             StepCancelToken = StepCancelSource.Token;
         }
@@ -321,6 +329,12 @@ namespace Ecs.BgJob
                         StationInfo = $"料箱位已复位";
                         _logger.Info($"{StepName[Step]}: {StationInfo}", GetType().FullName);
                         continue;
+                    }
+
+                    if (_stationService.IsNotifierValChanged($"ForceScan_{StationCode}") == true)
+                    {
+                        ForceReinitScanStep();
+                        break;
                     }
 
                     if (_plcService.IsPlcTagValueChange(plcName, "XHPosition"))
@@ -363,14 +377,12 @@ namespace Ecs.BgJob
                         _logger.Info($"{StepName[Step]}: {StationInfo}", GetType().FullName);
                         continue;
                     }
-
-
+                    
                     StationInfo = $"等待下层线尾扫码完成完成";
                     _logger.Info($"{StepName[Step]}: {StationInfo}", GetType().FullName);
                     string zscanRslt = string.Empty;
                     string yscanRslt = string.Empty;
-
-
+                    
                     //第一步开始 左右扫码
                     int leftCount = 0; //下层线尾左扫码次数
                     int rightCount = 0; //下层线尾右扫码次数
@@ -378,6 +390,16 @@ namespace Ecs.BgJob
                     bool rightScanSuc = false;
                     while (true)
                     {
+                        if (StepCancelToken.IsCancellationRequested)
+                        {
+                            return;
+                        }
+
+                        if (_stationService.IsNotifierValChanged($"ForceScan_{StationCode}") == true)
+                        {
+                            ForceReinitScanStep();
+                            return;
+                        }
 
                         if (!leftScanSuc)
                         {
@@ -390,15 +412,13 @@ namespace Ecs.BgJob
 
                                 await Task.Delay(2000);
                                 leftCount++;
-
                             }
                             else
                             {
                                 leftScanSuc = true;
                             }
                         }
-
-
+                        
                         if (!rightScanSuc)
                         {
                             yscanRslt = GetRightScanCode();
@@ -410,7 +430,6 @@ namespace Ecs.BgJob
 
                                 await Task.Delay(2000);
                                 rightCount++;
-
                             }
                             else
                             {
@@ -420,12 +439,10 @@ namespace Ecs.BgJob
 
                         if (leftScanSuc == true && rightScanSuc == true)
                         {
-
                             StationInfo = $"下层线尾扫码完成";
                             _logger.Info($"{StepName[Step]}: {StationInfo}", GetType().FullName);
                             break;
                         }
-
                     }
 
                     //***判断哪个是料箱码  哪个是物料码
@@ -470,6 +487,17 @@ namespace Ecs.BgJob
 
                         while (true)
                         {
+                            if (StepCancelToken.IsCancellationRequested)
+                            {
+                                return;
+                            }
+
+                            if (_stationService.IsNotifierValChanged($"ForceScan_{StationCode}") == true)
+                            {
+                                ForceReinitScanStep();
+                                return;
+                            }
+
                             //下发入库任务
                             HttpResponseMessage response = await client.PostAsync("http://192.168.20.93:5000/StockTasks/createSSXBoxIn", content);
 
@@ -490,14 +518,8 @@ namespace Ecs.BgJob
                                 continue;
                             }
                         }
-
-
                     }
-
-
-
-
-
+                    
                     while (true)
                     {
                         if (!await _plcService.WritePlcTagAsync(plcName, "XHScanOver", "1"))
@@ -514,14 +536,8 @@ namespace Ecs.BgJob
                             break;
                         }
                     }
-
-
-
-
-
+                    
                     break;
-
-
                 }
             });
         }
@@ -663,12 +679,10 @@ namespace Ecs.BgJob
             while (true)
             {
                 Thread.Sleep(50);
-
-
+                
                 string? scanDate = _scannerService.GetScanResultAsync(retChannel).Result;
                 if (scanDate != null)
                 {
-
                     scanRslt = RemoveNewlines(scanDate);  //去掉\n\r
                     if (scanRslt != null && scanRslt != string.Empty && scanRslt != "")
                     {
@@ -676,7 +690,6 @@ namespace Ecs.BgJob
                         _redisClient.SetHashValue($"{StationCode}.RealTime", "ZTempCode", $"{scanRslt}");
                         break;
                     }
-
                 }
 
                 long thisPoint = DateTime.Now.Ticks;

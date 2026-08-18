@@ -215,13 +215,12 @@
                       <span class="code-value">{{ station.rightCode }}</span>
                     </div>
                   </div>
+                  <el-button class="force-scan-btn" v-if="station.code" type="warning" size="mini"
+                    :loading="forceScanLoading" @click="forceScan(station.code)">强制扫码</el-button>
                 </div>
               </el-card>
             </el-col>
           </el-row>
-          <div class="monitor-footer">
-              <el-button type="warning" @click="forceScan" :loading="forceScanLoading">强制扫码</el-button>
-          </div>
         </div>
       </el-tab-pane>
 
@@ -366,6 +365,7 @@ export default {
         },
         {
           name: '【入库绑定】',
+          code: 'StationWorkBinJob',
           stepName: this.stepCNameXQ,
           stepInfo: this.stepInfoXQ,
           leftCode: this.currentPalletXQZ,
@@ -373,6 +373,7 @@ export default {
         },
         {
           name: '【叉车入库】',
+          code: 'StationInStockJob',
           stepName: this.stepCNameXH,
           stepInfo: this.stepInfoXH,
           leftCode: this.currentPalletXHZ,
@@ -815,14 +816,17 @@ export default {
       }
     },
 
-    forceScan() {
-      this.$confirm('强制扫码将跳过到位检测，确认执行？', '确认操作', {
+    forceScan(stationCode) {
+      this.$confirm('强制重新扫码并重新下发任务，确认执行？', '确认操作', {
         confirmButtonText: '确定',
         cancelButtonText: '取消',
         type: 'warning'
       }).then(() => {
+        if (!stationCode) {
+          this.$message({ message: '该站点不支持强制扫码', type: 'warning' });
+          return;
+        }
         this.forceScanLoading = true;
-        const stationCode = 'StationWorkBinJob';
         fetch('http://192.168.20.93:327/Ecs/Station/forceScan?stationCode=' + stationCode, {
           method: 'POST'
         })
@@ -1145,6 +1149,10 @@ export default {
   margin-top: 20px;
   padding-top: 15px;
   border-top: 1px solid #e4e7ed;
+}
+
+.force-scan-btn {
+  margin-top: 12px;
 }
 
 @media (max-width: 768px) {
