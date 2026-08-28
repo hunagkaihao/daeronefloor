@@ -94,7 +94,11 @@ namespace WarehouseManagement.AgvTasks
                 var response =
                   await _httpClientFactory.PostAsync<GenAgvTaskDto, ResultAgvTaskDto>("TTWMS",
                   $"{CMSServer}/rcms/services/rest/hikRpcService/genAgvSchedulingTask", genAgvTaskDto);
-                Log.Information("CTU任务执行结果" + response.Message);
+                Log.Information(
+                    $"CTU任务执行结果 ReqCode:{reqCode} TaskCode:{taskCode} TaskTyp:{taskTyp} " +
+                    $"BoxCode:{boxCode} CtnrTyp:{ctnrTyp} Start:{userCallCodePath?.FirstOrDefault()} " +
+                    $"End:{userCallCodePath?.Skip(1).FirstOrDefault()} Code:{response?.Code} " +
+                    $"Message:{response?.Message} Data:{response?.Data}");
                 return response;
             }
             else

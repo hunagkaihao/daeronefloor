@@ -320,10 +320,62 @@ namespace WarehouseManagement.AgvTasks
                 startCellName, endCellName, ctnrTyp, stockTaskId);
                 var result = await _agvTaskRepository.InsertAsync(entity, true);
                 Log.Debug($"Task:{stockTaskId.ToString()} CreateCTUStockInByStockTaskAsync is Insert Data:{JsonConvert.SerializeObject(entity)}。");
-                await SetAsExecutingAsync(result.Id);
 
-                ////检查是否可以执行任务
-                //await AssignCTUStockInAsync(1);
+                // RCS 是数据库事务之外的系统。必须先提交 StockTask、AGVTask 和库位锁定，
+                // 再下发任务；否则 RCS 已接单但本地事务回滚时，回调将找不到 AGVTask，
+                // 已分配的目标库位也会被错误地再次分配。
+                result.SetAsExecuting();
+                await _agvTaskRepository.UpdateAsync(result, true);
+
+                var currentUnitOfWork = _unitOfWorkManager.Current;
+                if (currentUnitOfWork == null)
+                {
+                    throw new UserFriendlyException("输送线入库任务必须在工作单元中创建");
+                }
+
+                currentUnitOfWork.OnCompleted(async () =>
+                {
+                    try
+                    {
+                        Log.Information(
+                            $"输送线入库任务本地事务已提交，开始下发RCS。" +
+                            $"Task:{stockTaskId} AGVTask:{result.Id} ReqCode:{result.ReqCode} " +
+                            $"Box:{result.BoxCode} Start:{result.StartPositionCode} End:{result.EndPositionCode}");
+
+                        var response = await _rcsApiManager.CreateCTUTaskAsync(
+                            result.ReqCode,
+                            result.TaskTyp,
+                            result.CtnrTyp,
+                            userCallCodePath,
+                            result.Id.ToString(),
+                            result.BoxCode);
+
+                        if (response.Code != "0")
+                        {
+                            // 现场已确认 RCS 可能返回非零但仍实际执行任务，因此这里不能删除
+                            // 本地任务或释放库位。保留任务和库位锁定，等待 RCS 回调或人工对账。
+                            Log.Error(
+                                $"输送线入库任务下发RCS结果不确定，已保留本地任务及库位锁定。" +
+                                $"Task:{stockTaskId} AGVTask:{result.Id} ReqCode:{result.ReqCode} " +
+                                $"Box:{result.BoxCode} Code:{response.Code} Message:{response.Message} Data:{response.Data}");
+                            return;
+                        }
+
+                        Log.Information(
+                            $"输送线入库任务下发RCS成功。Task:{stockTaskId} AGVTask:{result.Id} " +
+                            $"ReqCode:{result.ReqCode} Box:{result.BoxCode}");
+                    }
+                    catch (Exception ex)
+                    {
+                        // 超时、断网等情况下同样无法断定 RCS 没有接单。保留本地记录和
+                        // 库位锁定，使后续回调仍可关联，并避免其他容器重复分配该库位。
+                        Log.Error(
+                            ex,
+                            $"输送线入库任务下发RCS异常，已保留本地任务及库位锁定。" +
+                            $"Task:{stockTaskId} AGVTask:{result.Id} ReqCode:{result.ReqCode} " +
+                            $"Box:{result.BoxCode} Start:{result.StartPositionCode} End:{result.EndPositionCode}");
+                    }
+                });
 
                 return result;
             }
@@ -1047,7 +1099,7 @@ namespace WarehouseManagement.AgvTasks
                 if (entity.AgvTaskStatus == AgvTaskStatus.Complete || entity.AgvTaskStatus == AgvTaskStatus.Cancel)
                     throw new UserFriendlyException(message: "AGV任务已完成或取消");
                 entity.SetAsCancel();
-                if (entity.TaskTyp == CTUInTaskType || entity.TaskTyp == F017TaskType || entity.TaskTyp == F015TaskType || entity.TaskTyp == HotFlipEmptyToUpperBigConveyorTaskType)
+                if (entity.TaskTyp == CTUInTaskType || entity.TaskTyp == SSXCTUInTaskType || entity.TaskTyp == F017TaskType || entity.TaskTyp == F015TaskType || entity.TaskTyp == HotFlipEmptyToUpperBigConveyorTaskType)
                 {
                     //CTU入库或缓存线空箱入库
                     //设置库位状态
