@@ -140,5 +140,10 @@ namespace WarehouseManagement.StockTasks
         /// </summary>
         GrdCacheAreaStockOut,
 
+        /// <summary>
+        /// 滑道搬运
+        /// </summary>
+        SlideTransfer,
+
     }
 }

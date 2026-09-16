@@ -319,7 +319,7 @@ namespace WarehouseManagement.StockTasks
             Log.Information($"Box:{input.BoxCode} CreateCTUTransfer end, TaskId:{stockTask.Id}");
             return base.ObjectMapper.Map<StockTask, StockTaskDto>(stockTask);
         }
-
+       
         private static readonly string[] GroundHotFlipperPrepareEndCellCodes =
         {
             "93-1-1", "93-2-1", "93-3-1", "93-4-1", "93-5-1", "93-6-1", "93-7-1"
@@ -1119,12 +1119,8 @@ namespace WarehouseManagement.StockTasks
         {
             var stockTask = await _stockTaskManagement.SetAsCancelAsync(input.Id);
 
-
-
             //通过任务id 找到agvtask 数据 找到后 用agvtaskid 调用取消agv任务
-
             var agvTaskRepository = await _agvTaskRepository.FindByStockTaskIdAsync(input.Id);
-
 
             await _agvTaskAppService.SetAsCancelAsync(agvTaskRepository.Id, true);
 
@@ -1224,8 +1220,6 @@ namespace WarehouseManagement.StockTasks
             }
 
             return base.ObjectMapper.Map<StockTask, StockTaskDto>(stockTask);
-
-
         }
         [AllowAnonymous]
         public async Task<DaysSumDto> GetDaysSumAsync(int days)

@@ -786,7 +786,9 @@ namespace WarehouseManagement.StorageBoxs
                         where task.TaskStatus != PreCallTaskStatus.Completed
                         select task;
 
-            query = query.OrderByDescending(x => x.Id);
+            // The task list displays tasks from oldest to newest. Apply the same
+            // order before Skip/Take so records remain continuous between pages.
+            query = query.OrderBy(x => x.Id);
 
             var queryableForCount = await _preCallTaskGroundRepository.GetQueryableAsync();
             var totalCount = queryableForCount
