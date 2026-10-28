@@ -1,6 +1,11 @@
 <template>
   <div>
     <BasicTable @register="registerTable" size="small">
+      <template #tableTitle>
+        <span title="统计当前仓库全部无货且可用的货架库位，排除输送线、备料点、基准面、热处理及委外点位。">
+          空闲可用货架库位：<strong>{{ availableRackCount ?? '--' }}</strong> 个
+        </span>
+      </template>
       <template #toolbar>
         <a-button
           preIcon="ant-design:plus-circle-outlined"
@@ -83,7 +88,7 @@
 </template>
 
 <script lang="ts">
-  import { defineComponent, reactive } from 'vue';
+  import { defineComponent, reactive, ref } from 'vue';
   import { useMessage } from '/@/hooks/web/useMessage';
   import { BasicTable, useTable, TableAction } from '/@/components/Table';
   import {
@@ -116,6 +121,8 @@
     setup() {
       const { createConfirm } = useMessage();
       const { t } = useI18n();
+      // 每次列表刷新同步读取后端的全仓统计；请求未完成或失败时不展示旧数量。
+      const availableRackCount = ref<number>();
       const [registerCreateCellModal, { openModal: openCreateCellModal }] = useModal();
       const cellStore = useUserStore()
       const [registerEditCellModal, { openModal: openEditCellModal }] = useModal();
@@ -159,7 +166,12 @@
           labelWidth: 70,
           schemas: searchFormSchema,
         },
-        api: getTableListAsync,
+        api: async (params) => {
+          availableRackCount.value = undefined;
+          const result = await getTableListAsync(params);
+          availableRackCount.value = result.availableRackCount;
+          return result;
+        },
         showTableSetting: true,
         useSearchForm: true,
         bordered: true,
@@ -234,6 +246,7 @@
       };
 
       return {
+        availableRackCount,
         registerTable,
         handleEdit,
         handleDelete,

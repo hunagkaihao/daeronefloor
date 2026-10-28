@@ -334,11 +334,11 @@ export const hotFlipperEmptyReturnConveyorRoute: AppRouteRecordRaw = {
   },
 };
 
-/** 移动端：滑道3/4 AGV任务下发 */
+/** 移动端：滑道3/4 AGV任务下发，复用已包含一键下发操作的滑道任务页面。 */
 export const mobileSlideTask34Route: AppRouteRecordRaw = {
   path: '/mobileSlideTask34',
   name: 'MobileSlideTask34',
-  component: () => import('/@/views/mobile/business/MobileSlideTask34.vue'),
+  component: () => import('/@/views/mobile/business/MobileSlideTask.vue'),
   meta: {
     title: t('滑道3/4任务下发'),
     ignoreAuth: true,

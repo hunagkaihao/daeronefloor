@@ -60,7 +60,7 @@ namespace WarehouseManagement.Cells
         }
         [HttpPost("page")]
         [SwaggerOperation(summary: "获取库位清单", Tags = new[] { "Cells" })]
-        public async Task<PagedResultDto<CellDto>> GetPagingListAsync(PagingCellListInput input)
+        public async Task<CellPageResultDto> GetPagingListAsync(PagingCellListInput input)
         {
             return await _cellAppService.GetPagingListAsync(input); ;
         }

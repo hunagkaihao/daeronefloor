@@ -6,7 +6,7 @@ import {
   // UsersServiceProxy,
   CellsServiceProxy,
   PagingCellListInput,
-  CellDtoPagedResultDto,
+  CellPageResultDto,
   CellDtoListResultDto,
   IdIntInput,
   UpdateCellRunStatusByCodeDto,
@@ -21,6 +21,7 @@ import { SelectItem } from '/@/utils/SelectItem';
 import{ useUserStore } from '/@/store/modules/user'
 import warehouse from '/@/locales/lang/zh-CN/routes/warehouse';
 import { reactive } from 'vue';
+import { resolveWarehouseId } from './warehouseSelection';
 
 const { t } = useI18n();
 const cellStore = useUserStore()
@@ -38,6 +39,18 @@ const option = reactive([
   //   label: '仓库三',
   // },
 ]);
+
+/** 同步当前仓库清单，确保下拉框的 value 始终为整数 ID；清单未加载时保留现有选项。 */
+function refreshWarehouseOptions() {
+  if (!cellStore.getWare.length) return;
+  const warehouses = cellStore.getWare.map((item) => ({
+    value: resolveWarehouseId(item.wareid, []),
+    label: item.warename,
+  }));
+  option.splice(0, option.length, ...warehouses);
+}
+
+refreshWarehouseOptions();
 
 // for (let index = 0; index < a.length; index++) {
 //   const b = ({value:0,label:''}) ;
@@ -233,10 +246,10 @@ export const searchFormSchema: FormSchema[] = reactive([
     colProps: { span: 8 },
   },
   {
-    field: 'Warehouseld',
+    field: 'warehouseId',
     label: t('所属仓库'),
     component: 'Select',
-    defaultValue: cellStore.getCell,
+    defaultValue: option.find((item) => item.label === cellStore.getCell)?.value,
     colProps: { span: 8 },
     componentProps:{
       options:option
@@ -412,18 +425,18 @@ export async function getWareListAsync(
 
 export async function getTableListAsync(
   params: PagingCellListInput
-): Promise<CellDtoPagedResultDto> {
-  //params.warehouseId = cellStore.getWareIdByName(params.warehouseId)
-    option.length = 0   
-    for (let index = 0; index < cellStore.getWare.length; index++) {
-      const b = ({value:0,label:''}) ;
-      b.value = cellStore.getWare[index].wareid 
-      b.label = cellStore.getWare[index].warename 
-      option.push(b) 
-    }
-    console.log(option)
+): Promise<CellPageResultDto> {
+  refreshWarehouseOptions();
+  const request = new PagingCellListInput(params);
+  try {
+    // 兼容历史缓存中的仓库名称，并将清空筛选时的空值转换为全部仓库（0）。
+    request.warehouseId = resolveWarehouseId(params.warehouseId, option);
+  } catch (error) {
+    message.error('请选择有效的所属仓库');
+    throw error;
+  }
   const _cellsServiceProxy = new CellsServiceProxy();
-  return _cellsServiceProxy.page(params);
+  return _cellsServiceProxy.page(request);
 }
 
 export async function getTableListByZAsync(

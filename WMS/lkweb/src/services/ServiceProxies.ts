@@ -5053,7 +5053,7 @@ export class CellsServiceProxy extends ServiceProxyBase {
      * @param body (optional) 
      * @return Success
      */
-    page(body: PagingCellListInput | undefined , cancelToken?: CancelToken | undefined): Promise<CellDtoPagedResultDto> {
+    page(body: PagingCellListInput | undefined , cancelToken?: CancelToken | undefined): Promise<CellPageResultDto> {
         let url_ = this.baseUrl + "/Cells/page";
         url_ = url_.replace(/[?&]$/, "");
 
@@ -5083,7 +5083,7 @@ export class CellsServiceProxy extends ServiceProxyBase {
         });
     }
 
-    protected processPage(response: AxiosResponse): Promise<CellDtoPagedResultDto> {
+    protected processPage(response: AxiosResponse): Promise<CellPageResultDto> {
         const status = response.status;
         let _headers: any = {};
         if (response.headers && typeof response.headers === "object") {
@@ -5097,8 +5097,8 @@ export class CellsServiceProxy extends ServiceProxyBase {
             const _responseText = response.data;
             let result200: any = null;
             let resultData200  = _responseText;
-            result200 = CellDtoPagedResultDto.fromJS(resultData200);
-            return Promise.resolve<CellDtoPagedResultDto>(result200);
+            result200 = CellPageResultDto.fromJS(resultData200);
+            return Promise.resolve<CellPageResultDto>(result200);
 
         } else if (status === 403) {
             const _responseText = response.data;
@@ -5146,7 +5146,7 @@ export class CellsServiceProxy extends ServiceProxyBase {
             const _responseText = response.data;
             return throwException("An unexpected server error occurred.", status, _responseText, _headers);
         }
-        return Promise.resolve<CellDtoPagedResultDto>(null as any);
+        return Promise.resolve<CellPageResultDto>(null as any);
     }
 
     /**
@@ -29118,6 +29118,42 @@ export class CellDtoPagedResultDto implements ICellDtoPagedResultDto {
 export interface ICellDtoPagedResultDto {
     items: CellDto[] | undefined;
     totalCount: number;
+}
+
+/** 库位分页结果，附带当前仓库全部空闲可用货架库位数量。 */
+export class CellPageResultDto extends CellDtoPagedResultDto implements ICellPageResultDto {
+    /** 无货且可用的 CTU 货架库位数，排除输送线、备料点及生产工位，单位：个。 */
+    availableRackCount!: number;
+
+    constructor(data?: ICellPageResultDto) {
+        super(data);
+    }
+
+    /** 读取列表及后端统计数量，保留数量为零的有效结果。 */
+    init(data?: any) {
+        super.init(data);
+        if (data) this.availableRackCount = data["availableRackCount"];
+    }
+
+    /** 从接口响应创建包含统计数量的分页结果。 */
+    static fromJS(data: any): CellPageResultDto {
+        const result = new CellPageResultDto();
+        result.init(typeof data === 'object' ? data : {});
+        return result;
+    }
+
+    /** 序列化分页结果及货架统计数量。 */
+    toJSON(data?: any) {
+        data = super.toJSON(data);
+        data["availableRackCount"] = this.availableRackCount;
+        return data;
+    }
+}
+
+/** 当前仓库的货架容量统计与库位分页数据。 */
+export interface ICellPageResultDto extends ICellDtoPagedResultDto {
+    /** 全仓无货且可用的货架库位数量，单位：个。 */
+    availableRackCount: number;
 }
 
 export class CellTaskExistResultDto implements ICellTaskExistResultDto {

@@ -79,7 +79,7 @@ namespace WarehouseManagement.Cells
             }
             return base.ObjectMapper.Map<Cell, CellDto>(cell);
         }
-        public async Task<PagedResultDto<CellDto>> GetPagingListAsync(PagingCellListInput input)
+        public async Task<CellPageResultDto> GetPagingListAsync(PagingCellListInput input)
         {
 
             // 通过access token 获取用户信息
@@ -89,7 +89,14 @@ namespace WarehouseManagement.Cells
             //    await _httpClientFactory.PostAsync<PagingCellListInput, PagedResultDto<CellDto>>("agv", "http://localhost:44315/Cells/stationpage", new PagingCellListInput() { PageIndex=1,PageSize=10});
 
 
-            var result = new PagedResultDto<CellDto>();
+            var result = new CellPageResultDto();
+            // 与 CTU 空闲货架分配口径一致：91 排等生产工位由类型排除，92、93 排为输送线及备料点。
+            result.AvailableRackCount = await _cellRepository.CountAsync(cell =>
+                cell.CellType == CellType.CTUCell
+                && cell.CellStatus == CellStatus.Nohave
+                && cell.RunStatus == CellRunStatus.Enable
+                && cell.Cell_z != 92 && cell.Cell_z != 93
+                && (input.WarehouseId == 0 || cell.WarehouseId == input.WarehouseId));
             var totalCount = await _cellRepository.GetPagingCountAsync(input.Filter, input.WarehouseId, input.CellType, input.CellCode);
             result.TotalCount = totalCount;
             if (totalCount <= 0) return result;

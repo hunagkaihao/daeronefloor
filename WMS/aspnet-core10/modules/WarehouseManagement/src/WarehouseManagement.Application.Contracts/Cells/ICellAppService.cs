@@ -39,11 +39,11 @@ namespace WarehouseManagement.Cells
 
         //Task<CellDto> CreateStationAsync(CreateStationDto input);
         /// <summary>
-        /// 分页查询书籍
+        /// 分页查询库位，并返回当前仓库全部空闲可用的货架库位数量。
         /// </summary>
         /// <param name="input"></param>
         /// <returns></returns>
-        Task<PagedResultDto<CellDto>> GetPagingListAsync(PagingCellListInput input);
+        Task<CellPageResultDto> GetPagingListAsync(PagingCellListInput input);
         Task<ListResultDto<CellDto>> GetCellListByZAsync(PagingCellListInput input);
         /// <summary>
         /// 更新书籍
