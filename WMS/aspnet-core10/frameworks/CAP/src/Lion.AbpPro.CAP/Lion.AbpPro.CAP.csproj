@@ -5,7 +5,8 @@
         <TargetFramework>net6.0</TargetFramework>
     </PropertyGroup>
     <ItemGroup>
-        <PackageReference Include="Savorboard.CAP.InMemoryMessageQueue" Version="5.1.1" />
+        <!-- 内存消息队列与 CAP 主库保持同版，避免消息发送时出现类型加载不兼容。 -->
+        <PackageReference Include="Savorboard.CAP.InMemoryMessageQueue" Version="$(DotNetCoreCAPVersion)" />
         <PackageReference Include="Volo.Abp.Core" Version="$(AbpPackageVersion)" />
         <PackageReference Include="Volo.Abp.EventBus" Version="$(AbpPackageVersion)" />
         <PackageReference Include="DotNetCore.CAP" Version="$(DotNetCoreCAPVersion)" />
