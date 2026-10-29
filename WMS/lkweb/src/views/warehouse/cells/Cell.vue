@@ -2,9 +2,23 @@
   <div>
     <BasicTable @register="registerTable" size="small">
       <template #tableTitle>
-        <span title="统计当前仓库全部无货且可用的货架库位，排除输送线、备料点、基准面、热处理及委外点位。">
-          空闲可用货架库位：<strong>{{ availableRackCount ?? '--' }}</strong> 个
-        </span>
+        <a-space wrap :size="16">
+          <span title="统计当前仓库 1–8 排无货且运行状态可用的货架库位，不受列表筛选和分页影响。">
+            来料仓库（1–8 排）空闲可用库位：<strong>{{ incomingAvailableRackCount ?? '--' }}</strong> 个
+          </span>
+          <span title="统计当前仓库 9–15 排无货且运行状态可用的货架库位，不受列表筛选和分页影响。">
+            热处理仓库（9–15 排）空闲可用库位：<strong>{{ heatTreatmentAvailableRackCount ?? '--' }}</strong> 个
+          </span>
+          <a-button
+            size="small"
+            preIcon="ant-design:reload-outlined"
+            :loading="availableRackCountLoading"
+            title="刷新来料仓库和热处理仓库的空闲可用库位数量"
+            @click="reload()"
+          >
+            刷新
+          </a-button>
+        </a-space>
       </template>
       <template #toolbar>
         <a-button
@@ -122,7 +136,10 @@
       const { createConfirm } = useMessage();
       const { t } = useI18n();
       // 每次列表刷新同步读取后端的全仓统计；请求未完成或失败时不展示旧数量。
-      const availableRackCount = ref<number>();
+      const incomingAvailableRackCount = ref<number>();
+      const heatTreatmentAvailableRackCount = ref<number>();
+      // 列表请求同时更新两项统计，加载期间防止重复点击刷新。
+      const availableRackCountLoading = ref(false);
       const [registerCreateCellModal, { openModal: openCreateCellModal }] = useModal();
       const cellStore = useUserStore()
       const [registerEditCellModal, { openModal: openEditCellModal }] = useModal();
@@ -167,10 +184,17 @@
           schemas: searchFormSchema,
         },
         api: async (params) => {
-          availableRackCount.value = undefined;
-          const result = await getTableListAsync(params);
-          availableRackCount.value = result.availableRackCount;
-          return result;
+          availableRackCountLoading.value = true;
+          incomingAvailableRackCount.value = undefined;
+          heatTreatmentAvailableRackCount.value = undefined;
+          try {
+            const result = await getTableListAsync(params);
+            incomingAvailableRackCount.value = result.incomingAvailableRackCount;
+            heatTreatmentAvailableRackCount.value = result.heatTreatmentAvailableRackCount;
+            return result;
+          } finally {
+            availableRackCountLoading.value = false;
+          }
         },
         showTableSetting: true,
         useSearchForm: true,
@@ -246,7 +270,9 @@
       };
 
       return {
-        availableRackCount,
+        incomingAvailableRackCount,
+        heatTreatmentAvailableRackCount,
+        availableRackCountLoading,
         registerTable,
         handleEdit,
         handleDelete,

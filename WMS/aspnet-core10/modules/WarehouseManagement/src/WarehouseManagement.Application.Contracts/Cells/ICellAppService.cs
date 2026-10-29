@@ -39,7 +39,7 @@ namespace WarehouseManagement.Cells
 
         //Task<CellDto> CreateStationAsync(CreateStationDto input);
         /// <summary>
-        /// 分页查询库位，并返回当前仓库全部空闲可用的货架库位数量。
+        /// 分页查询库位，并返回当前仓库及来料（1–8 排）、热处理（9–15 排）区域的空闲可用货架库位数量。
         /// </summary>
         /// <param name="input"></param>
         /// <returns></returns>

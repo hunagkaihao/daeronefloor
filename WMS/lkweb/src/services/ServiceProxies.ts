@@ -29124,6 +29124,10 @@ export interface ICellDtoPagedResultDto {
 export class CellPageResultDto extends CellDtoPagedResultDto implements ICellPageResultDto {
     /** 无货且可用的 CTU 货架库位数，排除输送线、备料点及生产工位，单位：个。 */
     availableRackCount!: number;
+    /** 当前仓库来料区域（1–8 排）无货且可用的普通及 CTU 货架库位数量，单位：个。 */
+    incomingAvailableRackCount!: number;
+    /** 当前仓库热处理区域（9–15 排）无货且可用的普通及 CTU 货架库位数量，单位：个。 */
+    heatTreatmentAvailableRackCount!: number;
 
     constructor(data?: ICellPageResultDto) {
         super(data);
@@ -29133,6 +29137,8 @@ export class CellPageResultDto extends CellDtoPagedResultDto implements ICellPag
     init(data?: any) {
         super.init(data);
         if (data) this.availableRackCount = data["availableRackCount"];
+        if (data) this.incomingAvailableRackCount = data["incomingAvailableRackCount"];
+        if (data) this.heatTreatmentAvailableRackCount = data["heatTreatmentAvailableRackCount"];
     }
 
     /** 从接口响应创建包含统计数量的分页结果。 */
@@ -29146,6 +29152,8 @@ export class CellPageResultDto extends CellDtoPagedResultDto implements ICellPag
     toJSON(data?: any) {
         data = super.toJSON(data);
         data["availableRackCount"] = this.availableRackCount;
+        data["incomingAvailableRackCount"] = this.incomingAvailableRackCount;
+        data["heatTreatmentAvailableRackCount"] = this.heatTreatmentAvailableRackCount;
         return data;
     }
 }
@@ -29154,6 +29162,10 @@ export class CellPageResultDto extends CellDtoPagedResultDto implements ICellPag
 export interface ICellPageResultDto extends ICellDtoPagedResultDto {
     /** 全仓无货且可用的货架库位数量，单位：个。 */
     availableRackCount: number;
+    /** 来料区域（1–8 排）无货且可用的普通及 CTU 货架库位数量，单位：个。 */
+    incomingAvailableRackCount: number;
+    /** 热处理区域（9–15 排）无货且可用的普通及 CTU 货架库位数量，单位：个。 */
+    heatTreatmentAvailableRackCount: number;
 }
 
 export class CellTaskExistResultDto implements ICellTaskExistResultDto {

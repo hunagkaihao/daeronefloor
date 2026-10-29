@@ -12,5 +12,17 @@ namespace WarehouseManagement.Cells.Dto
         /// 排除输送线、备料点及生产工位，不受分页、编码或名称筛选影响；仓库 ID 为 0 时统计全部仓库。
         /// </summary>
         public long AvailableRackCount { get; set; }
+
+        /// <summary>
+        /// 当前仓库来料区域（1–8 排）无货且可用的普通及 CTU 货架库位数量（个）。
+        /// 不受分页、编码、名称或类型筛选影响；仓库 ID 为 0 时统计全部仓库。
+        /// </summary>
+        public long IncomingAvailableRackCount { get; set; }
+
+        /// <summary>
+        /// 当前仓库热处理区域（9–15 排）无货且可用的普通及 CTU 货架库位数量（个）。
+        /// 不受分页、编码、名称或类型筛选影响；仓库 ID 为 0 时统计全部仓库。
+        /// </summary>
+        public long HeatTreatmentAvailableRackCount { get; set; }
     }
 }

@@ -4,6 +4,7 @@ using Lion.AbpPro.Extension.Customs.Dtos;
 using Microsoft.AspNetCore.Authorization;
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using Volo.Abp;
@@ -97,6 +98,16 @@ namespace WarehouseManagement.Cells
                 && cell.RunStatus == CellRunStatus.Enable
                 && cell.Cell_z != 92 && cell.Cell_z != 93
                 && (input.WarehouseId == 0 || cell.WarehouseId == input.WarehouseId));
+            // 按物理排号区分来料和热处理区域，兼容普通货架与 CTU 货架，不受列表筛选或分页影响。
+            var availableRackCells = (await _cellRepository.GetQueryableAsync()).Where(cell =>
+                (cell.CellType == CellType.Cell || cell.CellType == CellType.CTUCell)
+                && cell.CellStatus == CellStatus.Nohave
+                && cell.RunStatus == CellRunStatus.Enable
+                && (input.WarehouseId == 0 || cell.WarehouseId == input.WarehouseId));
+            result.IncomingAvailableRackCount = await _cellRepository.AsyncExecuter.CountAsync(
+                availableRackCells.Where(cell => cell.Cell_z >= 1 && cell.Cell_z <= 8));
+            result.HeatTreatmentAvailableRackCount = await _cellRepository.AsyncExecuter.CountAsync(
+                availableRackCells.Where(cell => cell.Cell_z >= 9 && cell.Cell_z <= 15));
             var totalCount = await _cellRepository.GetPagingCountAsync(input.Filter, input.WarehouseId, input.CellType, input.CellCode);
             result.TotalCount = totalCount;
             if (totalCount <= 0) return result;
