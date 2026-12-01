@@ -407,6 +407,16 @@ int goodsId, decimal quantity, string remark)
         {
             return await _storageBoxRepository.FindByBarcodeAsync(storageBoxCode, true);
         }
+
+        /// <summary>
+        /// 在建单事务中检查并更新料箱并发版本。若同一料箱已被其他请求建单或移库，
+        /// 旧版本的请求会在分配库位和下发任务前失败。
+        /// </summary>
+        public Task SaveConveyorStockInVersionAsync(StorageBox storageBox)
+        {
+            return _storageBoxRepository.SaveConveyorStockInVersionAsync(storageBox);
+        }
+
         public async Task<StorageBox> GetByBoxCodeAndCreateAsync(string storageBoxCode)
         {
             StorageBox storageBox = await _storageBoxRepository.FindByBarcodeAsync(storageBoxCode, true);

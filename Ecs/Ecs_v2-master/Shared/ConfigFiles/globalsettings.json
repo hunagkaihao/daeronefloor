@@ -5,7 +5,7 @@
   "Log配置说明4": "LogRetentionDays 按文件最后写入时间清理历史 ECS 日志，清理任务只处理日志目录顶层符合 ecs-日期 命名规则的文件",
   "LogDbConnString": "Server=localhost;user id=root;password=root;database=base_ecs_log;charset=utf8;port=3306;allow user variables=true",
   "LoggerClass": "Log4NetLogger",
-  "LogFileEnabled": true,
+  "LogFileEnabled": false,
   "LogFileEnabled说明": "是否启用本地文件日志；false 时原有日志调用仍可正常执行，但不会创建或写入日志文件，也不会执行历史文件清理",
   "LogDirectory": "D:\\Log\\daer",
   "LogDirectory说明": "日志保存目录；可填写绝对路径，相对路径会以程序运行目录为基准解析，路径为空时使用程序目录下的 logs 文件夹",
@@ -50,7 +50,7 @@
     { "BGJobName": "LogCntManageJob" },
     //{ "BGJobName": "PlcMonitorJob" },
 
-    //{ "BGJobName": "StationInStockJob" }, //下层入库口
+    { "BGJobName": "StationInStockJob" }, //下层入库口
 
     { "BGJobName": "StationWorkBinJob" }, //下层称重信息获取位置
 
@@ -59,7 +59,7 @@
 
     //{ "BGJobName": "StationOutStockJobNew" }, //上层供应商取料位——供应商取料 改成滑道任务触发的时候  直接扫码记录空箱容器编号。记录容容器取出时间    不要了
 
-    //{ "BGJobName": "StationOutStockJob" } //单后台 取空箱任务***************************************
+    { "BGJobName": "StationOutStockJob" }, //单后台 取空箱任务***************************************
 
     //{ "BGJobName": "StationHdOneStockJob" }, //滑道1后台  不要
 

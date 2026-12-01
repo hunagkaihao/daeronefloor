@@ -1668,6 +1668,16 @@ int goodsId, string goodsBatchNo, decimal quantity,string goodsProperty1, string
 
 
         }
+
+        /// <summary>
+        /// 查询料箱尚未完成或取消的任务，用于区分输送线重复请求和其他作业。
+        /// </summary>
+        public Task<List<StockTask>> GetActiveTasksForBoxAsync(string boxCode)
+        {
+            return _stockTaskRepository.GetListAsync(task => task.StockBarcode == boxCode &&
+                task.ManageStatus != ManageStatus.Complete && task.ManageStatus != ManageStatus.Cancel);
+        }
+
         public async Task<List<StockTaskDetail>> GetTaskDetailsByGoodsCodeAndBatchNoAsync(string goodsCode, string goodsBatchNo)
         {
             //获取物料基础信息

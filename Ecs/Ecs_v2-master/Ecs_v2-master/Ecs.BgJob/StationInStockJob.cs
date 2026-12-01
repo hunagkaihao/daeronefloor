@@ -485,7 +485,15 @@ namespace Ecs.BgJob
                         while (true)
                         {
                             //下发入库任务
-                            HttpResponseMessage response = await client.PostAsync("http://192.168.20.93:5000/StockTasks/createSSXBoxIn", content);
+                            using HttpResponseMessage response = await client.PostAsync("http://192.168.20.93:5000/StockTasks/createSSXBoxIn", content);
+
+                            if (response.StatusCode == HttpStatusCode.UnprocessableEntity)
+                            {
+                                // 料箱已登记在其他库位，结束本次扫码，不向 PLC 写入扫码成功信号。
+                                StationInfo = $"料箱{lxcode}库位与入库起点不符，已停止建单";
+                                _logger.Info($"{StepName[Step]}: {StationInfo}", GetType().FullName);
+                                return;
+                            }
 
                             if (response.IsSuccessStatusCode)
                             {

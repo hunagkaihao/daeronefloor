@@ -12,6 +12,7 @@
   <ItemGroup>
     <ProjectReference Include="..\Ecs.Domain\Ecs.Domain.csproj" />
     <ProjectReference Include="..\Ecs.Service\Ecs.Service.csproj" />
+    <ProjectReference Include="..\Ecs.BgJob\Ecs.BgJob.csproj" />
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="7.0.0" />

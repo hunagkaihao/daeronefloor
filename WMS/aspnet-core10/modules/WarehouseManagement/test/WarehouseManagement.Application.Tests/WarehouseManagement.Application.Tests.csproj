@@ -8,7 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    //<ProjectReference Include="..\..\..\..\..\..\aspnet-core\modules\WarehouseManagement\src\WarehouseManagement.Application.Contracts\WarehouseManagement.Application.Contracts.csproj" />
+    <!-- <ProjectReference Include="..\..\..\..\..\..\aspnet-core\modules\WarehouseManagement\src\WarehouseManagement.Application.Contracts\WarehouseManagement.Application.Contracts.csproj" /> -->
     <ProjectReference Include="..\..\src\WarehouseManagement.Application\WarehouseManagement.Application.csproj" />
     <ProjectReference Include="..\WarehouseManagement.Domain.Tests\WarehouseManagement.Domain.Tests.csproj" />
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="16.11.0" />

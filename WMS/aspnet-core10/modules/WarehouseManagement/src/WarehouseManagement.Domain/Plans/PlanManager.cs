@@ -515,22 +515,40 @@ int planPriority, int planExecuteType, string planRemark, List<PlanListDto> plan
             var storageBox = await _storageBoxManager.GetByBoxCodeAsync(storageBoxCode);
             if (storageBox == null)
                 throw new UserFriendlyException(message: "料箱不存在");
-            //判断托盘是否存在库位任务
-            if (await _stockTaskManager.ValidateStockManageExist(storageBoxCode))
+
+            var startCell = await _cellRepository.FindByCodeAsync(startCellCode);
+            if (startCell == null)
+                throw new UserFriendlyException(message: "开始库位编码错误");
+
+            // 料箱已登记在其他库位时，旧的输送线扫码请求不能再次创建入库任务。
+            if (storageBox.CellId != 0 && storageBox.CellId != startCell.Id)
             {
+                throw new ConveyorStockInLocationException(
+                    $"料箱 {storageBoxCode} 已登记在其他库位，不能从 {startCellCode} 重复入库");
+            }
+
+            var activeTasks = await _stockTaskManager.GetActiveTasksForBoxAsync(storageBoxCode);
+            if (activeTasks.Count > 0)
+            {
+                if (activeTasks.Count == 1 &&
+                    Enum.TryParse<ManageType>(manageTypeCode, out var manageType) &&
+                    manageType == ManageType.SSXCTUNPFullStockIn &&
+                    activeTasks[0].ManageTypeCode == manageType &&
+                    activeTasks[0].StartCellId == startCell.Id)
+                {
+                    Log.Information($"Box:{storageBoxCode} 输送线建单请求复用任务 {activeTasks[0].Id}");
+                    return null;
+                }
+
                 throw new UserFriendlyException(message: "托盘已存在出入库任务");
             }
 
-            //输送线先头已经绑定了 这边直接获取
-            var storageBoxEntity = await _storageBoxManager.GetByBoxCodeAsync(storageBoxCode);
-
-            //var storageBoxEntity = await BindGoodssAsync(storageBoxCode, goodsInBoxes);  不用绑定
-
-            var startCell = await _cellRepository.FindByCodeAsync(startCellCode);
-            ResolveBindBoxInCellAllocationHints(storageBoxEntity.Details, out var excludeCellYLayer4, out var preferDescendingCellY);
+            await _storageBoxManager.SaveConveyorStockInVersionAsync(storageBox);
+            // 物料已在输送线前段绑定，沿用当前料箱明细。
+            ResolveBindBoxInCellAllocationHints(storageBox.Details, out var excludeCellYLayer4, out var preferDescendingCellY);
             //自动分配一个入库库位（与 createSSXBoxIn 料箱明细首条物料名称联动：内圈/外圈）
             var endCell = await _cellManager.GetIdelCellAsync2(excludeCellYLayer4, preferDescendingCellY);
-            StockTask stockTask = await _stockTaskManager.CreateStockInAsync2(manageTypeCode, storageBoxEntity, storageBoxEntity.Details, startCellCode, endCell != null ? endCell.Id : 0, outWarehouse, inWarehouse,
+            await _stockTaskManager.CreateStockInAsync2(manageTypeCode, storageBox, storageBox.Details, startCellCode, endCell != null ? endCell.Id : 0, outWarehouse, inWarehouse,
                 excludeCellYLayer4ForAllocation: excludeCellYLayer4, preferDescendingCellYForAllocation: preferDescendingCellY);
             Log.Warning($"{_currentUser?.UserName}完成入库任务");
 

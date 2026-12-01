@@ -18,6 +18,15 @@ namespace WarehouseManagement.EntityFrameworkCore.StorageBoxs
         {
 
         }
+
+        /// <summary>将跟踪中的料箱纳入更新，由 ABP 使用原并发版本检查并生成新版本。</summary>
+        public async Task SaveConveyorStockInVersionAsync(StorageBox storageBox, CancellationToken cancellationToken = default)
+        {
+            var dbContext = await GetDbContextAsync();
+            dbContext.Entry(storageBox).Property(box => box.ConcurrencyStamp).IsModified = true;
+            await dbContext.SaveChangesAsync(GetCancellationToken(cancellationToken));
+        }
+
         public async Task<List<StorageBox>> GetPagingListAsync(string filter = null, int maxResultCount = 10, int skipCount = 0, bool includeDetails = false, CancellationToken cancellationToken = default)
         {
             return await (await GetDbSetAsync())

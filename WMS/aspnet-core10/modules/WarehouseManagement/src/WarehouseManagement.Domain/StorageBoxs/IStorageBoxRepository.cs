@@ -11,6 +11,9 @@ namespace WarehouseManagement.StorageBoxs
 {
     public interface IStorageBoxRepository : IRepository<StorageBox, int>
     {
+        /// <summary>在当前事务中校验并更新已读取料箱的并发版本。</summary>
+        Task SaveConveyorStockInVersionAsync(StorageBox storageBox, CancellationToken cancellationToken = default);
+
         Task<StorageBox> FindByIdAsync(
             int id,
             bool includeDetails = true,
